@@ -1,0 +1,141 @@
+{
+  "issue": "2026-12",
+  "revision": 1,
+  "preparedAt": "2026-12-07T19:53:15.830Z",
+  "complete": true,
+  "retired": [],
+  "locales": {
+    "nl": {
+      "status": "draft",
+      "broadcastId": "c9082508-b177-40e2-a451-a22bee832602",
+      "fingerprint": "2ac78896511387bef92bfd0d729f9b1cdad15c73c7f9873e26bea95c16fe92d6",
+      "subject": "Blijven oefenen in de schoolvakantie? 6 tips om samen te beslissen",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: Blijven oefenen in de schoolvakantie? 6 tips om samen te beslissen",
+        "Tip: Kind wil geen huiswerk maken? 6 tips voor een vaste routine",
+        "Blog: SkillQuest vs Habitica: taken of gefocust oefenen?",
+        "Blog: Hoe een door ouders beheerde timer werkt in SkillQuest (en wanneer je er een gebruikt)",
+        "Blog: Een schermtijdalternatief met een doel voor de familie",
+        "App: versie 1.0.7"
+      ]
+    },
+    "en": {
+      "status": "draft",
+      "broadcastId": "a6c36def-076c-42e7-9256-2bfc5806ab6f",
+      "fingerprint": "01ed645736e4274a4b7252f8b8e3f7a11f00548edd339ed137998423fd6f82cd",
+      "subject": "Should your child practice during the school holidays? 6 tips for deciding together",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: Should your child practice during the school holidays? 6 tips for deciding together",
+        "Tip: Your child won't do homework? 6 tips for a steady routine",
+        "Blog: SkillQuest vs Habitica: Tasks or focused practice?",
+        "Blog: How a parent-managed timer works in SkillQuest (and when to use one)",
+        "Blog: A family screen time alternative with a purpose",
+        "App: versie 1.0.7"
+      ]
+    },
+    "de": {
+      "status": "draft",
+      "broadcastId": "c7e72958-17d4-4c39-ba96-f7af47012f68",
+      "fingerprint": "d12b86de146287a1bf71cc3ad20e65a78bb97a83b06df87486fa166558086fdd",
+      "subject": "Sollen Kinder in den Ferien üben? 6 Tipps für eine gemeinsame Entscheidung",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: Sollen Kinder in den Ferien üben? 6 Tipps für eine gemeinsame Entscheidung",
+        "Tip: Dein Kind will keine Hausaufgaben machen? 6 Tipps für eine feste Routine",
+        "Blog: SkillQuest vs Habitica: Aufgaben oder fokussiertes Üben?",
+        "Blog: Wie ein von Eltern verwalteter Timer in SkillQuest funktioniert (und wann du ihn einsetzt)",
+        "Blog: Eine sinnvolle Bildschirmzeit-Alternative für Familien",
+        "App: versie 1.0.7"
+      ]
+    },
+    "fr": {
+      "status": "draft",
+      "broadcastId": "5dec8680-b828-414f-9dd8-ad3764547f0a",
+      "fingerprint": "1b4e5779191bc932756a3aac8ca3d2801deed5358a6a388a164963dc44abc1fa",
+      "subject": "Ton enfant doit-il s'entraîner pendant les vacances scolaires ? 6 conseils pour décider ensemble",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: Ton enfant doit-il s'entraîner pendant les vacances scolaires ? 6 conseils pour décider ensemble",
+        "Tip: Ton enfant ne veut pas faire ses devoirs ? 6 conseils pour mettre en place une routine régulière",
+        "Blog: SkillQuest vs Habitica : tâches ou pratique ciblée ?",
+        "Blog: Comment fonctionne le minuteur géré par un parent dans SkillQuest (et quand l'utiliser)",
+        "Blog: Une alternative constructive au temps d'écran en famille",
+        "App: versie 1.0.7"
+      ]
+    },
+    "es": {
+      "status": "draft",
+      "broadcastId": "48716fd2-b6f8-4b2e-ae07-9f745e9aa1f0",
+      "fingerprint": "47243ec092b5b62e845df847544021bef06aca0f206d27cacf0702f3a7a7ae01",
+      "subject": "¿Deben los niños practicar en vacaciones? 6 consejos para decidirlo en familia",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: ¿Deben los niños practicar en vacaciones? 6 consejos para decidirlo en familia",
+        "Tip: ¿Tu hijo no quiere hacer los deberes? 6 consejos para crear una rutina",
+        "Blog: SkillQuest vs Habitica: ¿tareas o práctica concentrada?",
+        "Blog: Cómo funciona un temporizador gestionado por padres en SkillQuest (y cuándo utilizarlo)",
+        "Blog: Una alternativa con sentido al tiempo de pantalla en familia",
+        "App: versie 1.0.7"
+      ]
+    },
+    "it": {
+      "status": "draft",
+      "broadcastId": "e46a3a97-bb03-4285-a54a-4300a63600cf",
+      "fingerprint": "0209daff9ac390e491c724be841fc33a9d2b0869d4358257e2c0e689d45a8a20",
+      "subject": "Il bambino deve esercitarsi durante le vacanze scolastiche? 6 consigli per decidere insieme",
+      "items": [
+        "tip:child-practice-during-holidays",
+        "tip:child-wont-do-homework",
+        "blog:skillquest-vs-habitica",
+        "blog:how-parent-managed-timers-work",
+        "blog:family-screen-time-alternative",
+        "app:1.0.7"
+      ],
+      "titles": [
+        "Tip: Il bambino deve esercitarsi durante le vacanze scolastiche? 6 consigli per decidere insieme",
+        "Tip: Tuo figlio non vuole fare i compiti? 6 consigli per una routine fissa",
+        "Blog: SkillQuest vs Habitica: attività o pratica mirata?",
+        "Blog: Come funziona un timer gestito dai genitori in SkillQuest (e quando usarlo)",
+        "Blog: Un'alternativa mirata al tempo sullo schermo in famiglia",
+        "App: versie 1.0.7"
+      ]
+    }
+  }
+}
