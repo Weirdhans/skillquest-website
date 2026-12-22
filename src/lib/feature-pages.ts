@@ -771,9 +771,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Houd studietijd per vak bij, niet alleen in totaal',
           body:
-            'Behandel elk vak of examen als een eigen skill, zodat je precies ziet hoe studietijd verdeeld is, niet slechts één gecombineerd getal.',
+            'Kies per vak een skill, zodat je precies ziet hoe studietijd verdeeld is, niet slechts één gecombineerd getal.',
           bullets: [
-            'Maak een skill per vak, cursus of examen.',
+            'Kies een skill per vak, zoals wiskunde, biologie of geschiedenis.',
             'Kies Pomodoro, Deep Work of Flowtime afhankelijk van de taak.',
             'Bekijk sessiegeschiedenis en totalen per vak.'
           ]
@@ -803,7 +803,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Kan ik studietijd per vak bijhouden?',
           answer:
-            'Ja. Maak een skill per vak of examen, en SkillQuest houdt tijd, XP en statistieken apart bij voor elk vak.'
+            'Ja. Kies per vak een skill, zoals wiskunde of biologie, en SkillQuest houdt tijd, XP en statistieken apart bij voor elk vak.'
         },
         {
           question: 'Welke timer is het beste om te studeren?',
@@ -1484,9 +1484,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Track study time per subject, not just in total',
           body:
-            'Treat each subject or exam as its own skill, so you can see exactly how study time is split, not just one combined number.',
+            'Pick a skill for each subject, so you can see exactly how study time is split, not just one combined number.',
           bullets: [
-            'Create a skill per subject, course, or exam.',
+            'Pick a skill per subject, such as mathematics, biology, or history.',
             'Choose Pomodoro, Deep Work, or Flowtime depending on the task.',
             'See session history and totals per subject.'
           ]
@@ -1516,7 +1516,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Can I track study time per subject?',
           answer:
-            'Yes. Create a skill for each subject or exam, and SkillQuest tracks time, XP, and statistics separately for each one.'
+            'Yes. Pick a skill for each subject, such as mathematics or biology, and SkillQuest tracks time, XP, and statistics separately for each one.'
         },
         {
           question: 'Which timer is best for studying?',
@@ -1883,7 +1883,7 @@ pages.de = {
         body:
           'SkillQuest richtet jede Session auf eine Fähigkeit aus, damit Arbeit, Lernen und Hobbys als Entwicklung sichtbar werden.',
         bullets: [
-          'Nutze Startskills oder erstelle eigene Skills.',
+          'Wähle aus 185 Skills, jeder mit eigenem Symbol.',
           'Verfolge Lernen, Sport, Musik, Lesen, Code und kreative Arbeit.',
           'Kombiniere Timer mit XP, Levels und aktiven Tagen.',
           'Sieh, welche Fähigkeiten wirklich Aufmerksamkeit bekommen.'
@@ -1921,7 +1921,7 @@ pages.de = {
       {
         question: 'Kann ich eigene Skills erstellen?',
         answer:
-          'Ja. SkillQuest unterstützt eigene Skills, damit die App zu deiner echten Routine passt.'
+          'Nein. Du wählst aus einer festen Liste mit 185 Skills, vom Lesen bis zum Programmieren.'
       },
       {
         question: 'Ist SkillQuest ein Habit Tracker?',
@@ -2203,9 +2203,9 @@ pages.de = {
       {
         title: 'Erfasse die Lernzeit pro Fach, nicht nur die Gesamtzeit',
         body:
-          'Betrachte jedes Fach oder jede Prüfung als eigene Fähigkeit, damit du genau sehen kannst, wie sich die Lernzeit aufteilt, und nicht nur eine Gesamtzahl vor Augen hast.',
+          'Wähle für jedes Fach einen Skill, damit du genau sehen kannst, wie sich die Lernzeit aufteilt, und nicht nur eine Gesamtzahl vor Augen hast.',
         bullets: [
-          'Erstelle eine Fertigkeit pro Fach, Kurs oder Prüfung.',
+          'Wähle einen Skill pro Fach, zum Beispiel Mathematik, Biologie oder Geschichte.',
           'Wähle je nach Aufgabe zwischen Pomodoro, Deep Work oder Flowtime.',
           'Sieh dir den Sitzungsverlauf und die Gesamtzahlen pro Fach an.'
         ]
@@ -2235,7 +2235,7 @@ pages.de = {
       {
         question: 'Kann ich die Lernzeit pro Fach nachverfolgen?',
         answer:
-          'Ja. Erstelle für jedes Fach oder jede Prüfung eine eigene Fertigkeit, und SkillQuest erfasst Zeit, XP und Statistiken für jede davon separat.'
+          'Ja. Wähle für jedes Fach einen Skill, zum Beispiel Mathematik oder Biologie, und SkillQuest erfasst Zeit, XP und Statistiken für jedes Fach separat.'
       },
       {
         question: 'Welcher Timer eignet sich am besten zum Lernen?',
@@ -2599,7 +2599,7 @@ pages.fr = {
         body:
           'SkillQuest rattache chaque session à une compétence, pour que travail, apprentissage et loisirs deviennent une progression visible.',
         bullets: [
-          'Utilise les compétences de départ ou crée les tiennes.',
+          'Choisis parmi 185 compétences, chacune avec son icône.',
           'Suis tes études, le sport, la musique, la lecture, le code et la création.',
           'Associe minuteurs, XP, niveaux et jours actifs.',
           'Vois quelles compétences reçoivent vraiment ton attention.'
@@ -2637,7 +2637,7 @@ pages.fr = {
       {
         question: 'Puis-je créer mes propres compétences ?',
         answer:
-          'Oui. SkillQuest prend en charge les compétences personnalisées, pour que l’app colle à ta vraie routine.'
+          'Non. Tu choisis dans une liste fixe de 185 compétences, de la lecture à la programmation.'
       },
       {
         question: 'SkillQuest est-elle une app de suivi d’habitudes ?',
@@ -2920,9 +2920,9 @@ pages.fr = {
       {
         title: 'Suis le temps d\'étude par matière, pas seulement le temps total',
         body:
-          'Considère chaque matière ou chaque examen comme une compétence à part entière, pour que tu puisses voir exactement comment se répartit ton temps d\'étude, et pas seulement un chiffre global.',
+          'Choisis une compétence par matière, pour que tu puisses voir exactement comment se répartit ton temps d\'étude, et pas seulement un chiffre global.',
         bullets: [
-          'Crée une compétence par matière, cours ou examen.',
+          'Choisis une compétence par matière, comme les mathématiques, la biologie ou l’histoire.',
           'Choisis entre « Pomodoro », « Deep Work » ou « Flowtime » selon la tâche à accomplir.',
           'Consulte l\'historique des sessions et les totaux par matière.',
         ]
@@ -2952,7 +2952,7 @@ pages.fr = {
       {
         question: 'Est-ce que je peux suivre le temps d\'étude par matière ?',
         answer:
-          'Oui. Crée une compétence pour chaque matière ou chaque examen, et SkillQuest enregistre le temps, les XP et les statistiques séparément pour chacune d\'entre elles.'
+          'Oui. Choisis une compétence pour chaque matière, comme les mathématiques ou la biologie, et SkillQuest enregistre le temps, les XP et les statistiques séparément pour chacune d\'entre elles.'
       },
       {
         question: 'Quel minuteur est le mieux adapté pour étudier ?',
@@ -3314,7 +3314,7 @@ pages.es = {
         body:
           'SkillQuest orienta cada sesión hacia una habilidad, para que trabajo, aprendizaje y aficiones se conviertan en desarrollo visible.',
         bullets: [
-          'Usa habilidades iniciales o crea las tuyas.',
+          'Elige entre 185 habilidades, cada una con su icono.',
           'Sigue estudio, deporte, música, lectura, código y trabajo creativo.',
           'Combina timers con XP, niveles y días activos.',
           'Ve qué habilidades reciben atención real.'
@@ -3352,7 +3352,7 @@ pages.es = {
       {
         question: '¿Puedo crear mis propias habilidades?',
         answer:
-          'Sí. SkillQuest admite habilidades personalizadas para que la app encaje con tu rutina real.'
+          'No. Eliges de una lista fija de 185 habilidades, desde la lectura hasta la programación.'
       },
       {
         question: '¿SkillQuest es un habit tracker?',
@@ -3634,9 +3634,9 @@ pages.es = {
       {
         title: 'Lleva un control del tiempo que dedicas a cada asignatura, no solo del tiempo total',
         body:
-          'Considera cada asignatura o examen como una habilidad en sí misma, para que puedas ver exactamente cómo se distribuye el tiempo de estudio, y no solo una cifra global.',
+          'Elige una habilidad para cada asignatura, para que puedas ver exactamente cómo se distribuye el tiempo de estudio, y no solo una cifra global.',
         bullets: [
-          'Crea una habilidad por asignatura, curso o examen.',
+          'Elige una habilidad por asignatura, como matemáticas, biología o historia.',
           'Elige entre Pomodoro, Deep Work o Flowtime según la tarea.',
           'Consulta el historial de sesiones y los totales por asignatura.',
         ]
@@ -3666,7 +3666,7 @@ pages.es = {
       {
         question: '¿Puedo llevar un control del tiempo de estudio por asignatura?',
         answer:
-          'Sí. Crea una habilidad para cada asignatura o examen, y SkillQuest lleva un registro del tiempo, los XP y las estadísticas por separado para cada una.'
+          'Sí. Elige una habilidad para cada asignatura, como matemáticas o biología, y SkillQuest lleva un registro del tiempo, los XP y las estadísticas por separado para cada una.'
       },
       {
         question: '¿Qué temporizador es el mejor para estudiar?',
@@ -4030,7 +4030,7 @@ pages.it = {
         body:
           'SkillQuest orienta ogni sessione verso un’abilità, così lavoro, apprendimento e hobby diventano sviluppo visibile.',
         bullets: [
-          'Usa abilità iniziali o crea abilità personalizzate.',
+          'Scegli tra 185 abilità, ognuna con la sua icona.',
           'Monitora studio, sport, musica, lettura, programmazione e lavoro creativo.',
           'Combina timer con XP, livelli e giorni attivi.',
           'Vedi quali abilità ricevono davvero attenzione.'
@@ -4068,7 +4068,7 @@ pages.it = {
       {
         question: 'Posso creare abilità personalizzate?',
         answer:
-          'Sì. SkillQuest supporta abilità personalizzate, così l’app si adatta alla tua routine reale.'
+          'No. Scegli da un elenco fisso di 185 abilità, dalla lettura alla programmazione.'
       },
       {
         question: 'SkillQuest è un habit tracker?',
@@ -4351,9 +4351,9 @@ pages.it = {
       {
         title: 'Tieni traccia del tempo dedicato allo studio per materia, non solo del totale',
         body:
-          'Considera ogni materia o esame come un’abilità a sé stante, così potrai vedere esattamente come si ripartisce il tempo dedicato allo studio, invece di avere solo un numero complessivo.',
+          'Scegli un’abilità per ogni materia, così potrai vedere esattamente come si ripartisce il tempo dedicato allo studio, invece di avere solo un numero complessivo.',
         bullets: [
-          'Crea un’abilità per materia, corso o esame.',
+          'Scegli un’abilità per materia, come matematica, biologia o storia.',
           'Scegli tra Pomodoro, Deep Work o Flowtime a seconda dell\'attività.',
           'Visualizza la cronologia delle sessioni e i totali per materia.',
         ]
@@ -4383,7 +4383,7 @@ pages.it = {
       {
         question: 'Posso tenere traccia del tempo dedicato allo studio per ogni materia?',
         answer:
-          'Sì. Crea un\'abilità per ogni materia o esame, e SkillQuest tiene traccia del tempo, degli XP e delle statistiche separatamente per ciascuna di esse.'
+          'Sì. Scegli un’abilità per ogni materia, come matematica o biologia, e SkillQuest tiene traccia del tempo, degli XP e delle statistiche separatamente per ciascuna di esse.'
       },
       {
         question: 'Qual è il timer migliore per studiare?',

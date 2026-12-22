@@ -330,3 +330,16 @@ test('the support page and the family guide state no minimum age of 13', async (
     assert.ok(guides.includes(range), `family guide: ${range}`);
   }
 });
+
+test('no guide promises custom skills and no blog post says guest progress is lost', async () => {
+  // The app has a fixed list of 185 skills, and offers to add guest progress
+  // to an account that is created later.
+  const custom = /(oder|Oder) erstelle eigene|unterstützt eigene|Erstelle [^.]{0,40}(Skill|Fertigkeit|Fähigkeit)|(Crée|crée) (une compétence|les tiennes)|compétences personnalisées|(Crea|crea) (una habilidad|las tuyas|un.abilità|abilità)|habilidades personalizadas|supporta abilità|(Create|create) a skill|custom skills|(Maak|maak) een (eigen )?skill/;
+  const lost = /does not (transfer|move)|verhuist niet mee|gaat niet over|wird nicht (auf|in) ein|ne se transfère pas|n'est pas transférée|no se transfiere|non vengono trasferiti/i;
+  for (const locale of locales) {
+    for (const page of features.getFeatureLandingPages(locale)) {
+      assert.doesNotMatch(JSON.stringify(page), custom, `${locale}/${page.slug}`);
+    }
+    assert.doesNotMatch(await read(`src/content/blog/${locale}.json`), lost, `${locale} blog`);
+  }
+});
