@@ -6,7 +6,7 @@
   "retired": [],
   "locales": {
     "nl": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "c9082508-b177-40e2-a451-a22bee832602",
       "fingerprint": "2ac78896511387bef92bfd0d729f9b1cdad15c73c7f9873e26bea95c16fe92d6",
       "subject": "Blijven oefenen in de schoolvakantie? 6 tips om samen te beslissen",
@@ -28,7 +28,7 @@
       ]
     },
     "en": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "a6c36def-076c-42e7-9256-2bfc5806ab6f",
       "fingerprint": "01ed645736e4274a4b7252f8b8e3f7a11f00548edd339ed137998423fd6f82cd",
       "subject": "Should your child practice during the school holidays? 6 tips for deciding together",
@@ -50,7 +50,7 @@
       ]
     },
     "de": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "c7e72958-17d4-4c39-ba96-f7af47012f68",
       "fingerprint": "d12b86de146287a1bf71cc3ad20e65a78bb97a83b06df87486fa166558086fdd",
       "subject": "Sollen Kinder in den Ferien üben? 6 Tipps für eine gemeinsame Entscheidung",
@@ -72,7 +72,7 @@
       ]
     },
     "fr": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "5dec8680-b828-414f-9dd8-ad3764547f0a",
       "fingerprint": "1b4e5779191bc932756a3aac8ca3d2801deed5358a6a388a164963dc44abc1fa",
       "subject": "Ton enfant doit-il s'entraîner pendant les vacances scolaires ? 6 conseils pour décider ensemble",
@@ -94,7 +94,7 @@
       ]
     },
     "es": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "48716fd2-b6f8-4b2e-ae07-9f745e9aa1f0",
       "fingerprint": "47243ec092b5b62e845df847544021bef06aca0f206d27cacf0702f3a7a7ae01",
       "subject": "¿Deben los niños practicar en vacaciones? 6 consejos para decidirlo en familia",
@@ -116,7 +116,7 @@
       ]
     },
     "it": {
-      "status": "draft",
+      "status": "expired",
       "broadcastId": "e46a3a97-bb03-4285-a54a-4300a63600cf",
       "fingerprint": "0209daff9ac390e491c724be841fc33a9d2b0869d4358257e2c0e689d45a8a20",
       "subject": "Il bambino deve esercitarsi durante le vacanze scolastiche? 6 consigli per decidere insieme",
@@ -137,5 +137,6 @@
         "App: versie 1.0.7"
       ]
     }
-  }
+  },
+  "expiredReason": "age"
 }
