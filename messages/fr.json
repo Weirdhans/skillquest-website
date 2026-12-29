@@ -50,7 +50,7 @@
       },
       "conservationDesDonnes": {
         "title": "Conservation des Données",
-        "content": "<p>Nous conservons tes données uniquement aussi longtemps que nécessaire :</p>\n<ul>\n<li><strong>Analyses du site web :</strong> Indéfiniment (anonymisées, aucune identification personnelle)</li>\n<li><strong>Newsletter :</strong> Tant que tu es abonné ; après ton désabonnement, uniquement la mention « désabonné » et la preuve de ton consentement, jusqu'à ce que tu nous demandes de les supprimer (voir Newsletter)</li>\n<li><strong>Compteurs contre l'utilisation abusive du formulaire de newsletter :</strong> 24 heures maximum</li>\n<li><strong>Compteurs contre l'utilisation abusive de la page web de suppression de compte :</strong> Un code irréversible (hachage) de l'adresse e-mail saisie et de ton adresse IP, jamais les adresses elles-mêmes. Les codes de plus de 24 heures sont supprimés la prochaine fois que quelqu'un utilise la page</li>\n<li><strong>Compteurs contre l'utilisation abusive du code de connexion d'un enfant :</strong> Si quelqu'un saisit un mauvais code de connexion, nous conservons un code irréversible (hachage) de l'adresse IP, jamais l'adresse elle-même. Les codes de plus de 24 heures sont supprimés la prochaine fois que quelqu'un saisit un code de connexion</li>\n<li><strong>E-mails que tu nous envoies :</strong> Maximum 2 ans à des fins de support client</li>\n<li><strong>Données de compte d'application :</strong> Jusqu'à la suppression de ton compte</li>\n<li><strong>Suppression du compte :</strong> Dans l'application ou sur app.skill-quest.app/delete-account. Sur cette page web, ce n'est pas possible tant que ton autorisation pour un enfant est encore en vigueur, ou tant qu'il y a d'autres adultes dans un groupe familial dont tu es propriétaire. La page explique alors ce que tu dois faire d'abord. Le compte et ses données sont supprimés après 7 jours ; d'ici là, la suppression peut être annulée. Ne sont pas supprimées à ce moment-là : la preuve de la décision d'un parent (voir ci-dessous), les informations sur un achat qui est aussi lié à un autre compte encore existant (voir 3.7), les données sur ton téléphone (voir 3.10), l'identifiant que Google Firebase a attribué à l'application sur ton téléphone, et les copies dans les sauvegardes et dans les journaux de nos prestataires, jusqu'à leur expiration. Les e-mails que tu nous as envoyés (2 ans au maximum) et une inscription à la newsletter restent aussi ; ils sont indépendants de ton compte.</li>\n<li><strong>Adresse e-mail d'un parent :</strong> La copie conservée pour une demande d'autorisation est supprimée dès qu'elle n'est plus nécessaire (voir 3.8). Un compte que nous avons créé pour un parent garde son adresse e-mail jusqu'à ce que le parent le supprime.</li>\n<li><strong>Preuve de la décision d'un parent :</strong> Jusqu'à un an après que l'enfant a atteint l'âge du consentement du pays ; en cas de refus, ou lorsqu'une personne indique qu'il ne s'agit pas de son enfant, un an après la décision. Si nous ne connaissons pas la date de naissance, nous retenons la date la plus tardive possible. En l'absence de réponse, ou si un oui n'est pas utilisé dans les 30 jours, nous conservons la demande encore un an, sans l'adresse e-mail ni le pseudo.</li>\n<li><strong>Notre propre comptabilité :</strong> Aussi longtemps que la loi fiscale l'exige</li>\n</ul>\n<p>Tu peux demander la suppression de tes données à tout moment.</p>"
+        "content": "<p>Nous conservons tes données uniquement aussi longtemps que nécessaire :</p>\n<ul>\n<li><strong>Analyses du site web :</strong> Indéfiniment (anonymisées, aucune identification personnelle)</li>\n<li><strong>Newsletter :</strong> Tant que tu es abonné ; après ton désabonnement, uniquement la mention « désabonné » et la preuve de ton consentement, jusqu'à ce que tu nous demandes de les supprimer (voir Newsletter)</li>\n<li><strong>Compteurs contre l'utilisation abusive du formulaire de newsletter :</strong> 24 heures maximum</li>\n<li><strong>Compteurs contre l'utilisation abusive de la page web de suppression de compte :</strong> Un code irréversible (hachage) de l'adresse e-mail saisie et de ton adresse IP, jamais les adresses elles-mêmes. Les codes de plus de 24 heures sont supprimés la prochaine fois que quelqu'un utilise la page</li>\n<li><strong>Compteurs contre l'utilisation abusive du code de connexion d'un enfant :</strong> Si quelqu'un saisit un mauvais code de connexion, nous conservons un code irréversible (hachage) de l'adresse IP, jamais l'adresse elle-même. Les codes de plus de 24 heures sont supprimés la prochaine fois que quelqu'un saisit un code de connexion</li>\n<li><strong>E-mails que tu nous envoies :</strong> Maximum 2 ans à des fins de support client</li>\n<li><strong>Données de compte d'application :</strong> Jusqu'à la suppression de ton compte</li>\n<li><strong>Suppression du compte :</strong> Dans l'application ou sur app.skill-quest.app/delete-account. Sur cette page web, ce n'est pas possible tant que ton autorisation pour un enfant est encore en vigueur, ou tant qu'il y a d'autres adultes dans un groupe familial dont tu es propriétaire. La page explique alors ce que tu dois faire d'abord. Le compte et ses données sont supprimés après 7 jours ; d'ici là, la suppression peut être annulée. Ne sont pas supprimés à ce moment-là : la demande d'autorisation adressée à un parent (avec la tranche d'âge, généralement le pays, et parfois le pseudo et la date à laquelle la tranche d'âge prend fin) et la preuve de la décision du parent (voir ci-dessous), l'e-mail que nous avons reçu au sujet d'un signalement urgent (voir 3.4), les informations sur un achat qui est aussi lié à un autre compte encore existant (voir 3.7), les données sur ton téléphone (voir 3.10), l'identifiant que Google Firebase a attribué à l'application sur ton téléphone, et les copies dans les sauvegardes et dans les journaux de nos prestataires, jusqu'à leur expiration. Les e-mails que tu nous as envoyés (2 ans au maximum) et une inscription à la newsletter restent aussi ; ils sont indépendants de ton compte.</li>\n<li><strong>Adresse e-mail d'un parent :</strong> La copie conservée pour une demande d'autorisation est supprimée dès qu'elle n'est plus nécessaire (voir 3.8). Un compte que nous avons créé pour un parent garde son adresse e-mail jusqu'à ce que le parent le supprime.</li>\n<li><strong>Preuve de la décision d'un parent :</strong> Jusqu'à un an après que l'enfant a atteint l'âge du consentement du pays ; en cas de refus, ou lorsqu'une personne indique qu'il ne s'agit pas de son enfant, un an après la décision. Si nous ne connaissons pas la date de naissance, nous retenons la date la plus tardive possible. En l'absence de réponse, ou si un oui n'est pas utilisé dans les 30 jours, nous conservons la demande encore un an, sans l'adresse e-mail ni le pseudo.</li>\n<li><strong>Notre propre comptabilité :</strong> Aussi longtemps que la loi fiscale l'exige</li>\n</ul>\n<p>Tu peux demander la suppression de tes données à tout moment.</p>"
       },
       "enfantsEtConfidentialit": {
         "title": "Enfants et Confidentialité",
@@ -73,54 +73,54 @@
   "deleteAccount": {
     "meta": {
       "title": "Suppression de compte - SkillQuest",
-      "description": "Comment supprimer votre compte SkillQuest et les données qui y sont liées."
+      "description": "Comment supprimer ton compte SkillQuest et les données qui y sont liées."
     },
     "heading": "Suppression de compte",
-    "subtitle": "Supprimez votre compte SkillQuest et les données qui y sont liées.",
+    "subtitle": "Supprime ton compte SkillQuest et les données qui y sont liées.",
     "lastUpdatedLabel": "Dernière mise à jour",
     "lastUpdated": "2026-12-30",
-    "intro": "Dans l'application SkillQuest, vous pouvez supprimer votre compte via Paramètres > Aide et à propos de SkillQuest > Supprimer le compte. Sans l'application, utilisez notre page de suppression : saisissez l'adresse e-mail de votre compte et nous vous envoyons un code pour vérifier que le compte vous appartient. Sur cette page, ce n'est pas possible tant que votre autorisation pour un enfant est encore en vigueur, ou tant qu'il y a d'autres adultes dans un groupe familial dont vous êtes propriétaire. La page explique alors ce que vous devez faire d'abord. Votre compte et vos données sont supprimés après 7 jours, et vous pouvez annuler d'ici là. Si cela ne fonctionne pas pour vous, vous pouvez toujours nous le demander par e-mail.",
+    "intro": "Dans l'application SkillQuest, tu peux supprimer ton compte via Paramètres > Aide et à propos de SkillQuest > Supprimer le compte. Sans l'application, utilise notre page de suppression : saisis l'adresse e-mail de ton compte et nous t'envoyons un code pour vérifier que le compte t'appartient. Sur cette page, ce n'est pas possible tant que ton autorisation pour un enfant est encore en vigueur, ou tant qu'il y a d'autres adultes dans un groupe familial dont tu es propriétaire. La page explique alors ce que tu dois faire d'abord. Ton compte et tes données sont supprimés après 7 jours, et tu peux annuler d'ici là. Si cela ne fonctionne pas pour toi, tu peux toujours nous le demander par e-mail.",
     "emailSubject": "Demande de suppression de compte SkillQuest",
     "cta": {
-      "title": "Supprimer votre compte sans l'application",
-      "description": "Sur notre page de suppression, vous saisissez l'adresse e-mail de votre compte. Nous envoyons un code à cette adresse pour vérifier que le compte vous appartient.",
+      "title": "Supprimer ton compte sans l'application",
+      "description": "Sur notre page de suppression, tu saisis l'adresse e-mail de ton compte. Nous envoyons un code à cette adresse pour vérifier que le compte t'appartient.",
       "button": "Aller à la page de suppression"
     },
     "sections": {
       "howToRequest": {
-        "title": "Ou demandez-le-nous par e-mail",
+        "title": "Ou demande-le-nous par e-mail",
         "steps": {
-          "email": "Envoyez un e-mail à {email} depuis l'adresse e-mail associée à votre compte SkillQuest.",
-          "subject": "Utilisez l'objet : \"{subject}\".",
-          "includeTitle": "Incluez les informations suivantes dans votre e-mail :",
+          "email": "Envoie un e-mail à {email} depuis l'adresse e-mail associée à ton compte SkillQuest.",
+          "subject": "Utilise l'objet : \"{subject}\".",
+          "includeTitle": "Indique les informations suivantes dans ton e-mail :",
           "includeItems": {
-            "accountEmail": "L'adresse e-mail de votre compte SkillQuest",
-            "platform": "Votre plateforme (Android/iOS)",
-            "optionalDetails": "Facultatif : votre nom d'utilisateur/ID utilisateur et tout détail pouvant nous aider à retrouver votre compte"
+            "accountEmail": "L'adresse e-mail de ton compte SkillQuest",
+            "platform": "Ta plateforme (Android/iOS)",
+            "optionalDetails": "Facultatif : ton nom d'utilisateur/ID utilisateur et tout détail pouvant nous aider à retrouver ton compte"
           },
-          "verification": "Pour protéger votre compte, nous pouvons vous demander de vérifier que vous en êtes bien le propriétaire avant la suppression.",
+          "verification": "Pour protéger ton compte, nous pouvons te demander de vérifier que tu en es bien le propriétaire avant la suppression.",
           "processing": "Nous confirmerons la réception puis traiterons la demande de suppression."
         }
       },
       "whatWillBeDeleted": {
         "title": "Quelles données seront supprimées",
         "items": {
-          "account": "Votre compte et les informations de profil (par ex. e-mail, nom d'affichage, avatar).",
-          "progress": "Vos données de compétences et de progression stockées dans notre backend (sessions, XP, jours actifs et historique).",
-          "social": "Vos données sociales stockées dans notre backend (amis et défis).",
-          "push": "Les jetons de notifications push liés à votre compte."
+          "account": "Ton compte et les informations de profil (par ex. e-mail, nom d'affichage, avatar).",
+          "progress": "Tes données de compétences et de progression stockées dans notre backend (sessions, XP, jours actifs et historique).",
+          "social": "Tes données sociales stockées dans notre backend (amis et défis).",
+          "push": "Les jetons de notifications push liés à ton compte."
         }
       },
       "whatWeMayRetain": {
         "title": "Quelles données pouvons-nous conserver",
-        "note": "Certaines informations peuvent être conservées si cela est requis pour des raisons légales, de sécurité ou de prévention de la fraude. Les éléments suivants restent aussi après la suppression : les données sur votre téléphone (jusqu'à ce que vous supprimiez l'application), l'identifiant que Google Firebase a attribué à l'application sur votre téléphone, les informations sur un achat qui est aussi lié à un autre compte encore existant, et les copies dans les sauvegardes et dans les journaux de nos prestataires, jusqu'à leur expiration. Notre politique de confidentialité en dit plus à ce sujet.",
+        "note": "Certaines informations peuvent être conservées si cela est requis pour des raisons légales, de sécurité ou de prévention de la fraude. Les éléments suivants restent aussi après la suppression : les données sur ton téléphone (jusqu'à ce que tu supprimes l'application), l'identifiant que Google Firebase a attribué à l'application sur ton téléphone, les informations sur un achat qui est aussi lié à un autre compte encore existant, l'e-mail que nous avons reçu si quelqu'un a envoyé un signalement urgent à ton sujet, et les copies dans les sauvegardes et dans les journaux de nos prestataires, jusqu'à leur expiration. Notre politique de confidentialité en dit plus à ce sujet.",
         "items": {
           "payments": "Les enregistrements de paiement et de transaction gérés par les boutiques d'applications et les prestataires de paiement (par ex. reçus d'achat).",
-          "subscriptions": "Les abonnements sont gérés par Google Play / Apple. La suppression du compte n'annule pas automatiquement les abonnements ; veuillez annuler dans la boutique si nécessaire.",
+          "subscriptions": "Les abonnements sont gérés par Google Play / Apple. La suppression du compte n'annule pas automatiquement les abonnements ; annule dans la boutique si nécessaire.",
           "support": "Les communications avec le support (par ex. e-mails) pendant une durée maximale de 2 ans à des fins de service client.",
           "security": "Les journaux de sécurité et de prévention de la fraude, selon les besoins pour protéger nos services.",
-          "analytics": "Des analyses agrégées et anonymisées qui ne peuvent pas vous être rattachées.",
-          "parentProof": "Si un parent a donné ou refusé une autorisation pour un enfant : la preuve de cette décision (ce qui a été décidé, quand, ainsi que l'adresse IP et les informations du navigateur du parent), comme décrit dans notre politique de confidentialité.",
+          "analytics": "Des analyses agrégées et anonymisées qui ne peuvent pas t'être rattachées.",
+          "parentProof": "Si un parent a donné ou refusé une autorisation pour un enfant : la demande (avec la tranche d'âge, généralement le pays, et parfois le pseudo et la date à laquelle la tranche d'âge prend fin) et la preuve de cette décision (ce qui a été décidé, quand, ainsi que l'adresse IP et les informations du navigateur du parent), comme décrit dans notre politique de confidentialité.",
           "newsletter": "La newsletter : si tu t'es abonné à la newsletter de SkillQuest, cet abonnement est distinct de ton compte. Il reste actif jusqu'à ce que tu te désabonnes avec le lien présent dans chaque newsletter. Si tu nous demandes par e-mail de supprimer toutes tes données, nous te retirons aussi de la liste de la newsletter."
         }
       },
@@ -131,7 +131,7 @@
       },
       "contact": {
         "title": "Contact",
-        "body": "Si vous avez des questions ou des difficultés, contactez-nous à {email}."
+        "body": "Si tu as des questions ou des difficultés, contacte-nous à {email}."
       }
     },
     "emailButton": "Envoyer un e-mail"
