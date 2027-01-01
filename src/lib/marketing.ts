@@ -197,8 +197,19 @@ export function createPageMetadata({
   };
 }
 
+function offer(name: string, description: string, amount: keyof typeof PRICE_AMOUNTS) {
+  return {
+    '@type': 'Offer',
+    name,
+    description,
+    price: String(PRICE_AMOUNTS[amount]),
+    priceCurrency: 'EUR'
+  };
+}
+
 export function softwareApplicationJsonLd(locale: Locale) {
   const copy = getMarketingCopy(locale);
+  const [family, premium, free] = copy.pricing.plans;
 
   return {
     '@context': 'https://schema.org',
@@ -211,37 +222,13 @@ export function softwareApplicationJsonLd(locale: Locale) {
     applicationCategory: 'HealthApplication',
     operatingSystem: 'iOS, Android',
     inLanguage: languageTags[locale],
+    // The plan names and the period ("€ 6,99/maand") come from the price page.
     offers: [
-      {
-        '@type': 'Offer',
-        name: 'Free download',
-        price: String(PRICE_AMOUNTS.free),
-        priceCurrency: 'EUR'
-      },
-      {
-        '@type': 'Offer',
-        name: 'Premium monthly',
-        price: String(PRICE_AMOUNTS.premiumMonthly),
-        priceCurrency: 'EUR'
-      },
-      {
-        '@type': 'Offer',
-        name: 'Premium yearly',
-        price: String(PRICE_AMOUNTS.premiumYearly),
-        priceCurrency: 'EUR'
-      },
-      {
-        '@type': 'Offer',
-        name: 'Family monthly',
-        price: String(PRICE_AMOUNTS.familyMonthly),
-        priceCurrency: 'EUR'
-      },
-      {
-        '@type': 'Offer',
-        name: 'Family yearly',
-        price: String(PRICE_AMOUNTS.familyYearly),
-        priceCurrency: 'EUR'
-      }
+      offer(free.name, free.cadence, 'free'),
+      offer(family.name, family.price, 'familyMonthly'),
+      offer(family.name, family.cadence, 'familyYearly'),
+      offer(premium.name, premium.price, 'premiumMonthly'),
+      offer(premium.name, premium.cadence, 'premiumYearly')
     ],
     downloadUrl: APP_STORE_LISTING_URL,
     sameAs: [APP_STORE_LISTING_URL, ANDROID_STORE_URL]
@@ -333,7 +320,8 @@ export const marketingCopy = {
       note:
         'A family group is free and shows parents how long each child practiced in the last 7 days. The tools above need a Family subscription.',
       cta: 'View Family plan',
-      imageAlt: 'Make a practice schedule together'
+      imageAlt:
+        'Screenshot of a child’s practice schedule and rewards in SkillQuest'
     },
     product: {
       heading: 'Real progress, not another vague habit list',
@@ -691,7 +679,8 @@ export const marketingCopy = {
       note:
         'Een familiegroep is gratis en laat ouders zien hoe lang elk kind de afgelopen 7 dagen heeft geoefend. Voor de functies hierboven heb je een familieabonnement nodig.',
       cta: 'Bekijk Familie',
-      imageAlt: 'Maak samen een oefenschema'
+      imageAlt:
+        'Screenshot van het oefenschema en de beloningen van een kind in SkillQuest'
     },
     product: {
       heading: 'Echte voortgang, geen vage gewoontelijst',
@@ -1049,7 +1038,8 @@ export const marketingCopy = {
       note:
         'Eine Familiengruppe ist kostenlos und zeigt Eltern, wie lange jedes Kind in den letzten 7 Tagen geübt hat. Für die Funktionen oben brauchst du ein Familienabo.',
       cta: 'Familienabo ansehen',
-      imageAlt: 'Macht zusammen einen Übungsplan'
+      imageAlt:
+        'Screenshot mit dem Übungsplan und den Belohnungen eines Kindes in SkillQuest'
     },
     product: {
       heading: 'Echter Fortschritt statt vager Gewohnheitsliste',
@@ -1407,7 +1397,8 @@ export const marketingCopy = {
       note:
         'Un groupe familial est gratuit et montre aux parents combien de temps chaque enfant a pratiqué au cours des 7 derniers jours. Pour les outils ci-dessus, il faut l’abonnement familial.',
       cta: 'Voir l’abonnement familial',
-      imageAlt: 'Crée un programme avec ton enfant'
+      imageAlt:
+        'Capture d’écran du programme d’entraînement et des récompenses d’un enfant dans SkillQuest'
     },
     product: {
       heading: 'Des progrès réels, pas une simple liste d’habitudes',
@@ -1765,7 +1756,8 @@ export const marketingCopy = {
       note:
         'El grupo familiar es gratis y muestra a los padres cuánto tiempo ha practicado cada hijo o hija en los últimos 7 días. Las funciones de arriba requieren la suscripción familiar.',
       cta: 'Ver Familia',
-      imageAlt: 'Crea un plan de práctica en familia'
+      imageAlt:
+        'Captura de pantalla del plan de práctica y las recompensas de un niño en SkillQuest'
     },
     product: {
       heading: 'Progreso real, no otra lista vaga de hábitos',
@@ -2123,7 +2115,8 @@ export const marketingCopy = {
       note:
         'Il gruppo famiglia è gratis e mostra ai genitori per quanto tempo ogni figlio si è esercitato negli ultimi 7 giorni. Per le funzioni qui sopra serve l’abbonamento Famiglia.',
       cta: 'Vedi il piano Famiglia',
-      imageAlt: 'Crea un programma con tuo figlio'
+      imageAlt:
+        'Screenshot del programma di esercitazione e dei premi di un bambino in SkillQuest'
     },
     product: {
       heading: 'Progressi reali, non un’altra lista vaga di abitudini',

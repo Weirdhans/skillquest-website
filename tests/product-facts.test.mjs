@@ -226,6 +226,17 @@ test('the pricing page leads with Family and names what each plan gives, in ever
   }
 });
 
+test('the offers for search engines have the plan names and prices of the price page, in every locale', () => {
+  for (const locale of locales) {
+    const {offers} = marketing.softwareApplicationJsonLd(locale);
+    const [family, premium, free] = planNames[locale];
+    assert.deepEqual(offers.map((item) => item.name), [free, family, family, premium, premium], locale);
+    for (const item of offers.slice(1)) {
+      assert.ok(item.description.replace(',', '.').includes(item.price), `${locale}: ${item.description}`);
+    }
+  }
+});
+
 test('no page still says that Premium is only themes, or names compliments', async () => {
   // True until app 1.0.10. Compliments became encouragements, rewards and a
   // practice schedule in 1.0.13.
@@ -253,10 +264,9 @@ test('the plans have the name that the app and the stores use, in every locale',
   }
 });
 
-test('no guide or pricing text says a timer technique, own duration or statistics need Premium', () => {
+test('no guide or pricing text says a timer technique, an own duration or the basic statistics need Premium', () => {
   const premiumClaim = [
     /Premium (?:unlocks|timer techniques|focus sessions)/i,
-    /(?:Deeper|expanded) (?:insights|statistics) with Premium/i,
     /part of (?:the )?Premium/i,
     /belong to Premium/i,
     /Included with Premium/i
@@ -270,6 +280,13 @@ test('no guide or pricing text says a timer technique, own duration or statistic
     const text = JSON.stringify(features.getFeatureLandingPages(locale)) +
       JSON.stringify(marketing.getMarketingCopy(locale));
     assert.doesNotMatch(text, /\b78\b/, `${locale}: the catalog has more than 180 skills, not 78`);
+
+    const [family, premium, free] = marketing.getMarketingCopy(locale).pricing.plans.map((plan) => plan.groups[0].features);
+    const techniques = /Pomodoro|Deep Work|Flowtime|EMOM/;
+    assert.match(free[0], techniques, `${locale}: the timer techniques are free, without an account`);
+    for (const feature of [...family, ...premium]) {
+      assert.doesNotMatch(feature, techniques, `${locale}: no paid plan claims a timer technique`);
+    }
   }
 });
 
@@ -279,7 +296,7 @@ test('the Deep Work guide sends visitors to the download page, not to Premium', 
   assert.doesNotMatch(template, /deep-work-flowtime'\) return '\/pricing'/);
 });
 
-test('the support FAQ does not tie timer techniques or statistics to a plan', async () => {
+test('the support FAQ does not say that timer techniques depend on a plan', async () => {
   const support = await read('src/app/[locale]/support/page.tsx');
   assert.doesNotMatch(
     support,
