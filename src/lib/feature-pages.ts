@@ -90,7 +90,7 @@ const featureOverviewCopy: Record<Locale, FeatureOverviewCopy> = {
     eyebrow: 'Functies per behoefte',
     title: 'Ontdek hoe SkillQuest helpt in echte routines',
     body:
-      'Van focus timers tot Family-tools: deze pagina’s leggen uit wat SkillQuest doet, voor wie het werkt en welke voortgang zichtbaar wordt.',
+      'Van focustimers tot familie-tools: deze pagina’s leggen uit wat SkillQuest doet, voor wie het werkt en welke voortgang zichtbaar wordt.',
     cta: 'Bekijk functie',
     guidesCta: 'Bekijk alle guides'
   },
@@ -106,7 +106,7 @@ const featureOverviewCopy: Record<Locale, FeatureOverviewCopy> = {
     eyebrow: 'Funktionen nach Bedarf',
     title: 'So hilft SkillQuest in echten Routinen',
     body:
-      'Von Fokus-Timern bis zu Family-Tools: Diese Seiten zeigen, was SkillQuest kann, wem es hilft und welcher Fortschritt sichtbar wird.',
+      'Von Fokus-Timern bis zu Familienfunktionen: Diese Seiten zeigen, was SkillQuest kann, wem es hilft und welcher Fortschritt sichtbar wird.',
     cta: 'Funktion ansehen',
     guidesCta: 'Alle Guides ansehen'
   },
@@ -114,7 +114,7 @@ const featureOverviewCopy: Record<Locale, FeatureOverviewCopy> = {
     eyebrow: 'Fonctions par usage',
     title: 'Découvre comment SkillQuest t’aide au quotidien',
     body:
-      'Des minuteurs de concentration aux outils Family, ces pages expliquent ce que fait SkillQuest, à qui elle s’adresse et quels progrès deviennent visibles.',
+      'Des minuteurs de concentration aux outils de l’abonnement familial, ces pages expliquent ce que fait SkillQuest, à qui elle s’adresse et quels progrès deviennent visibles.',
     cta: 'Voir la fonction',
     guidesCta: 'Voir tous les guides'
   },
@@ -122,7 +122,7 @@ const featureOverviewCopy: Record<Locale, FeatureOverviewCopy> = {
     eyebrow: 'Funciones por necesidad',
     title: 'Descubre cómo SkillQuest ayuda en rutinas reales',
     body:
-      'Desde temporizadores de enfoque hasta herramientas Family, estas páginas explican qué hace SkillQuest, a quién ayuda y qué progreso se vuelve visible.',
+      'Desde temporizadores de concentración hasta las herramientas de Familia, estas páginas explican qué hace SkillQuest, a quién ayuda y qué progreso se vuelve visible.',
     cta: 'Ver función',
     guidesCta: 'Ver todas las guías'
   },
@@ -130,7 +130,7 @@ const featureOverviewCopy: Record<Locale, FeatureOverviewCopy> = {
     eyebrow: 'Funzioni per ogni esigenza',
     title: 'Scopri come SkillQuest ti aiuta ogni giorno',
     body:
-      'Dai timer di concentrazione agli strumenti Family, queste pagine spiegano cosa fa SkillQuest, a chi serve e quali progressi diventano visibili.',
+      'Dai timer di concentrazione agli strumenti del piano Famiglia, queste pagine spiegano cosa fa SkillQuest, a chi serve e quali progressi diventano visibili.',
     cta: 'Scopri la funzione',
     guidesCta: 'Vedi tutte le guide'
   }
@@ -173,20 +173,20 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
           'Every minute of reading earns 1 XP for the Reading skill. Over the weeks, those minutes become levels and statistics your child can look back on.',
         bullets: [
           'XP and levels for the Reading skill.',
-          'Statistics by day, week, month, and year.',
-          'Active days show how many days your child read.',
+          'Statistics by day and week, up to 30 days back.',
+          'With a free account, every day with at least 10 minutes of practice is an active day.',
           'The app rewards practice, not performance.'
         ]
       },
       {
         title: 'Start free, add Family when you want it',
         body:
-          'You can start without an account and without paying. The Family plan is for parents who want to follow their child’s reading from their own phone.',
+          'You can start without an account and without paying. With a free account, you can make a family group and see how long your child practiced in the last 7 days. The Family plan adds full statistics and a timer on your own phone that counts for your child.',
         bullets: [
           'Guest Mode: no account or email needed to try it.',
           'Free to install, with no ads.',
-          'With Family, you can start the timer on your own phone, and the minutes count toward your child’s progress.',
-          'Family is EUR 6.99/month or EUR 69.99/year.'
+          'With Family, you also see a weekly report and can send encouragements or agree on rewards.',
+          'Family is €6.99/month or €69.99/year, with Premium for up to 6 members.'
         ]
       }
     ],
@@ -199,7 +199,7 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
       {
         question: 'Does the reading timer work without an account?',
         answer:
-          'Yes. With Guest Mode, your child can use the timer, earn XP, and see progress without an account. Progress is stored on the device, and it carries over if you create an account later. Family features need an account.'
+          'Yes. With Guest Mode, your child can use the timer, earn XP, and see progress without an account. Progress is stored on the device. If you create an account later, the app asks if you want to add it. Family features need an account.'
       },
       {
         question: 'Does my child need their own phone?',
@@ -214,7 +214,7 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
       {
         question: 'What does SkillQuest cost?',
         answer:
-          'Installing and using SkillQuest is free, and there are no ads. The Family plan, which lets a parent start timers for a child and see their statistics, is EUR 6.99/month or EUR 69.99/year.'
+          'SkillQuest is free to use, with no ads. Premium for one person is €3.99/month or €39.99/year. Family gives Premium to up to 6 members and adds tools for parents, for €6.99/month or €69.99/year.'
       }
     ]
   },
@@ -249,20 +249,20 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
           'Every minute earns 1 XP for the skill, so the effort counts, not the grade. Over the weeks, you and your child can see how much time went into homework.',
         bullets: [
           'XP and levels per skill.',
-          'Statistics by day, week, month, and year.',
-          'Active days show how many days your child put in the time.',
+          'Statistics by day and week, up to 30 days back.',
+          'With a free account, every day with at least 10 minutes of practice is an active day.',
           'Reading or an instrument can be tracked as separate skills.'
         ]
       },
       {
         title: 'Start free, add Family when you want it',
         body:
-          'You can start without an account and without paying. The Family plan is for parents who want to start the timer and follow progress from their own phone.',
+          'You can start without an account and without paying. With a free account, you can make a family group and see how long your child practiced in the last 7 days. The Family plan lets you start the timer on your own phone and see full statistics.',
         bullets: [
           'Guest Mode: no account or email needed to try it.',
           'Free to install, with no ads.',
-          'With Family, you can start the timer on your own phone and see your child’s statistics.',
-          'Family is EUR 6.99/month or EUR 69.99/year.'
+          'Family also has a weekly report, encouragements, rewards, and a practice schedule.',
+          'Family is €6.99/month or €69.99/year, with Premium for up to 6 members.'
         ]
       }
     ],
@@ -280,7 +280,7 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
       {
         question: 'Does the homework timer work without an account?',
         answer:
-          'Yes. With Guest Mode, your child can use the timer, earn XP, and see progress without an account. Progress is stored on the device, and it carries over if you create an account later. Family features need an account.'
+          'Yes. With Guest Mode, your child can use the timer, earn XP, and see progress without an account. Progress is stored on the device. If you create an account later, the app asks if you want to add it. Family features need an account.'
       },
       {
         question: 'Does my child need their own phone?',
@@ -290,7 +290,7 @@ const englishOnlyPages: Record<EnglishOnlyFeatureLandingSlug, FeatureLandingPage
       {
         question: 'What does SkillQuest cost?',
         answer:
-          'Installing and using SkillQuest is free, and there are no ads. The Family plan, which lets a parent start timers for a child and see their statistics, is EUR 6.99/month or EUR 69.99/year.'
+          'SkillQuest is free to use, with no ads. Premium for one person is €3.99/month or €39.99/year. Family gives Premium to up to 6 members and adds tools for parents, for €6.99/month or €69.99/year.'
       }
     ]
   }
@@ -300,15 +300,15 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
   nl: {
     'focus-timer': {
       slug: 'focus-timer',
-      eyebrow: 'Focus Timer',
-      title: 'Een focus timer die je voortgang bijhoudt',
+      eyebrow: 'Focustimer',
+      title: 'Een focustimer die je voortgang bijhoudt',
       metaTitle: 'Focus Timer App | Pomodoro, Deep Work en Flowtime | SkillQuest',
       metaDescription:
-        'Gebruik SkillQuest als focus timer voor Pomodoro, Deep Work, 52-17, Flowtime, Until Time en EMOM. Elke sessie telt mee voor XP, levels en voortgang.',
+        'Gebruik SkillQuest als focustimer voor Pomodoro, Deep Work, 52-17, Flowtime, Tot tijdstip en EMOM. Elke sessie telt mee voor XP, levels en voortgang.',
       summary:
         'Start een timer voor de vaardigheid waar je aan werkt. SkillQuest koppelt focusminuten aan XP, levels, statistieken en zichtbare groei.',
       cardSummary:
-        'Pomodoro, Deep Work, Flowtime en andere timermodi gekoppeld aan echte skill progressie.',
+        'Pomodoro, Deep Work, Flowtime en andere timermodi gekoppeld aan echte voortgang per vaardigheid.',
       screenshot: '02-focus-timer.png',
       primaryCta: 'Download SkillQuest',
       secondaryCta: 'Vergelijk abonnementen',
@@ -320,72 +320,72 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Pomodoro voor korte studie- en werksprints.',
             'Deep Work en 52-17 voor langere concentratieblokken.',
-            'Flowtime en Until Time voor flexibele sessies.',
+            'Flowtime en Tot tijdstip voor flexibele sessies.',
             'EMOM voor intervaltrainingen en actieve routines.'
           ]
         },
         {
-          title: 'Elke minuut telt mee voor een skill',
+          title: 'Elke minuut telt mee voor een vaardigheid',
           body:
-            'Een timer staat niet los van je voortgang. Je kiest eerst een skill en ziet daarna XP, levels en statistieken groeien.',
+            'Een timer staat niet los van je voortgang. Je kiest eerst een vaardigheid en ziet daarna XP, levels en statistieken groeien.',
           bullets: [
             'Verdien XP na afgeronde sessies.',
-            'Bekijk sessies per skill in je statistieken.',
-            'Gebruik smart breaks waar de timermodus dit ondersteunt.'
+            'Bekijk je tijd per vaardigheid in je statistieken.',
+            'Gebruik slimme pauzes waar de timermodus dit ondersteunt.'
           ]
         },
         {
           title: 'Elke techniek is gratis',
           body:
-            'Alle timertechnieken en je eigen duur zitten in de gratis app. Premium voegt alleen extra thema’s toe.',
+            'Alle timertechnieken en je eigen duur zijn gratis. Premium geeft je meer statistieken, doelen en thema’s.',
           bullets: [
             'Pomodoro, 52-17, Deep Work en Flowtime zonder kosten.',
             'Stel met Flowtime je eigen duur in.',
-            'Statistieken, XP en levels zijn ook gratis.',
-            'Premium kost EUR 3.99 per maand of EUR 39.99 per jaar en voegt extra thema’s toe.'
+            'XP, levels en statistieken per dag en week zijn ook gratis.',
+            'Premium kost € 3,99 per maand of € 39,99 per jaar, met je volledige geschiedenis, meer doelen en meer thema’s.'
           ]
         }
       ],
       faq: [
         {
-          question: 'Kan ik SkillQuest als Pomodoro timer gebruiken?',
+          question: 'Kan ik SkillQuest als Pomodoro-timer gebruiken?',
           answer:
-            'Ja. Pomodoro is een ondersteunde timermodus. SkillQuest voegt daar XP, levels en voortgang per skill aan toe.'
+            'Ja. Pomodoro is een ondersteunde timermodus. SkillQuest voegt daar XP, levels en voortgang per vaardigheid aan toe.'
         },
         {
           question: 'Welke timermodi ondersteunt SkillQuest?',
           answer:
-            'De app ondersteunt Pomodoro, 52-17, Deep Work, Flowtime, Until Time en EMOM. Ze zijn allemaal gratis.'
+            'De app ondersteunt Pomodoro, 52-17, Deep Work, Flowtime, Tot tijdstip en EMOM. Ze zijn allemaal gratis.'
         },
         {
           question: 'Wordt mijn focus automatisch opgeslagen?',
           answer:
-            'Afgeronde sessies worden gekoppeld aan de gekozen skill, zodat XP, statistieken en voortgang zichtbaar worden.'
+            'Afgeronde sessies worden gekoppeld aan de gekozen vaardigheid, zodat XP, statistieken en voortgang zichtbaar worden.'
         }
       ]
     },
     family: {
       slug: 'family',
-      eyebrow: 'Family',
+      eyebrow: 'Familie',
       title: 'Help kinderen oefenen met structuur, doelen en zichtbare voortgang',
-      metaTitle: 'Family App voor ouders | Timers, doelen en kindstatistieken | SkillQuest',
+      metaTitle: 'Familie-app voor ouders | Timers, doelen en kindstatistieken | SkillQuest',
       metaDescription:
-        'Met SkillQuest Family kunnen ouders timers starten voor kinderen, kindstatistieken bekijken, weekdoelen zetten en complimenten sturen.',
+        'Met SkillQuest Familie kunnen ouders timers starten voor kinderen, kindstatistieken bekijken, weekdoelen instellen en aanmoedigingen sturen.',
       summary:
-        'Family geeft ouders houvast zonder de voortgang van het kind over te nemen. Timers, doelen, XP en complimenten maken oefentijd concreet.',
+        'Familie geeft ouders houvast zonder de voortgang van het kind over te nemen. Timers, doelen, XP en aanmoedigingen maken oefentijd concreet.',
       cardSummary:
         'Ouders kunnen timers starten, kindstatistieken bekijken, doelen zetten en kinderen positief begeleiden.',
       screenshot: '08-family-progress.png',
-      primaryCta: 'Bekijk Family',
+      primaryCta: 'Bekijk Familie',
       secondaryCta: 'Download de app',
       sections: [
         {
           title: 'Ouders krijgen inzicht in oefentijd',
           body:
-            'Met Family kunnen ouders zien welke sessies zijn gestart en hoe voortgang zich ontwikkelt per skill.',
+            'Met Familie zien ouders afgeronde sessies en hoe de voortgang zich per vaardigheid ontwikkelt.',
           bullets: [
-            'Bekijk sessies, minuten, XP en actieve skills.',
-            'Zie recente activiteit en skill breakdown.',
+            'Bekijk sessies, minuten, XP en actieve vaardigheden.',
+            'Zie recente activiteit en de verdeling per vaardigheid.',
             'Gebruik voortgang als basis voor gesprekken over school, sport, muziek of creatief werk.'
           ]
         },
@@ -394,20 +394,20 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           body:
             'Ouders en eigenaars kunnen een timer starten voor een kind. De sessie wordt aan het kind gekoppeld, zodat de voortgang daar zichtbaar blijft.',
           bullets: [
-            'Kies een kind en skill vanuit de familieomgeving.',
+            'Kies een kind en een vaardigheid in de familieomgeving.',
             'Maak oefentijd een duidelijke volgende stap.',
-            'Het kind ziet timers die door ouders zijn gestart.'
+            'De timer loopt op je eigen telefoon en de tijd telt voor je kind.'
           ]
         },
         {
           title: 'Werk samen naar een doel',
           body:
-            'Family ondersteunt weekdoelen en complimenten, zodat begeleiding niet alleen uit controle bestaat.',
+            'Met Familie kun je weekdoelen instellen en aanmoedigingen sturen, zodat begeleiding niet alleen uit controle bestaat.',
           bullets: [
             'Zet doelen in minuten of sessies.',
-            'Volg voortgang richting het doel.',
-            'Stuur complimenten voor inzet en vooruitgang.',
-            'Family kost EUR 6.99 per maand of EUR 69.99 per jaar.'
+            'Bekijk een weekrapport per kind en krijg een bericht na het oefenen, als je dat aanzet.',
+            'Stuur een aanmoediging, spreek een beloning af of maak een oefenschema.',
+            'Familie kost € 6,99 per maand of € 69,99 per jaar, met Premium voor maximaal 6 leden.'
           ]
         }
       ],
@@ -415,67 +415,67 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Kunnen ouders timers voor kinderen starten?',
           answer:
-            'Ja. Met Family kunnen ouders en eigenaars timers starten voor kinderen binnen de familieomgeving.'
+            'Ja. Met Familie kunnen ouders en eigenaars timers starten voor kinderen binnen de familieomgeving.'
         },
         {
           question: 'Kan ik de voortgang van mijn kind zien?',
           answer:
-            'Ja. Family bevat kindstatistieken met sessies, minuten, XP, skill breakdown en recente activiteit.'
+            'Ja. In een gratis familiegroep zie je hoe lang je kind de afgelopen 7 dagen heeft geoefend. Met het familieabonnement zie je ook de volledige statistieken, met sessies, minuten, XP, een verdeling per vaardigheid en recente activiteit.'
         },
         {
-          question: 'Is Family hetzelfde als Premium?',
+          question: 'Is Familie hetzelfde als Premium?',
           answer:
-            'Nee. Family is een apart abonnement voor het hele huishouden. Het bevat de Premium-thema’s, plus gezinsbeheer, timers voor kinderen, kindstatistieken, doelen en complimenten.'
+            'Nee. Familie is een apart abonnement voor maximaal 6 leden, en iedereen krijgt Premium. Ouders kunnen ook een timer voor een kind starten, de volledige statistieken en een weekrapport bekijken, doelen instellen en aanmoedigingen sturen.'
         },
         {
           question: 'Voor welke leeftijd is SkillQuest bedoeld?',
           answer:
-            'SkillQuest is voor volwassenen en kinderen. Onder de toestemmingsleeftijd van je land (13 tot 16 jaar) heeft een kind toestemming van een ouder nodig voor een account. Met Family kan een ouder ook een timer voor het kind starten.'
+            'SkillQuest is voor volwassenen en kinderen. Onder de toestemmingsleeftijd van je land (13 tot 16 jaar) heeft een kind toestemming van een ouder nodig voor een account. Met Familie kan een ouder ook een timer voor het kind starten.'
         }
       ]
     },
     'skill-tracker': {
       slug: 'skill-tracker',
       eyebrow: 'Skill Tracker',
-      title: 'Track vaardigheden in plaats van losse taken',
+      title: 'Volg vaardigheden in plaats van losse taken',
       metaTitle: 'Skill Tracker App | XP, levels en oefentijd | SkillQuest',
       metaDescription:
         'SkillQuest is een skill tracker voor studie, sport, muziek, lezen, code, creatief werk en routines. Start timers en volg XP, levels en progressie.',
       summary:
         'SkillQuest helpt je kiezen waar je aan werkt, meet de tijd die je investeert en maakt groei zichtbaar per vaardigheid.',
       cardSummary:
-        'Kies een skill, start een timer en zie XP, levels en voortgang groeien.',
+        'Kies een vaardigheid, start een timer en zie XP, levels en voortgang groeien.',
       screenshot: '01-home-progress.png',
       primaryCta: 'Start gratis',
-      secondaryCta: 'Bekijk focus timers',
+      secondaryCta: 'Bekijk focustimers',
       sections: [
         {
           title: 'Gebouwd rond vaardigheden',
           body:
             'Gebruik SkillQuest voor studie, sport, muziek, lezen, programmeren, creatief werk of elke routine die oefening vraagt.',
           bullets: [
-            '185 skills om uit te kiezen, elk met een herkenbaar icoon.',
-            'Favorieten en meest gebruikte skills voor snelle toegang.',
-            'Skillnamen en zoekdata zijn meertalig ingericht.'
+            'Meer dan 180 vaardigheden, plus één eigen vaardigheid met een gratis account.',
+            'Met een gratis account kun je favorieten kiezen, zodat je die snel terugvindt.',
+            'Elke vaardigheid heeft een naam en uitleg in zes talen.'
           ]
         },
         {
           title: 'Van oefentijd naar progressie',
           body:
-            'Elke sessie kan XP, levels, actieve dagen en statistieken voeden. Daardoor zie je niet alleen wat je wilt doen, maar wat je echt hebt gedaan.',
+            'Elke sessie telt mee voor XP, levels, actieve dagen en statistieken. Daardoor zie je niet alleen wat je wilt doen, maar wat je echt hebt gedaan.',
           bullets: [
-            'XP en levels per skill.',
-            'Session reward na afgeronde focus.',
-            'Statistieken per periode en skill.'
+            'XP en levels per vaardigheid.',
+            'XP als beloning na een afgeronde sessie.',
+            'Statistieken per periode en vaardigheid.'
           ]
         },
         {
           title: 'Probeer zonder account',
           body:
-            'Guest Mode verlaagt de drempel. Je kunt starten voordat je een account maakt of voortgang synchroniseert.',
+            'De gastmodus verlaagt de drempel. Je kunt starten voordat je een account maakt of voortgang synchroniseert.',
           bullets: [
-            'Start direct met core skill tracking.',
-            'Maak later een account voor sync, vrienden en challenges.',
+            'Begin meteen met het bijhouden van je vaardigheden.',
+            'Maak later een gratis account voor sync, actieve dagen, vrienden en uitdagingen tussen volwassenen.',
             'Je voortgang wordt lokaal op je apparaat opgeslagen.'
           ]
         }
@@ -487,28 +487,28 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'SkillQuest kan routines ondersteunen, maar is sterker als skill tracker: elke focusminuut wordt gekoppeld aan een vaardigheid.'
         },
         {
-          question: 'Voor welke skills kan ik SkillQuest gebruiken?',
+          question: 'Voor welke vaardigheden kan ik SkillQuest gebruiken?',
           answer:
-            'Voor onder meer studie, sport, muziek, lezen, programmeren, creatief werk en persoonlijke routines.'
+            'Voor meer dan 180 vaardigheden, van studie, sport en muziek tot lezen, programmeren, creatief werk en persoonlijke routines. Met een account kun je ook eigen vaardigheden toevoegen: 1 gratis, tot 50 met Premium.'
         },
         {
           question: 'Kan ik gratis starten?',
           answer:
-            'Ja. SkillQuest bevat een gratis start met Guest Mode en core skill tracking.'
+            'Ja. Met de gastmodus kun je gratis en zonder account vaardigheden bijhouden.'
         }
       ]
     },
     'progress-statistics': {
       slug: 'progress-statistics',
-      eyebrow: 'Progress Tracking',
+      eyebrow: 'Voortgang bijhouden',
       title: 'Zie waar je tijd echt naartoe gaat',
-      metaTitle: 'Progress Tracking App | Statistieken, XP en skill breakdown | SkillQuest',
+      metaTitle: 'App om je voortgang bij te houden | Statistieken en XP | SkillQuest',
       metaDescription:
-        'Bekijk SkillQuest statistieken per dag, week, maand en jaar. Volg XP, sessies, minuten, skill breakdown en kindstatistieken met Family.',
+        'Bekijk SkillQuest-statistieken per dag en week, en met Premium per maand en jaar. Met Familie zien ouders ook de statistieken van hun kind.',
       summary:
-        'SkillQuest maakt oefentijd meetbaar met statistieken, skill breakdowns, XP, sessiehistorie en voortgang per periode.',
+        'SkillQuest maakt oefentijd meetbaar met statistieken, een verdeling per vaardigheid, XP en voortgang per periode. Met een gratis account zie je ook je sessies van de laatste 30 dagen.',
       cardSummary:
-        'Bekijk sessies, minuten, XP, skill breakdowns en trends per periode.',
+        'Bekijk sessies, minuten, de verdeling per vaardigheid en trends per periode.',
       screenshot: '04-statistics.png',
       primaryCta: 'Bekijk de app',
       secondaryCta: 'Vergelijk abonnementen',
@@ -516,11 +516,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Statistieken per periode',
           body:
-            'Bekijk je activiteit per dag, week, maand en jaar, zodat je patronen ziet in plaats van alleen losse sessies.',
+            'Bekijk je activiteit gratis per dag en week, tot 30 dagen terug. Met Premium bekijk je ook een maand, een jaar of alles bij elkaar, zodat je patronen over een langere periode ziet.',
           bullets: [
-            'Tijd, sessies en XP per periode.',
-            'Skill breakdown voor beter inzicht.',
-            'Progress reports en optionele meldingen voor terugkerende motivatie.'
+            'Oefentijd en sessies per periode.',
+            'Een verdeling per vaardigheid voor beter inzicht.',
+            'Met Premium of Familie: vergelijk periodes, bekijk je records en stel langetermijndoelen in.'
           ]
         },
         {
@@ -529,17 +529,17 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Naast tijd en XP telt SkillQuest de dagen waarop je minstens 10 minuten hebt geoefend.',
           bullets: [
             'Een gemiste dag haalt niets van je totaal af.',
-            'Alle statistieken zijn gratis; Premium voegt alleen extra thema’s toe.'
+            'Actieve dagen zijn gratis met een account.'
           ]
         },
         {
-          title: 'Inzicht voor gezinnen',
+          title: 'Inzicht voor families',
           body:
-            'Met Family kunnen ouders de voortgang van kinderen bekijken en oefentijd bespreekbaar maken.',
+            'Met Familie kunnen ouders de voortgang van kinderen bekijken en oefentijd bespreekbaar maken.',
           bullets: [
             'Kindstatistieken met sessies, minuten en XP.',
-            'Skill breakdown en recente activiteit.',
-            'Doelen en complimenten maken begeleiding concreter.'
+            'De verdeling per vaardigheid en recente activiteit.',
+            'Doelen en aanmoedigingen maken begeleiding concreter.'
           ]
         }
       ],
@@ -547,17 +547,17 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Welke statistieken toont SkillQuest?',
           answer:
-            'SkillQuest toont onder meer sessies, minuten, XP, skill breakdown en voortgang per periode.'
+            'SkillQuest toont onder meer sessies, minuten, een verdeling per vaardigheid en voortgang per periode. Je ziet ook je XP en levels.'
         },
         {
-          question: 'Kan ik lange termijn trends bekijken?',
+          question: 'Kan ik langetermijntrends bekijken?',
           answer:
-            'Ja. Statistieken gaan per dag, week, maand en jaar, en ze zijn gratis voor iedereen.'
+            'Ja, met Premium: per maand, per jaar en alles bij elkaar. Statistieken per dag en week, tot 30 dagen terug, zijn gratis.'
         },
         {
           question: 'Kunnen ouders statistieken van kinderen bekijken?',
           answer:
-            'Ja. Family bevat kindstatistieken voor ouders en eigenaars binnen de familieomgeving.'
+            'Ja. Familie bevat kindstatistieken voor ouders en eigenaars binnen de familieomgeving.'
         }
       ]
     },
@@ -567,7 +567,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
       title: 'Een Pomodoro-timer die is afgestemd op jouw vaardigheden',
       metaTitle: 'Pomodoro-timer-app | Studie- en concentratiesessies | SkillQuest',
       metaDescription:
-        'Gebruik SkillQuest als gratis Pomodoro-timer om te studeren en geconcentreerd te werken. Elke sprint van 25 minuten telt mee voor XP, levels en je vaardigheidsvooruitgang.',
+        'Gebruik SkillQuest als gratis Pomodoro-timer voor studie en werk. Elke sprint van 25 minuten telt mee voor XP, levels en de voortgang van je vaardigheid.',
       summary:
         'Het klassieke 25/5 Pomodoro-ritme zit ingebouwd in SkillQuest, zodat elke sprint XP, levels en vooruitgang oplevert voor de vaardigheid die je aan het oefenen bent.',
       cardSummary:
@@ -592,8 +592,8 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Een Pomodoro-timer meet op zichzelf alleen maar de tijd. SkillQuest koppelt elke sprint aan de vaardigheid die je hebt gekozen, zodat je focus zich vertaalt in zichtbare vooruitgang.',
           bullets: [
             'Verdien XP na elke voltooide Pomodoro-sessie.',
-            'Bekijk in je statistieken de sessies, gegroepeerd per vaardigheid.',
-            'Verzamel actieve dagen als je regelmatig oefent.'
+            'Bekijk je tijd per vaardigheid in je statistieken.',
+            'Met een gratis account verzamel je ook actieve dagen.'
           ]
         },
         {
@@ -602,8 +602,8 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Voor sommige taken heb je langere of flexibelere concentratieperiodes nodig dan 25 minuten. SkillQuest biedt ook andere technieken waar je op kunt overschakelen zonder de app te verlaten.',
           bullets: [
             'Deep Work en 52-17 voor langere sessies.',
-            'Flowtime en Until Time voor flexibele tijdsduur.',
-            'Alle timertechnieken zijn gratis.'
+            'Flowtime en Tot tijdstip voor flexibele tijdsduur.',
+            'Elke techniek is gratis. Met Premium kun je ook een eigen reeks bewaren, zoals 4 × 25 minuten.'
           ]
         }
       ],
@@ -611,12 +611,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Is de Pomodoro-timer gratis in SkillQuest?',
           answer:
-            'Ja. Pomodoro zit in het gratis abonnement, net als XP, levels en statistieken.'
+            'Ja. Pomodoro is gratis, net als XP, levels en statistieken per dag en week.'
         },
         {
           question: 'Kan ik de Pomodoro-methode gebruiken om te studeren?',
           answer:
-            'Ja. Veel gebruikers houden hun studiesessies bij met Pomodoro en koppelen elke sprint aan een studiegerelateerde vaardigheid.'
+            'Ja. Kies een vaardigheid voor je studie, zoals wiskunde, en start een Pomodoro-timer. Elke sprint telt mee voor die vaardigheid.'
         },
         {
           question: 'Wat gebeurt er als een Pomodoro-sessie afgelopen is?',
@@ -638,12 +638,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         'Dagen met minstens 10 minuten oefenen tellen op tot een totaal dat nooit terug naar nul gaat.',
       screenshot: '04-statistics.png',
       primaryCta: 'Download SkillQuest',
-      secondaryCta: 'Bekijk focus timers',
+      secondaryCta: 'Bekijk focustimers',
       sections: [
         {
           title: 'Wat telt als actieve dag',
           body:
-            'Oefen op een dag in totaal minstens 10 minuten, met elke timer en elke skill, en die dag telt als actieve dag.',
+            'Oefen op een dag in totaal minstens 10 minuten, met elke timer en elke vaardigheid, en die dag telt als actieve dag.',
           bullets: [
             'Elke volle minuut oefenen levert 1 XP op, dus 10 minuten is 10 XP.',
             'Kortere sessies op dezelfde dag tellen bij elkaar op.',
@@ -667,7 +667,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Mijlpalen bij 7, 30 en 100 actieve dagen, en verder.',
             'Sommige thema’s ontgrendel je bij een bepaald aantal actieve dagen.',
-            'Daag vrienden uit voor een Strijd om actieve dagen.'
+            'Volwassenen kunnen een vriend uitdagen voor een Strijd om actieve dagen.'
           ]
         }
       ],
@@ -685,52 +685,52 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Zijn actieve dagen gratis?',
           answer:
-            'Ja. Actieve dagen, XP, levels en statistieken horen bij de gratis app.'
+            'Ja, met een gratis account. XP, levels en statistieken per dag en week zijn ook gratis.'
         }
       ]
     },
     'friends-challenges': {
       slug: 'friends-challenges',
-      eyebrow: 'Vrienden & Challenges',
+      eyebrow: 'Vrienden & uitdagingen',
       title: 'Maak voortgang een beetje socialer',
-      metaTitle: 'Vrienden & Challenges-app | Accountability voor focus en vaardigheden | SkillQuest',
+      metaTitle: 'Vrienden en uitdagingen | Samen oefenen en volhouden | SkillQuest',
       metaDescription:
-        'Voeg vrienden toe, doe mee aan de XP Race en Active Days challenges, en deel je voortgang op jouw eigen manier met de social features en privacy-instellingen van SkillQuest.',
+        'Voeg vrienden toe, start een XP-race of een Strijd om actieve dagen, en bepaal met de privacy-instellingen van SkillQuest zelf wat je deelt.',
       summary:
-        'Voeg vrienden toe, start challenges en zorg dat je accountability krijgt wanneer je dat wilt, met privacy-instellingen waarmee je alles op jouw manier deelt.',
+        'Voeg vrienden toe, start uitdagingen en zorg voor een stok achter de deur wanneer je dat wilt. Met de privacy-instellingen bepaal je zelf wat je deelt.',
       cardSummary:
-        'Vrienden, challenges en een activiteitenfeed, met privacy-instellingen die je zelf bepaalt.',
+        'Vrienden, uitdagingen en een activiteitenfeed, met privacy-instellingen die je zelf bepaalt.',
       screenshot: '01-home-progress.png',
       primaryCta: 'Download SkillQuest',
       secondaryCta: 'Zo werken actieve dagen',
       sections: [
         {
-          title: 'Voeg vrienden toe voor echte accountability',
+          title: 'Voeg vrienden toe als stok achter de deur',
           body:
-            'Voortgang die je alleen bijhoudt, kun je makkelijk negeren. Door vrienden toe te voegen binnen SkillQuest krijg je de accountability die ontstaat doordat het om mensen gaat die je echt kent.',
+            'Voortgang die je alleen bijhoudt, kun je makkelijk negeren. Met vrienden in SkillQuest heb je een stok achter de deur: mensen die je echt kent, kunnen zien of je oefent.',
           bullets: [
             'Stuur en accepteer vriendschapsverzoeken in de app.',
-            'Bekijk vriendstatistieken wanneer beide kanten dat toestaan.',
+            'Bekijk de statistieken van een vriend als die vriend ze deelt.',
             'Een privacy-schakelaar houdt delen onder jouw controle.'
           ]
         },
         {
-          title: 'Challenges die naar een gedeeld doel toewerken',
+          title: 'Uitdagingen met een gedeeld doel',
           body:
-            'Challenges maken van individueel oefenen een gezamenlijke push, of dat nu een XP Race of een Active Days Battle is.',
+            'Een uitdaging maakt van oefenen in je eentje iets wat je samen doet, of het nu een XP-race of een Strijd om actieve dagen is.',
           bullets: [
-            'Start een XP Race of Active Days Battle met vrienden.',
-            'Volg challenge-voortgang en recente activiteit samen.',
+            'Volwassen vrienden kunnen samen een XP-race of een Strijd om actieve dagen starten.',
+            'Volg samen de voortgang van de uitdaging en recente activiteit.',
             'Zie wie voorloopt zonder je eigen voortgang uit het oog te verliezen.'
           ]
         },
         {
-          title: 'Een activiteitenfeed die mijlpalen viert',
+          title: 'Een activiteitenfeed voor vrienden',
           body:
-            'Mijlpalen in actieve dagen kunnen als activiteitsposts verschijnen, zodat voortgang wordt opgemerkt zonder een openbare feed te worden.',
+            'Vrienden kunnen zien wanneer je een sessie afrondt of een nieuw level bereikt. Zo wordt je voortgang opgemerkt, zonder dat het een openbare feed wordt.',
           bullets: [
-            'Automatische posts bij mijlpalen zoals 7, 30 of 100 actieve dagen.',
-            'Privacybewust posten respecteert je instellingen.',
+            'Afgeronde sessies en nieuwe levels verschijnen vanzelf.',
+            'Volwassenen kunnen het delen uitzetten in hun instellingen. Ben je jonger dan 18, dan staat het altijd uit.',
             'Gebouwd voor vrienden en geaccepteerde connecties, geen openbare tijdlijn.'
           ]
         }
@@ -739,17 +739,17 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Heb ik vrienden nodig om SkillQuest te gebruiken?',
           answer:
-            'Nee. Vrienden en challenges zijn optionele social features bovenop de kern van skill tracking.'
+            'Nee, vrienden en uitdagingen zijn niet verplicht, en je hebt er een account voor nodig. Uitdagingen zijn voor volwassenen. Ben je jonger dan 18, dan heb je toestemming van een ouder nodig om vrienden toe te voegen.'
         },
         {
           question: 'Kan ik bepalen wat vrienden zien?',
           answer:
-            'Ja. Een privacy-schakelaar bepaalt of vrienden je statistieken en activiteit kunnen zien.'
+            'Ja. Volwassenen kiezen in hun instellingen of vrienden hun voortgang kunnen zien. Ben je jonger dan 18, dan staat delen altijd uit.'
         },
         {
-          question: 'Welke soorten challenges kan ik starten?',
+          question: 'Welke soorten uitdagingen kan ik starten?',
           answer:
-            'SkillQuest ondersteunt challenge-types zoals XP Race en Active Days Battle, met gezamenlijke voortgang.'
+            'Een XP-race, die je wint met de meeste XP, of een Strijd om actieve dagen, die je wint met de meeste actieve dagen. Beide zijn tussen twee volwassenen en duren 1 tot 30 dagen.'
         }
       ]
     },
@@ -761,21 +761,21 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
       metaDescription:
         'Gebruik SkillQuest als studietimer voor examens, huiswerk en herhaling. Houd studietijd per vak bij met XP, levels en statistieken.',
       summary:
-        'Maak van studiesessies zichtbare voortgang per vak, met focus timers, XP en statistieken gebouwd voor herhaald studeren, niet slechts één aftelklok.',
+        'Maak van studiesessies zichtbare voortgang per vak, met focustimers, XP en statistieken voor wie regelmatig studeert. Dus meer dan alleen een aftelklok.',
       cardSummary:
         'Studiesessies bijgehouden per vak, met XP, levels en statistieken.',
       screenshot: '02-focus-timer.png',
       primaryCta: 'Begin met studeren via SkillQuest',
-      secondaryCta: 'Vergelijk focus timers',
+      secondaryCta: 'Vergelijk focustimers',
       sections: [
         {
           title: 'Houd studietijd per vak bij, niet alleen in totaal',
           body:
-            'Behandel elk vak of examen als een eigen skill, zodat je precies ziet hoe studietijd verdeeld is, niet slechts één gecombineerd getal.',
+            'Kies per vak een vaardigheid, zodat je precies ziet hoe studietijd verdeeld is, niet slechts één gecombineerd getal.',
           bullets: [
-            'Maak een skill per vak, cursus of examen.',
+            'Kies een vaardigheid per vak, zoals wiskunde, biologie of geschiedenis.',
             'Kies Pomodoro, Deep Work of Flowtime afhankelijk van de taak.',
-            'Bekijk sessiegeschiedenis en totalen per vak.'
+            'Bekijk totalen per vak en, met een account, je sessies van de laatste 30 dagen.'
           ]
         },
         {
@@ -785,7 +785,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Korte Pomodoro-sprints voor flashcards en snelle herhaling.',
             'Langere Deep Work- of Flowtime-sessies voor proefexamens.',
-            'Smart breaks afgestemd op de gekozen techniek.'
+            'Slimme pauzes, afgestemd op de gekozen techniek.'
           ]
         },
         {
@@ -794,7 +794,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Studieroutines zijn makkelijker vol te houden wanneer voortgang zichtbaar is, niet alleen verondersteld.',
           bullets: [
             'XP en levels per vak houden inzet zichtbaar.',
-            'Actieve dagen laten zien hoe regelmatig je studeert.',
+            'Met een gratis account laten actieve dagen zien hoe regelmatig je studeert.',
             'Statistieken tonen welke vakken aandacht krijgen en welke niet.'
           ]
         }
@@ -803,7 +803,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Kan ik studietijd per vak bijhouden?',
           answer:
-            'Ja. Maak een skill per vak of examen, en SkillQuest houdt tijd, XP en statistieken apart bij voor elk vak.'
+            'Ja. Kies per vak een vaardigheid, zoals wiskunde of biologie, en SkillQuest houdt tijd, XP en statistieken apart bij voor elk vak.'
         },
         {
           question: 'Welke timer is het beste om te studeren?',
@@ -813,7 +813,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Is de studietimer gratis?',
           answer:
-            'Ja. Skill tracking, Pomodoro, XP en levels zijn beschikbaar in de gratis versie.'
+            'Ja. Vaardigheden bijhouden, Pomodoro, XP en levels horen bij de gratis versie.'
         }
       ]
     },
@@ -835,7 +835,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Deep Work voor ononderbroken focusblokken',
           body:
-            'Deep Work is gebouwd voor langere, single-task sessies, voor werk dat waarde verliest als het elke 25 minuten wordt onderbroken.',
+            'Deep Work is gemaakt voor langere sessies met één taak, voor werk dat waarde verliest als het elke 25 minuten wordt onderbroken.',
           bullets: [
             'Langere focusblokken dan Pomodoro, gericht op één taak.',
             'Telt mee voor dezelfde XP, levels en statistieken als elke andere sessie.',
@@ -843,11 +843,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           ]
         },
         {
-          title: '52-17 voor een gestructureerd lang-focus-ritme',
+          title: '52-17 voor een vast ritme met lange focusblokken',
           body:
             '52 minuten focus gevolgd door een pauze van 17 minuten is een ritme gebouwd rond natuurlijke aandachtscycli, nuttig voor langere werk- of studieblokken.',
           bullets: [
-            'Een vaste, onderzoeksgeïnspireerde verhouding tussen focus en pauze.',
+            'Een vaste verhouding tussen focus en pauze, geïnspireerd op onderzoek.',
             'Geschikt voor werk- of studiesessies van meerdere uren.',
             'Gratis, naast de andere timertechnieken.'
           ]
@@ -855,11 +855,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Flowtime voor flexibele, zelfgestuurde sessies',
           body:
-            'Flowtime legt je niet vast op een vaste duur. Je werkt tot je vanzelf een pauze wilt, en de sessie telt nog steeds mee.',
+            'Met Flowtime kies je zelf hoe lang je werkt, van 1 tot 120 minuten. De sessie telt net zo mee als elke andere.',
           bullets: [
             'Eigen duur, ingesteld door jou in plaats van een vaste techniek.',
             'Geschikt voor creatief werk, programmeren of schrijfsessies.',
-            'Smart breaks schalen mee met hoelang je gefocust was.'
+            'Slimme pauzes groeien mee met hoelang je hebt gewerkt.'
           ]
         }
       ],
@@ -867,7 +867,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Wat is het verschil tussen Deep Work en Flowtime?',
           answer:
-            'Deep Work is een langer, vast focusblok, terwijl Flowtime je een eigen duur laat instellen en op je eigen tempo laat werken.'
+            'Deep Work is een langer, vast focusblok, terwijl Flowtime je een eigen duur laat instellen en in je eigen tempo laat werken.'
         },
         {
           question: 'Is 52-17 hetzelfde als Pomodoro?',
@@ -885,9 +885,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
       slug: 'themes',
       eyebrow: 'Thema’s',
       title: 'Maak SkillQuest jouw app',
-      metaTitle: 'App Thema’s & Personalisatie | Licht, Donker & Ontgrendelbare Thema’s | SkillQuest',
+      metaTitle: 'App-thema’s en personalisatie | Licht, donker en ontgrendelbaar | SkillQuest',
       metaDescription:
-        'SkillQuest ondersteunt licht, donker en systeemmodus plus ontgrendelbare thema’s gekoppeld aan je voortgang, zodat de app eruitziet zoals jij wilt.',
+        'SkillQuest heeft een lichte, donkere en systeemmodus, plus thema’s die je met je voortgang ontgrendelt. Zo ziet de app eruit zoals jij wilt.',
       summary:
         'Lichte modus, donkere modus, systeemmodus en een set ontgrendelbare thema’s laten SkillQuest eruitzien en aanvoelen zoals jij wilt, met sommige thema’s gekoppeld aan je eigen voortgang.',
       cardSummary:
@@ -911,9 +911,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           body:
             'Sommige thema’s zijn gekoppeld aan je voortgang, zodat personalisatie een andere vorm van zichtbare groei wordt, niet slechts een instellingenmenu.',
           bullets: [
-            'Ontgrendel extra thema’s door consistente voortgang.',
-            'Gratis ontgrendelingen staan naast Premium themaopties.',
-            'Thema’s ontgrendel je door levels en mijlpalen in actieve dagen te halen.'
+            'Ontgrendel extra thema’s door regelmatig te oefenen.',
+            'Naast de thema’s die je gratis ontgrendelt, zijn er Premium-thema’s.',
+            'Met een gratis account ontgrendel je thema’s door levels en mijlpalen in actieve dagen te halen.'
           ]
         },
         {
@@ -923,7 +923,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Consistente layout in elk thema.',
             'Kleuren passen zich aan zonder leesbaarheid of contrast te breken.',
-            'Werkt hetzelfde bij skill tracking, timers en statistieken.'
+            'Vaardigheden, timers en statistieken werken in elk thema hetzelfde.'
           ]
         }
       ],
@@ -936,36 +936,36 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Hoe ontgrendel ik meer thema’s?',
           answer:
-            'Sommige thema’s ontgrendel je met je voortgang, zoals levels en actieve dagen. Premium voegt extra thema’s toe.'
+            'Met een gratis account ontgrendel je sommige thema’s met je voortgang, zoals levels en actieve dagen. Premium voegt extra thema’s toe.'
         },
         {
           question: 'Veranderen thema’s hoe de app werkt?',
           answer:
-            'Nee. Thema’s veranderen alleen het uiterlijk. Skill tracking, timers en statistieken werken hetzelfde in elk thema.'
+            'Nee. Thema’s veranderen alleen het uiterlijk. Vaardigheden, timers en statistieken werken hetzelfde in elk thema.'
         }
       ]
     },
     'guest-mode': {
       slug: 'guest-mode',
-      eyebrow: 'Guest Mode',
+      eyebrow: 'Gastmodus',
       title: 'Probeer SkillQuest voordat je een account maakt',
-      metaTitle: 'Guest Mode | Probeer SkillQuest zonder account | SkillQuest',
+      metaTitle: 'Gastmodus | Probeer SkillQuest zonder account | SkillQuest',
       metaDescription:
-        'Met SkillQuest Guest Mode volg je skills, start je focus timers en verdien je XP lokaal voordat je een account maakt, zodat je het risicovrij kunt proberen.',
+        'In de gastmodus van SkillQuest houd je vaardigheden bij, start je focustimers en verdien je XP zonder account. Zo kun je de app rustig proberen.',
       summary:
-        'Guest Mode haalt de aanmeldstap weg. Volg skills, start focus timers en verdien XP lokaal op je apparaat, en maak een account wanneer je er klaar voor bent.',
+        'In de gastmodus sla je het aanmelden over. Houd vaardigheden bij, start focustimers en verdien XP op je eigen apparaat, en maak een account wanneer je er klaar voor bent.',
       cardSummary:
-        'Probeer kern skill tracking en focus timers lokaal, voordat je een account maakt.',
+        'Houd vaardigheden bij en gebruik focustimers op je eigen apparaat, voordat je een account maakt.',
       screenshot: '01-home-progress.png',
       primaryCta: 'Begin als gast',
-      secondaryCta: 'Vergelijk Free, Premium & Family',
+      secondaryCta: 'Vergelijk Gratis, Premium & Familie',
       sections: [
         {
           title: 'Geen account nodig om te beginnen',
           body:
-            'Met Guest Mode open je SkillQuest en begin je direct met het bijhouden van een skill, zonder aanmeldstap in de weg.',
+            'In de gastmodus open je SkillQuest en begin je direct met het bijhouden van een vaardigheid, zonder je eerst aan te melden.',
           bullets: [
-            'Kern skill tracking, focus timers, XP en levels werken in Guest Mode.',
+            'Vaardigheden, focustimers, XP en levels werken in de gastmodus.',
             'Voortgang wordt lokaal opgeslagen op je apparaat.',
             'Geen e-mail of account nodig om de app te proberen.'
           ]
@@ -973,21 +973,21 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Maak een account wanneer het zinvol is',
           body:
-            'Guest Mode is een startpunt, geen doodlopende weg. Wanneer je klaar bent voor synchronisatie, vrienden of challenges, neemt het aanmaken van een account je lokale voortgang mee.',
+            'De gastmodus is een startpunt, geen doodlopende weg. Klaar voor synchronisatie, vrienden of uitdagingen? Maak dan een account. De app vraagt daarna of je je voortgang als gast wilt toevoegen.',
           bullets: [
-            'Zet om naar een volledig account zonder lokale voortgang te verliezen.',
-            'Ontgrendelt synchronisatie tussen apparaten, vrienden en challenges.',
+            'Je kiest zelf of je voortgang als gast meegaat.',
+            'Ontgrendelt synchronisatie tussen apparaten, vrienden en uitdagingen.',
             'Geen druk om te beslissen voordat je de app hebt geprobeerd.'
           ]
         },
         {
-          title: 'Wat beperkt blijft in Guest Mode',
+          title: 'Wat beperkt blijft in de gastmodus',
           body:
-            'Sommige functies zijn van nature afhankelijk van een account, omdat ze andere mensen of synchronisatie tussen apparaten betreffen.',
+            'Voor sommige functies heb je een account nodig, zoals vrienden, actieve dagen, extra thema’s en synchronisatie tussen apparaten.',
           bullets: [
-            'Vrienden en challenges vereisen een account.',
-            'Family-functies vereisen een account en een familiegroep.',
-            'Alleen-lokale voortgang wordt niet geback-upt totdat je een account maakt.'
+            'Vrienden en uitdagingen vereisen een account.',
+            'Voor een familiegroep heb je een account nodig. Om een timer voor je kind te starten en de volledige statistieken te zien, heb je ook het familieabonnement nodig.',
+            'Je voortgang als gast staat alleen op je apparaat totdat je die aan een account toevoegt.'
           ]
         }
       ],
@@ -995,17 +995,17 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Heb ik een account nodig om SkillQuest te gebruiken?',
           answer:
-            'Nee. Met Guest Mode gebruik je kern skill tracking en focus timers zonder een account aan te maken.'
+            'Nee. In de gastmodus houd je vaardigheden bij en gebruik je focustimers zonder een account aan te maken.'
         },
         {
           question: 'Wat gebeurt er met mijn voortgang als ik later een account maak?',
           answer:
-            'Overstappen vanuit Guest Mode neemt je lokale voortgang mee naar je nieuwe account.'
+            'De app vraagt of je die aan je nieuwe account wilt toevoegen. Doe dat binnen 7 dagen nadat je het account hebt gemaakt, want daarna kan het niet meer.'
         },
         {
-          question: 'Wat kan ik niet doen in Guest Mode?',
+          question: 'Wat kan ik niet doen in de gastmodus?',
           answer:
-            'Vrienden, challenges en Family-functies vereisen een account, omdat ze synchronisatie met andere mensen inhouden.'
+            'Hiervoor heb je een account nodig: vrienden, uitdagingen, een familiegroep, actieve dagen, een oefenlogboek, een eigen vaardigheid, extra thema’s en je voortgang op meer dan één apparaat.'
         }
       ]
     }
@@ -1043,19 +1043,19 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'A timer is not separate from progress. Choose a skill first, then watch XP, levels, and statistics grow.',
           bullets: [
             'Earn XP after completed sessions.',
-            'Review sessions per skill in statistics.',
+            'See your time per skill in statistics.',
             'Use smart breaks where supported by the timer mode.'
           ]
         },
         {
           title: 'Every technique is free',
           body:
-            'All timer techniques and your own duration are part of the free app. Premium only adds extra themes.',
+            'All timer techniques and your own duration are free. Premium adds more statistics, goals, and themes.',
           bullets: [
             'Pomodoro, 52-17, Deep Work, and Flowtime at no cost.',
             'Set your own duration with Flowtime.',
-            'Statistics, XP, and levels are free as well.',
-            'Premium is EUR 3.99/month or EUR 39.99/year and adds extra themes.'
+            'XP, levels, and statistics by day and week are free too.',
+            'Premium is €3.99/month or €39.99/year, with full history, more goals, and themes.'
           ]
         }
       ],
@@ -1083,9 +1083,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
       title: 'Help children practice with structure, goals, and visible progress',
       metaTitle: 'Family App for Parents | Timers, Goals, and Child Stats | SkillQuest',
       metaDescription:
-        'With SkillQuest Family, parents can start timers for children, view child statistics, set weekly goals, and send compliments.',
+        'With SkillQuest Family, parents can start timers for children, view child statistics, set weekly goals, and send encouragements.',
       summary:
-        'Family gives parents structure without taking over a child’s progress. Timers, goals, XP, and compliments make practice time concrete.',
+        'Family gives parents structure without taking over a child’s progress. Timers, goals, XP, and encouragements make practice time concrete.',
       cardSummary:
         'Parents can start timers, view child statistics, set goals, and support children with positive feedback.',
       screenshot: '08-family-progress.png',
@@ -1095,7 +1095,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Parents get insight into practice time',
           body:
-            'With Family, parents can see which sessions were started and how progress develops by skill.',
+            'With Family, parents can see finished sessions and how progress develops by skill.',
           bullets: [
             'View sessions, minutes, XP, and active skills.',
             'See recent activity and skill breakdowns.',
@@ -1109,18 +1109,18 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Choose a child and skill from the family setup.',
             'Turn practice time into a clear next step.',
-            'Children can see timers started by parents.'
+            'The timer runs on your own phone, and the time counts for your child.'
           ]
         },
         {
           title: 'Work toward goals together',
           body:
-            'Family supports weekly goals and compliments, so guidance is not just control.',
+            'Family supports weekly goals and encouragements, so guidance is not just control.',
           bullets: [
             'Set goals in minutes or sessions.',
-            'Track progress toward the goal.',
-            'Send compliments for effort and growth.',
-            'Family is EUR 6.99/month or EUR 69.99/year.'
+            'See a weekly report per child, and get a message after practice if you switch it on.',
+            'Send an encouragement, agree on a reward, or make a practice schedule.',
+            'Family is €6.99/month or €69.99/year, with Premium for up to 6 members.'
           ]
         }
       ],
@@ -1133,12 +1133,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Can I view my child’s progress?',
           answer:
-            'Yes. Family includes child statistics with sessions, minutes, XP, skill breakdowns, and recent activity.'
+            'Yes. In a free family group, you see how long your child practiced in the last 7 days. The Family plan adds full statistics with sessions, minutes, XP, skill breakdowns, and recent activity.'
         },
         {
           question: 'Is Family included in Premium?',
           answer:
-            'No. Family is a separate subscription for the household. It includes the Premium themes, plus family management, timers for children, child statistics, goals, and compliments.'
+            'No. Family is a separate subscription for up to 6 members, and everyone gets Premium. Parents can also start a timer for a child, see full statistics and a weekly report, set goals, and send encouragements.'
         },
         {
           question: 'What age is SkillQuest for?',
@@ -1167,8 +1167,8 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           body:
             'Use SkillQuest for study, sports, music, reading, coding, creative work, or any routine that needs practice.',
           bullets: [
-            '185 skills to choose from, each with a recognizable icon.',
-            'Favorites and most-used skills for quick access.',
+            'More than 180 skills, plus one of your own with a free account.',
+            'With a free account, you can mark favorites for quick access.',
             'Skill names and search data are localized.'
           ]
         },
@@ -1188,7 +1188,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Guest Mode lowers the barrier. Start before creating an account or syncing progress.',
           bullets: [
             'Start with core skill tracking immediately.',
-            'Create an account later for sync, friends, and challenges.',
+            'Create a free account later for sync, active days, friends, and challenges between adults.',
             'Your progress is stored locally on your device.'
           ]
         }
@@ -1202,7 +1202,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Which skills can I track?',
           answer:
-            'Use it for study, sports, music, reading, coding, creative work, and personal routines.'
+            'More than 180, for study, sports, music, reading, coding, creative work, and personal routines. With an account, you can also add your own: 1 for free, up to 50 with Premium.'
         },
         {
           question: 'Can I start for free?',
@@ -1217,11 +1217,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
       title: 'See where your time actually goes',
       metaTitle: 'Progress Tracking App | Stats, XP, and Skill Breakdown | SkillQuest',
       metaDescription:
-        'View SkillQuest statistics by day, week, month, and year. Track XP, sessions, minutes, skill breakdowns, and child stats with Family.',
+        'View SkillQuest statistics by day and week, and with Premium by month and year. With Family, parents also see their child’s statistics.',
       summary:
-        'SkillQuest makes practice time measurable with statistics, skill breakdowns, XP, session history, and progress by period.',
+        'SkillQuest makes practice time measurable with statistics, skill breakdowns, XP, and progress by period. With a free account, you also see your sessions of the last 30 days.',
       cardSummary:
-        'Review sessions, minutes, XP, skill breakdowns, and trends by period.',
+        'Review sessions, minutes, skill breakdowns, and trends by period.',
       screenshot: '04-statistics.png',
       primaryCta: 'View the app',
       secondaryCta: 'Compare plans',
@@ -1229,11 +1229,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Statistics by period',
           body:
-            'Review activity by day, week, month, and year, so you see patterns instead of isolated sessions.',
+            'Review your activity by day and week for free, up to 30 days back. Premium adds month, year, and all time, so you see patterns over a longer time.',
           bullets: [
-            'Time, sessions, and XP by period.',
+            'Practice time and sessions by period.',
             'Skill breakdowns for better insight.',
-            'Progress reports and optional notifications for recurring motivation.'
+            'With Premium or Family: compare periods, see your records, and set long-term goals.'
           ]
         },
         {
@@ -1242,7 +1242,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Next to time and XP, SkillQuest counts the days on which you practiced at least 10 minutes.',
           bullets: [
             'A missed day takes nothing away from your total.',
-            'All statistics are free; Premium only adds extra themes.'
+            'Active days are free with an account.'
           ]
         },
         {
@@ -1252,7 +1252,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Child stats with sessions, minutes, and XP.',
             'Skill breakdowns and recent activity.',
-            'Goals and compliments make guidance more concrete.'
+            'Goals and encouragements make guidance more concrete.'
           ]
         }
       ],
@@ -1260,12 +1260,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Which statistics does SkillQuest show?',
           answer:
-            'SkillQuest shows sessions, minutes, XP, skill breakdowns, and progress by period.'
+            'SkillQuest shows sessions, minutes, skill breakdowns, and progress by period. You also see your XP and levels.'
         },
         {
           question: 'Can I view long-term trends?',
           answer:
-            'Yes. Statistics go by day, week, month, and year, and they are free for everyone.'
+            'Yes, with Premium: by month, by year, and all time. Day and week, up to 30 days back, are free.'
         },
         {
           question: 'Can parents view children’s statistics?',
@@ -1305,8 +1305,8 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'A Pomodoro timer on its own only measures time. SkillQuest links each sprint to the skill you chose, so focus becomes visible progress.',
           bullets: [
             'Earn XP after every completed Pomodoro session.',
-            'See sessions grouped by skill in your statistics.',
-            'Collect active days when you practice regularly.'
+            'See your time per skill in your statistics.',
+            'With a free account, you also collect active days.'
           ]
         },
         {
@@ -1316,7 +1316,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Deep Work and 52-17 for longer sessions.',
             'Flowtime and Until Time for flexible durations.',
-            'Every timer technique is free.'
+            'Every technique is free. Premium lets you save your own series, such as 4 × 25 minutes.'
           ]
         }
       ],
@@ -1324,12 +1324,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Is the Pomodoro timer free in SkillQuest?',
           answer:
-            'Yes. Pomodoro is available on the free tier, along with XP, levels, and statistics.'
+            'Yes. Pomodoro is free, along with XP, levels, and statistics by day and week.'
         },
         {
           question: 'Can I use Pomodoro for studying?',
           answer:
-            'Yes. Many users track study sessions with Pomodoro, linking each sprint to a study-related skill.'
+            'Yes. Choose a study skill, such as mathematics, and start a Pomodoro timer. Each sprint counts toward that skill.'
         },
         {
           question: 'What happens after a Pomodoro session ends?',
@@ -1380,7 +1380,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Milestones at 7, 30, and 100 active days, and beyond.',
             'Some themes unlock when you reach a number of active days.',
-            'Challenge friends to an Active Days Battle.'
+            'Adults can challenge a friend to an Active Days Battle.'
           ]
         }
       ],
@@ -1398,7 +1398,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Are active days free?',
           answer:
-            'Yes. Active days, XP, levels, and statistics are part of the free app.'
+            'Yes, with a free account. XP, levels, and statistics by day and week are free too.'
         }
       ]
     },
@@ -1423,7 +1423,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Progress tracked alone can be easy to ignore. Adding friends inside SkillQuest brings in the kind of accountability that comes from people you actually know.',
           bullets: [
             'Send and accept friend requests inside the app.',
-            'See friend stats when both sides allow it.',
+            'See a friend’s stats when that friend shares them.',
             'A privacy toggle keeps sharing under your control.'
           ]
         },
@@ -1432,18 +1432,18 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           body:
             'Challenges turn individual practice into a shared push, whether that is an XP Race or an Active Days Battle.',
           bullets: [
-            'Start an XP Race or Active Days Battle with friends.',
+            'Adult friends can start an XP Race or an Active Days Battle together.',
             'Track challenge progress and recent activity together.',
             'See who is ahead without losing sight of your own progress.'
           ]
         },
         {
-          title: 'An activity feed that celebrates milestones',
+          title: 'An activity feed for friends',
           body:
-            'Active-day milestones can show up as activity posts, so progress gets noticed without turning into a public feed.',
+            'Friends can see when you finish a session or reach a new level, so progress gets noticed without turning into a public feed.',
           bullets: [
-            'Automatic posts for milestones like 7, 30, or 100 active days.',
-            'Privacy-aware posting respects your settings.',
+            'Finished sessions and new levels show up by themselves.',
+            'Adults can turn sharing off in their settings. For anyone under 18, it is always off.',
             'Built for friends and accepted connections, not a public timeline.'
           ]
         }
@@ -1452,17 +1452,17 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Do I need friends to use SkillQuest?',
           answer:
-            'No. Friends and challenges are optional social features on top of core skill tracking.'
+            'No, they are optional, and you need an account for them. Challenges are for adults. Anyone under 18 needs a parent’s permission to add friends.'
         },
         {
           question: 'Can I control what friends see?',
           answer:
-            'Yes. A privacy toggle controls whether friends can see your stats and activity.'
+            'Yes. Adults choose in their settings whether friends can see their progress. For anyone under 18, sharing is always off.'
         },
         {
           question: 'What kinds of challenges can I start?',
           answer:
-            'SkillQuest supports challenge types such as XP Race and Active Days Battle, with shared progress tracking.'
+            'An XP Race for the most XP, or an Active Days Battle for the most active days. Both are between two adults and last from 1 to 30 days.'
         }
       ]
     },
@@ -1484,11 +1484,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Track study time per subject, not just in total',
           body:
-            'Treat each subject or exam as its own skill, so you can see exactly how study time is split, not just one combined number.',
+            'Pick a skill for each subject, so you can see exactly how study time is split, not just one combined number.',
           bullets: [
-            'Create a skill per subject, course, or exam.',
+            'Pick a skill per subject, such as mathematics, biology, or history.',
             'Choose Pomodoro, Deep Work, or Flowtime depending on the task.',
-            'See session history and totals per subject.'
+            'See totals per subject and, with an account, your sessions of the last 30 days.'
           ]
         },
         {
@@ -1507,7 +1507,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
             'Study routines are easier to keep up when progress is visible, not just implied.',
           bullets: [
             'XP and levels per subject keep effort visible.',
-            'Active days show how regularly you study.',
+            'With a free account, active days show how regularly you study.',
             'Statistics show which subjects are getting attention and which are not.'
           ]
         }
@@ -1516,7 +1516,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'Can I track study time per subject?',
           answer:
-            'Yes. Create a skill for each subject or exam, and SkillQuest tracks time, XP, and statistics separately for each one.'
+            'Yes. Pick a skill for each subject, such as mathematics or biology, and SkillQuest tracks time, XP, and statistics separately for each one.'
         },
         {
           question: 'Which timer is best for studying?',
@@ -1568,7 +1568,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Flowtime for flexible, self-paced sessions',
           body:
-            'Flowtime does not lock you into a fixed duration. You work until you naturally want a break, and the session still counts.',
+            'With Flowtime, you choose how long you work, from 1 to 120 minutes. The session counts like any other.',
           bullets: [
             'Custom duration, set by you rather than a fixed technique.',
             'Suited to creative work, coding, or writing sessions.',
@@ -1626,7 +1626,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
           bullets: [
             'Unlock additional themes through consistent progress.',
             'Free unlocks sit alongside Premium theme options.',
-            'Themes unlock as you reach levels and active-day milestones.'
+            'With a free account, themes unlock as you reach levels and active-day milestones.'
           ]
         },
         {
@@ -1649,7 +1649,7 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'How do I unlock more themes?',
           answer:
-            'Some themes unlock through your progress, such as levels and active days. Premium adds extra themes.'
+            'With a free account, some themes unlock through your progress, such as levels and active days. Premium adds extra themes.'
         },
         {
           question: 'Do themes change how the app works?',
@@ -1686,9 +1686,9 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'Create an account when it makes sense',
           body:
-            'Guest Mode is a starting point, not a dead end. When you are ready for sync, friends, or challenges, creating an account carries your local progress forward.',
+            'Guest Mode is a starting point, not a dead end. When you are ready for sync, friends, or challenges, create an account. The app then asks if you want to add your guest progress.',
           bullets: [
-            'Convert to a full account without losing local progress.',
+            'You choose whether your guest progress comes along.',
             'Unlocks sync across devices, friends, and challenges.',
             'No pressure to decide before you have tried the app.'
           ]
@@ -1696,11 +1696,11 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           title: 'What stays limited in Guest Mode',
           body:
-            'Some features depend on an account by nature, since they involve other people or cross-device sync.',
+            'Some features need an account, such as friends, active days, extra themes, and sync between devices.',
           bullets: [
             'Friends and challenges need an account.',
-            'Family features require an account and a family group.',
-            'Local-only progress is not backed up until you create an account.'
+            'A family group needs an account. A timer for your child and full statistics also need the Family subscription.',
+            'Guest progress is only on your device until you add it to an account.'
           ]
         }
       ],
@@ -1713,12 +1713,12 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
         {
           question: 'What happens to my progress if I create an account later?',
           answer:
-            'Converting from Guest Mode carries your local progress forward into your new account.'
+            'The app asks if you want to add it to your new account. Say yes within 7 days of signing up, because it can no longer be added after that.'
         },
         {
           question: 'What can I not do in Guest Mode?',
           answer:
-            'Friends, challenges, and Family features require an account, since they involve syncing with other people.'
+            'These need an account: friends, challenges, a family group, active days, a practice log, a skill of your own, extra themes, and seeing your progress on more than one device.'
         }
       ]
     }
@@ -1731,26 +1731,26 @@ const pages: Record<Locale, Record<TranslatedFeatureLandingSlug, FeatureLandingP
 
 pages.de = {
   'focus-timer': {
-    ...pages.en['focus-timer'],
+    ...pages.en['focus-timer'], eyebrow: 'Fokus-Timer',
     title: 'Ein Focus Timer, der deinen Fortschritt sichtbar macht',
     metaTitle: 'Focus Timer App | Pomodoro, Deep Work und Flowtime | SkillQuest',
     metaDescription:
-      'Nutze SkillQuest als Focus Timer für Pomodoro, Deep Work, 52-17, Flowtime, Until Time und EMOM. Jede Session zählt für XP, Level und Fortschritt.',
+      'Nutze SkillQuest als Fokus-Timer für Pomodoro, Deep Work, 52-17, Flowtime, Bis Uhrzeit und EMOM. Jede Sitzung zählt für XP, Level und Fortschritt.',
     summary:
       'Starte einen Timer für die Fähigkeit, an der du arbeitest. SkillQuest verbindet Fokusminuten mit XP, Levels, Statistiken und sichtbarem Wachstum.',
     cardSummary:
-      'Pomodoro, Deep Work, Flowtime und weitere Timer-Modi, verbunden mit echtem Skill-Fortschritt.',
+      'Pomodoro, Deep Work, Flowtime und weitere Timer-Modi, verbunden mit echtem Fortschritt pro Fähigkeit.',
     primaryCta: 'SkillQuest herunterladen',
     secondaryCta: 'Abos vergleichen',
     sections: [
       {
         title: 'Wähle den Timer, der zu deiner Aufgabe passt',
         body:
-          'SkillQuest unterstützt mehrere Fokusformen, damit du nicht auf einen einzigen Pomodoro-Ablauf festgelegt bist.',
+          'SkillQuest unterstützt mehrere Fokusmethoden, damit du nicht auf einen einzigen Pomodoro-Ablauf festgelegt bist.',
         bullets: [
           'Pomodoro für kurze Lern- und Arbeitsphasen.',
           'Deep Work und 52-17 für längere Konzentrationsblöcke.',
-          'Flowtime und Until Time für flexible Sessions.',
+          'Flowtime und Bis Uhrzeit für flexible Sitzungen.',
           'EMOM für Intervalltraining und aktive Routinen.'
         ]
       },
@@ -1759,34 +1759,34 @@ pages.de = {
         body:
           'Ein Timer steht nicht getrennt vom Fortschritt. Du wählst zuerst eine Fähigkeit und siehst danach XP, Levels und Statistiken wachsen.',
         bullets: [
-          'Verdiene XP nach abgeschlossenen Sessions.',
+          'Verdiene XP nach abgeschlossenen Sitzungen.',
           'Verfolge Fokuszeit pro Fähigkeit.',
-          'Sieh Sessions pro Skill in deinen Statistiken.',
-          'Sammle aktive Tage durch regelmäßiges Üben.'
+          'Sieh in deinen Statistiken, wie sich deine Zeit auf deine Fähigkeiten verteilt.',
+          'Mit einem kostenlosen Konto sammelst du auch aktive Tage.'
         ]
       },
       {
         title: 'Jede Technik ist kostenlos',
         body:
-          'Alle Timer-Techniken und deine eigene Dauer gehören zur kostenlosen App. Premium bringt nur zusätzliche Designs.',
+          'Alle Timer-Techniken sind kostenlos, auch mit deiner eigenen Dauer. Premium bringt mehr Statistiken, Ziele und Designs.',
         bullets: [
           'Pomodoro, 52-17, Deep Work und Flowtime ohne Kosten.',
           'Lege mit Flowtime deine eigene Dauer fest.',
-          'Statistiken, XP und Levels sind ebenfalls kostenlos.',
-          'Premium kostet EUR 3.99 pro Monat oder EUR 39.99 pro Jahr und bringt zusätzliche Designs.'
+          'XP, Levels und Statistiken nach Tag und Woche sind ebenfalls kostenlos.',
+          'Premium kostet 3,99 € pro Monat oder 39,99 € pro Jahr, mit dem gesamten Verlauf, mehr Zielen und mehr Designs.'
         ]
       }
     ],
     faq: [
       {
-        question: 'Ist SkillQuest eine Pomodoro App?',
+        question: 'Ist SkillQuest eine Pomodoro-App?',
         answer:
-          'Ja. SkillQuest unterstützt Pomodoro und weitere Fokusmodi wie 52-17, Deep Work, Flowtime, Until Time und EMOM. Alle sind kostenlos.'
+          'Ja. SkillQuest unterstützt Pomodoro und weitere Fokusmodi wie 52-17, Deep Work, Flowtime, Bis Uhrzeit und EMOM. Alle sind kostenlos.'
       },
       {
         question: 'Werden Timer mit Fähigkeiten verknüpft?',
         answer:
-          'Ja. Abgeschlossene Sessions werden mit dem ausgewählten Skill verbunden, sodass XP, Statistiken und Fortschritt sichtbar werden.'
+          'Ja. Abgeschlossene Sitzungen werden mit der ausgewählten Fähigkeit verknüpft, sodass XP, Statistiken und Fortschritt sichtbar werden.'
       },
       {
         question: 'Kann ich eigene Timer-Dauern nutzen?',
@@ -1796,49 +1796,49 @@ pages.de = {
     ]
   },
   family: {
-    ...pages.en.family,
+    ...pages.en.family, eyebrow: 'Familie',
     title: 'Hilf Kindern beim Üben mit Struktur, Zielen und sichtbarem Fortschritt',
-    metaTitle: 'Family App für Eltern | Timer, Ziele und Kinderstatistiken | SkillQuest',
+    metaTitle: 'Familien-App für Eltern | Timer, Ziele und Kinderstatistiken | SkillQuest',
     metaDescription:
-      'Mit SkillQuest Family können Eltern Timer für Kinder starten, Kinderstatistiken ansehen, Wochenziele setzen und Komplimente senden.',
+      'Mit dem Familienabo von SkillQuest können Eltern Timer für Kinder starten, Kinderstatistiken ansehen, Wochenziele setzen und Ermutigungen senden.',
     summary:
-      'Family gibt Eltern Orientierung, ohne den Fortschritt des Kindes zu übernehmen. Timer, Ziele, XP und Komplimente machen Übungszeit konkret.',
+      'Das Familienabo gibt Eltern Orientierung, ohne den Fortschritt des Kindes zu übernehmen. Timer, Ziele, XP und Ermutigungen machen Übungszeit konkret.',
     cardSummary:
-      'Eltern können Timer starten, Kinderstatistiken ansehen, Ziele setzen und Kinder positiv begleiten.',
-    primaryCta: 'Family ansehen',
+      'Mit dem Familienabo können Eltern Timer starten, Kinderstatistiken ansehen, Ziele setzen und Ermutigungen senden.',
+    primaryCta: 'Familienabo ansehen',
     secondaryCta: 'App herunterladen',
     sections: [
       {
-        title: 'Verfolge, wann Kinder üben',
+        title: 'Sieh, was dein Kind geübt hat',
         body:
-          'Mit Family können Eltern sehen, welche Sessions gestartet wurden und wie sich Fortschritt pro Skill entwickelt.',
+          'Mit dem Familienabo sehen Eltern, welche Sitzungen abgeschlossen wurden und wie sich der Fortschritt pro Fähigkeit entwickelt.',
         bullets: [
-          'Timer-Aktivität von Kindern ansehen.',
-          'Kinderstatistiken für Sessions, Minuten und XP prüfen.',
+          'Die letzten Aktivitäten deines Kindes ansehen.',
+          'Kinderstatistiken für Sitzungen, Minuten und XP prüfen.',
           'Fortschritt pro Fähigkeit besprechen.',
-          'Private Familienumgebung mit Elternrollen.'
+          'Private Familiengruppe mit Elternrollen.'
         ]
       },
       {
         title: 'Timer für Kinder starten',
         body:
-          'Eltern und Eigentümer können einen Timer für ein Kind starten. Die Session wird dem Kind zugeordnet, sodass der Fortschritt dort sichtbar bleibt.',
+          'Mit dem Familienabo können Eltern und Eigentümer einen Timer für ein Kind starten. Die Sitzung wird dem Kind zugeordnet, sodass der Fortschritt dort sichtbar bleibt.',
         bullets: [
-          'Wähle ein Kind und einen Skill aus der Familienumgebung.',
+          'Wähle ein Kind aus deiner Familiengruppe und eine Fähigkeit.',
           'Starte Übungszeit, wenn ein klares Ziel gebraucht wird.',
           'Verknüpfe Fokusminuten mit XP und Fortschritt.',
-          'Kinder sehen Timer, die von Eltern gestartet wurden.'
+          'Der Timer läuft auf deinem eigenen Handy, und die Zeit zählt für dein Kind.'
         ]
       },
       {
         title: 'Gemeinsam auf Ziele hinarbeiten',
         body:
-          'Family unterstützt Wochenziele und Komplimente, damit Begleitung nicht nur aus Kontrolle besteht.',
+          'Mit dem Familienabo setzt du Wochenziele und sendest Ermutigungen, damit Begleitung nicht nur aus Kontrolle besteht.',
         bullets: [
-          'Setze Ziele in Minuten oder Sessions.',
-          'Sende Komplimente für Einsatz und Entwicklung.',
-          'Gib Familien einen klaren nächsten Schritt.',
-          'Family kostet EUR 6.99 pro Monat oder EUR 69.99 pro Jahr.'
+          'Setze Ziele in Minuten oder Sitzungen.',
+          'Sende eine Ermutigung, vereinbare eine Belohnung oder erstelle einen Übungsplan.',
+          'Sieh dir für jedes Kind einen Wochenbericht an und erhalte nach dem Üben eine Nachricht, wenn du sie einschaltest.',
+          'Das Familienabo kostet 6,99 € pro Monat oder 69,99 € pro Jahr, mit Premium für bis zu 6 Mitglieder.'
         ]
       }
     ],
@@ -1846,44 +1846,44 @@ pages.de = {
       {
         question: 'Können Eltern Timer für Kinder starten?',
         answer:
-          'Ja. Mit Family können Eltern und Eigentümer Timer für Kinder innerhalb der Familienumgebung starten.'
+          'Ja. Mit dem Familienabo können Eltern und Eigentümer Timer für die Kinder in ihrer Familiengruppe starten.'
       },
       {
         question: 'Kann ich den Fortschritt meines Kindes sehen?',
         answer:
-          'Ja. Family enthält Kinderstatistiken mit Sessions, Minuten, XP, Skill-Aufschlüsselung und letzter Aktivität.'
+          'Ja. In einer kostenlosen Familiengruppe siehst du, wie lange dein Kind in den letzten 7 Tagen geübt hat. Mit dem Familienabo kommen vollständige Statistiken dazu: Sitzungen, Minuten, XP, eine Aufschlüsselung nach Fähigkeiten und die letzten Aktivitäten.'
       },
       {
-        question: 'Ist Family in Premium enthalten?',
+        question: 'Ist Familie in Premium enthalten?',
         answer:
-          'Nein. Family ist ein eigenes Abo für den Haushalt. Es enthält die Premium-Designs, dazu Familienverwaltung, Timer für Kinder, Kinderstatistiken, Ziele und Komplimente.'
+          'Nein. Familie ist ein eigenes Abo für bis zu 6 Mitglieder, und alle bekommen Premium. Eltern können außerdem einen Timer für ein Kind starten, vollständige Statistiken und einen Wochenbericht sehen, Ziele setzen und Ermutigungen senden.'
       },
       {
         question: 'Ist SkillQuest für junge Kinder gedacht?',
         answer:
-          'SkillQuest ist für Erwachsene und Kinder. Unter dem Einwilligungsalter deines Landes (13 bis 16 Jahre) braucht ein Kind für ein Konto die Erlaubnis eines Elternteils. Mit Family kann ein Elternteil auch einen Timer für das Kind starten.'
+          'SkillQuest ist für Erwachsene und Kinder. Unter dem Einwilligungsalter deines Landes (13 bis 16 Jahre) braucht ein Kind für ein Konto die Erlaubnis eines Elternteils. Mit dem Familienabo kann ein Elternteil auch einen Timer für das Kind starten.'
       }
     ]
   },
   'skill-tracker': {
     ...pages.en['skill-tracker'],
     title: 'Verfolge Fähigkeiten statt nur Aufgaben',
-    metaTitle: 'Skill Tracker App | XP, Levels und Skill-Fortschritt | SkillQuest',
+    metaTitle: 'Skill Tracker App | XP, Levels und Übungszeit | SkillQuest',
     metaDescription:
-      'SkillQuest ist ein Skill Tracker für Lernen, Sport, Musik, Lesen, Programmieren, kreatives Arbeiten und Routinen. Starte Timer und verfolge XP, Levels und Fortschritt.',
+      'SkillQuest ist ein Skill Tracker für Lernen, Sport, Musik, Lesen, Programmieren und mehr. Starte Timer und verfolge XP, Levels und Fortschritt.',
     summary:
       'SkillQuest hilft dir, Fähigkeiten aufzubauen, indem du echte Übungszeit mit Fortschritt, XP, Levels und Statistiken verbindest.',
     cardSummary:
       'Verfolge Fähigkeiten, XP, Levels, aktive Tage und Fokuszeit in einer mobilen App.',
     primaryCta: 'SkillQuest herunterladen',
-    secondaryCta: 'Focus Timer ansehen',
+    secondaryCta: 'Fokus-Timer ansehen',
     sections: [
       {
-        title: 'Beginne mit dem Skill, nicht mit einer generischen Aufgabe',
+        title: 'Beginne mit der Fähigkeit, nicht mit einer allgemeinen Aufgabe',
         body:
-          'SkillQuest richtet jede Session auf eine Fähigkeit aus, damit Arbeit, Lernen und Hobbys als Entwicklung sichtbar werden.',
+          'SkillQuest richtet jede Sitzung auf eine Fähigkeit aus, damit Arbeit, Lernen und Hobbys als Entwicklung sichtbar werden.',
         bullets: [
-          'Nutze Startskills oder erstelle eigene Skills.',
+          'Wähle aus mehr als 180 Fähigkeiten und füge mit einem kostenlosen Konto eine eigene hinzu.',
           'Verfolge Lernen, Sport, Musik, Lesen, Code und kreative Arbeit.',
           'Kombiniere Timer mit XP, Levels und aktiven Tagen.',
           'Sieh, welche Fähigkeiten wirklich Aufmerksamkeit bekommen.'
@@ -1894,34 +1894,34 @@ pages.de = {
         body:
           'XP, Levels und aktive Tage machen Fortschritt greifbar, ohne zu behaupten, dass Ergebnisse garantiert sind.',
         bullets: [
-          'XP nach abgeschlossenen Sessions.',
+          'XP nach abgeschlossenen Sitzungen.',
           'Levels als sichtbare Meilensteine.',
           'Aktive Tage für wiederkehrende Routinen.',
-          'Freunde und Herausforderungen für zusätzliche Motivation.'
+          'Freunde als zusätzliche Motivation, für Erwachsene auch Herausforderungen.'
         ]
       },
       {
         title: 'Kostenlos starten, bei Bedarf upgraden',
         body:
-          'Guest Mode und Free-Funktionen helfen beim Einstieg. Premium bringt zusätzliche Designs, Family Werkzeuge für Eltern.',
+          'Du kannst kostenlos und ohne Konto starten. Premium bringt mehr Statistiken, Ziele und Designs. Das Familienabo bringt Funktionen für Eltern.',
         bullets: [
-          'Guest Mode für schnellen Start.',
-          'Premium für zusätzliche Designs.',
-          'Family für Eltern-Kind-Struktur.',
-          'Datenschutzorientierte Synchronisierung für Konten.'
+          'Gastmodus für einen schnellen Start.',
+          'Premium für mehr Statistiken, Ziele und Designs.',
+          'Familie für Eltern, die ihr Kind begleiten.',
+          'Mit einem kostenlosen Konto kommen Synchronisierung, aktive Tage, Freunde und Herausforderungen für Erwachsene dazu.'
         ]
       }
     ],
     faq: [
       {
-        question: 'Welche Skills kann ich verfolgen?',
+        question: 'Welche Fähigkeiten kann ich verfolgen?',
         answer:
           'SkillQuest kann für Lernen, Arbeit, Fitness, Musik, Lesen, Programmieren, kreative Projekte und eigene Routinen genutzt werden.'
       },
       {
-        question: 'Kann ich eigene Skills erstellen?',
+        question: 'Kann ich eigene Fähigkeiten erstellen?',
         answer:
-          'Ja. SkillQuest unterstützt eigene Skills, damit die App zu deiner echten Routine passt.'
+          'Ja, mit einem Konto. Eine eigene Fähigkeit ist kostenlos, mit Premium sind es bis zu 50. Jede hat einen eigenen Namen und ein eigenes Symbol. Mehr als 180 Fähigkeiten stehen schon bereit.'
       },
       {
         question: 'Ist SkillQuest ein Habit Tracker?',
@@ -1931,27 +1931,27 @@ pages.de = {
     ]
   },
   'progress-statistics': {
-    ...pages.en['progress-statistics'],
-    title: 'Sieh Fortschritt in Statistiken, XP und Skill-Verlauf',
+    ...pages.en['progress-statistics'], eyebrow: 'Fortschritt',
+    title: 'Sieh deinen Fortschritt in Statistiken, XP und Zeit pro Fähigkeit',
     metaTitle: 'Fortschrittsstatistiken | Skill Tracking und XP | SkillQuest',
     metaDescription:
-      'Sieh SkillQuest Statistiken nach Tag, Woche, Monat und Jahr. Verfolge XP, Sessions, Minuten, Skill-Aufschlüsselung und Kinderstatistiken mit Family.',
+      'SkillQuest zeigt Statistiken nach Tag und Woche, mit Premium auch nach Monat und Jahr. Mit dem Familienabo sehen Eltern auch die Statistiken ihres Kindes.',
     summary:
-      'SkillQuest macht Übungszeit messbar mit Statistiken, Skill-Aufschlüsselungen, XP, Session-Verlauf und Fortschritt pro Zeitraum.',
+      'SkillQuest macht Übungszeit messbar mit Statistiken, einer Aufschlüsselung nach Fähigkeiten, XP und Fortschritt pro Zeitraum. Mit einem kostenlosen Konto siehst du auch deine Sitzungen der letzten 30 Tage.',
     cardSummary:
-      'Statistiken für Fokusminuten, Sessions, XP, Skills und Family-Kinderfortschritt.',
+      'Statistiken für Fokusminuten, Sitzungen, XP und Fähigkeiten, mit dem Familienabo auch für dein Kind.',
     primaryCta: 'SkillQuest herunterladen',
     secondaryCta: 'Abos vergleichen',
     sections: [
       {
         title: 'Verstehe, wohin deine Zeit geht',
         body:
-          'Statistiken helfen dir, Muster in Übungszeit und Skill-Fokus zu sehen, ohne sie als garantierte Ergebnisse zu verkaufen.',
+          'Statistiken helfen dir, Muster in deiner Übungszeit und bei deinen Fähigkeiten zu sehen. Ergebnisse versprechen sie nicht.',
         bullets: [
-          'Sieh Sessions und Minuten pro Zeitraum.',
-          'Vergleiche Skills und Aktivität.',
+          'Sieh Sitzungen und Minuten pro Zeitraum.',
+          'Mit Premium oder Familie: Zeiträume vergleichen, Rekorde ansehen und langfristige Ziele setzen.',
           'Nutze XP und Levels als Fortschrittssignale.',
-          'Prüfe kürzliche Sessions und Verlauf.'
+          'Sieh dir mit einem Konto deine Sitzungen der letzten 30 Tage an.'
         ]
       },
       {
@@ -1960,19 +1960,19 @@ pages.de = {
           'Neben Zeit und XP zählt SkillQuest die Tage, an denen du mindestens 10 Minuten geübt hast.',
         bullets: [
           'Ein verpasster Tag nimmt deiner Gesamtzahl nichts weg.',
-          'Statistiken nach Tag, Woche, Monat und Jahr.',
-          'Alle Statistiken sind kostenlos; Premium bringt nur zusätzliche Designs.'
+          'Kostenlos: Statistiken nach Tag und Woche, bis zu 30 Tage zurück. Premium: Monat, Jahr und die gesamte Zeit.',
+          'Aktive Tage sind mit einem Konto kostenlos.'
         ]
       },
       {
-        title: 'Kinderfortschritt mit Family sichtbar machen',
+        title: 'Kinderfortschritt mit dem Familienabo sichtbar machen',
         body:
-          'Mit Family können Eltern den Fortschritt von Kindern ansehen und Übungszeit leichter besprechen.',
+          'Mit dem Familienabo können Eltern den Fortschritt von Kindern ansehen und Übungszeit leichter besprechen.',
         bullets: [
-          'Kinderstatistiken mit Sessions, Minuten und XP.',
-          'Timer-Aktivität zeigt, wann Übungszeit beginnt.',
-          'Ziele und Komplimente machen Begleitung konkreter.',
-          'Family ist ein eigenes Abo für Familien.'
+          'Kinderstatistiken mit Sitzungen, Minuten und XP.',
+          'Die letzten Aktivitäten zeigen, wann dein Kind geübt hat.',
+          'Ziele und Ermutigungen machen Begleitung konkreter.',
+          'Für Familien gibt es ein eigenes Abo: Familie.'
         ]
       }
     ],
@@ -1980,17 +1980,17 @@ pages.de = {
       {
         question: 'Welche Statistiken zeigt SkillQuest?',
         answer:
-          'SkillQuest zeigt Sessions, Minuten, XP, Skill-Fortschritt und Aktivität über verschiedene Zeiträume.'
+          'SkillQuest zeigt Sitzungen, Minuten, XP und deinen Fortschritt pro Fähigkeit. Statistiken nach Tag und Woche sind kostenlos, Monat und Jahr gibt es mit Premium.'
       },
       {
         question: 'Kann ich langfristige Trends sehen?',
         answer:
-          'Ja. Statistiken gibt es nach Tag, Woche, Monat und Jahr, kostenlos für alle.'
+          'Ja, mit Premium: nach Monat, nach Jahr und über die gesamte Zeit. Tag und Woche sind kostenlos, bis zu 30 Tage zurück.'
       },
       {
         question: 'Können Eltern Kinderstatistiken ansehen?',
         answer:
-          'Ja. Family enthält Kinderstatistiken für Eltern und Eigentümer innerhalb der Familienumgebung.'
+          'Ja. Das Familienabo enthält Kinderstatistiken für die Eltern und den Eigentümer der Familie.'
       }
     ]
   },
@@ -2000,11 +2000,11 @@ pages.de = {
     title: 'Ein Pomodoro-Timer, der auf deine Fähigkeiten zugeschnitten ist',
     metaTitle: 'Pomodoro-Timer-App | Lern- und Konzentrationssitzungen | SkillQuest',
     metaDescription:
-      'Nutze SkillQuest als kostenlosen Pomodoro-Timer fürs Lernen und konzentriertes Arbeiten. Jeder 25-minütige Sprint zählt für XP, Level und den Fortschritt deiner Fähigkeiten.',
+      'Nutze SkillQuest als kostenlosen Pomodoro-Timer zum Lernen und Arbeiten. Jeder 25-Minuten-Sprint zählt für XP, Level und deine Fähigkeiten.',
     summary:
       'Der klassische 25/5-Pomodoro-Rhythmus ist in SkillQuest integriert, sodass jeder Sprint dir XP, Level und Fortschritte für die Fähigkeit bringt, die du gerade trainierst.',
     cardSummary:
-      'Der klassische 25/5-Fokusrhythmus, verbunden mit XP, Stufen und dem Fortschritt bei den Fertigkeiten.',
+      'Der klassische 25/5-Fokusrhythmus, verbunden mit XP, Levels und dem Fortschritt deiner Fähigkeiten.',
     screenshot: '02-focus-timer.png',
     primaryCta: 'SkillQuest herunterladen',
     secondaryCta: 'Vergleiche Timer-Techniken',
@@ -2020,13 +2020,13 @@ pages.de = {
         ]
       },
       {
-        title: 'Jeder Sprint zählt für eine Fertigkeit',
+        title: 'Jeder Sprint zählt für eine Fähigkeit',
         body:
           'Ein Pomodoro-Timer allein misst nur die Zeit. SkillQuest verknüpft jeden Sprint mit der von dir gewählten Fähigkeit, sodass aus Konzentration sichtbarer Fortschritt wird.',
         bullets: [
           'Verdiene nach jeder abgeschlossenen Pomodoro-Sitzung XP.',
-          'Sieh dir in deinen Statistiken die nach Fähigkeiten gruppierten Sitzungen an.',
-          'Sammle aktive Tage, wenn du regelmäßig übst.'
+          'Sieh dir in deinen Statistiken die Zeit pro Fähigkeit an.',
+          'Mit einem kostenlosen Konto sammelst du auch aktive Tage.'
         ]
       },
       {
@@ -2035,8 +2035,8 @@ pages.de = {
           'Manche Aufgaben erfordern längere oder flexiblere Konzentrationsphasen als 25 Minuten. SkillQuest bietet weitere Techniken, zu denen du wechseln kannst, ohne die App zu verlassen.',
         bullets: [
           'Deep Work und 52-17 für längere Sitzungen.',
-          'Flowtime und Until Time für flexible Zeiträume.',
-          'Alle Timer-Techniken sind kostenlos.'
+          'Flowtime und Bis Uhrzeit für flexible Zeiträume.',
+          'Jede Technik ist kostenlos. Mit Premium speicherst du eigene Serien, zum Beispiel 4 × 25 Minuten.'
         ]
       }
     ],
@@ -2044,17 +2044,17 @@ pages.de = {
       {
         question: 'Ist der Pomodoro-Timer bei SkillQuest kostenlos?',
         answer:
-          'Ja. Pomodoro ist in der kostenlosen Version verfügbar, ebenso wie XP, Level und grundlegende Statistiken.'
+          'Ja. Pomodoro ist kostenlos, ebenso wie XP, Levels und Statistiken nach Tag und Woche.'
       },
       {
         question: 'Kann ich die Pomodoro-Technik zum Lernen nutzen?',
         answer:
-          'Ja. Viele Nutzer erfassen ihre Lernsitzungen mit Pomodoro und verknüpfen jeden Sprint mit einer lernbezogenen Fähigkeit.'
+          'Ja. Wähle eine Fähigkeit fürs Lernen, zum Beispiel Mathematik, und starte einen Pomodoro-Timer. Jeder Sprint zählt für diese Fähigkeit.'
       },
       {
         question: 'Was passiert, wenn eine Pomodoro-Sitzung zu Ende ist?',
         answer:
-          'Die Sitzung wird zu deinen Skill-Statistiken hinzugefügt und bringt dir XP ein, sodass sich deine Konzentrationszeit in sichtbare Fortschritte verwandelt.'
+          'Die Sitzung wird zu den Statistiken deiner Fähigkeit hinzugefügt und bringt dir XP ein, sodass sich deine Konzentrationszeit in sichtbare Fortschritte verwandelt.'
       }
     ]
   },
@@ -2070,7 +2070,7 @@ pages.de = {
     cardSummary:
       'Tage mit mindestens 10 Minuten Übung ergeben eine Gesamtzahl, die nie zurückgesetzt wird.',
     primaryCta: 'SkillQuest herunterladen',
-    secondaryCta: 'Focus Timer ansehen',
+    secondaryCta: 'Fokus-Timer ansehen',
     sections: [
       {
         title: 'Was als aktiver Tag zählt',
@@ -2078,7 +2078,7 @@ pages.de = {
           'Übe an einem Tag insgesamt mindestens 10 Minuten, mit jedem Timer und jeder Fähigkeit, dann zählt dieser Tag als aktiver Tag.',
         bullets: [
           'Jede volle Minute Übung bringt 1 XP, 10 Minuten also 10 XP.',
-          'Kürzere Sessions am selben Tag werden zusammengezählt.',
+          'Kürzere Sitzungen am selben Tag werden zusammengezählt.',
           'Jeder Tag zählt einmal, egal wie lange du übst.'
         ]
       },
@@ -2099,7 +2099,7 @@ pages.de = {
         bullets: [
           'Meilensteine bei 7, 30 und 100 aktiven Tagen und darüber hinaus.',
           'Manche Designs schaltest du mit einer bestimmten Zahl aktiver Tage frei.',
-          'Fordere Freunde zu einer Aktive-Tage-Schlacht heraus.'
+          'Erwachsene können einen Freund zu einer Aktive-Tage-Schlacht herausfordern.'
         ]
       }
     ],
@@ -2117,7 +2117,7 @@ pages.de = {
       {
         question: 'Sind aktive Tage kostenlos?',
         answer:
-          'Ja. Aktive Tage, XP, Levels und Statistiken gehören zur kostenlosen App.'
+          'Ja, mit einem kostenlosen Konto. XP, Levels und Statistiken nach Tag und Woche sind ebenfalls kostenlos.'
       }
     ]
   },
@@ -2125,9 +2125,9 @@ pages.de = {
     slug: 'friends-challenges',
     eyebrow: 'Freunde & Herausforderungen',
     title: 'Mach den Fortschritt ein bisschen geselliger',
-    metaTitle: 'App „Friends & Challenges“ | Verantwortlichkeit für Konzentration und Fähigkeiten | SkillQuest',
+    metaTitle: 'Freunde & Herausforderungen | Gemeinsam dranbleiben | SkillQuest',
     metaDescription:
-      'Füge Freunde hinzu, nimm an den „XP Race“- und „Active Days“-Herausforderungen teil und teile deine Fortschritte ganz nach deinen eigenen Vorstellungen – dank der sozialen Funktionen und Datenschutzeinstellungen von SkillQuest.',
+      'Füge Freunde hinzu, starte ein XP-Rennen oder eine Aktive-Tage-Schlacht und bestimme mit den Datenschutzeinstellungen selbst, was du teilst.',
     summary:
       'Füge Freunde hinzu, starte Herausforderungen und lass dich motivieren, wann immer du willst – mit Datenschutzeinstellungen, mit denen du selbst bestimmst, was du teilst.',
     cardSummary:
@@ -2137,32 +2137,32 @@ pages.de = {
     secondaryCta: 'So funktionieren aktive Tage',
     sections: [
       {
-        title: 'Füge Freunde hinzu, um dich wirklich zur Rechenschaft zu ziehen',
+        title: 'Füge Freunde hinzu und bleibt gemeinsam dran',
         body:
-          'Wenn man seinen Fortschritt nur selbst verfolgt, kann man ihn leicht aus den Augen verlieren. Wenn du in SkillQuest Freunde hinzufügst, entsteht eine Art gegenseitiger Verantwortung, die dadurch entsteht, dass es Leute sind, die du tatsächlich kennst.',
+          'Wer seinen Fortschritt nur allein verfolgt, verliert ihn leicht aus den Augen. Mit Freunden in SkillQuest schauen Menschen mit, die du wirklich kennst, und das hilft dir dranzubleiben.',
         bullets: [
           'Du kannst innerhalb der App Freundschaftsanfragen senden und annehmen.',
-          'Du kannst die Statistiken deiner Freunde sehen, wenn beide Seiten dem zustimmen.',
+          'Du kannst die Statistiken von Freunden sehen, wenn sie diese teilen.',
           'Mit einem Datenschutz-Schalter behältst du die Kontrolle über die Freigabe.'
         ]
       },
       {
         title: 'Herausforderungen, die auf ein gemeinsames Ziel hinführen',
         body:
-          'Herausforderungen machen aus dem individuellen Training einen gemeinsamen Ansporn, egal ob es sich um ein XP-Rennen oder einen „Active Days“-Wettkampf handelt.',
+          'Herausforderungen machen aus dem individuellen Training einen gemeinsamen Ansporn, egal ob es sich um ein XP-Rennen oder eine Aktive-Tage-Schlacht handelt.',
         bullets: [
-          'Starte ein XP-Rennen oder einen „Active Days“-Kampf mit Freunden.',
+          'Erwachsene Freunde können zusammen ein XP-Rennen oder eine Aktive-Tage-Schlacht starten.',
           'Verfolgt gemeinsam den Fortschritt bei den Herausforderungen und die letzten Aktivitäten.',
           'Schau dir an, wer vorne liegt, ohne dabei deinen eigenen Fortschritt aus den Augen zu verlieren.'
         ]
       },
       {
-        title: 'Ein Aktivitäts-Feed, der Meilensteine feiert',
+        title: 'Ein Aktivitätsfeed für Freunde',
         body:
-          'Meilensteine bei aktiven Tagen können als Aktivitätsbeiträge angezeigt werden, sodass deine Fortschritte wahrgenommen werden, ohne dass daraus ein öffentlicher Feed wird.',
+          'Freunde können sehen, wenn du eine Sitzung abschließt oder ein neues Level erreichst. So wird dein Fortschritt wahrgenommen, ohne dass daraus ein öffentlicher Feed wird.',
         bullets: [
-          'Automatische Beiträge zu Meilensteinen wie 7, 30 oder 100 aktive Tage.',
-          'Beim datenschutzbewussten Posten werden deine Einstellungen berücksichtigt.',
+          'Abgeschlossene Sitzungen und neue Levels erscheinen automatisch.',
+          'Erwachsene können das Teilen in ihren Einstellungen ausschalten. Bei allen unter 18 ist es immer ausgeschaltet.',
           'Für Freunde und akzeptierte Kontakte gedacht, nicht als öffentliche Pinnwand.'
         ]
       }
@@ -2171,17 +2171,17 @@ pages.de = {
       {
         question: 'Brauche ich Freunde, um SkillQuest zu nutzen?',
         answer:
-          'Nein. Freunde und Herausforderungen sind optionale soziale Funktionen, die zusätzlich zur Erfassung der Kernfähigkeiten angeboten werden.'
+          'Nein, Freunde und Herausforderungen sind freiwillig, und du brauchst dafür ein Konto. Herausforderungen sind nur für Erwachsene. Wer unter 18 ist, braucht die Erlaubnis eines Elternteils, um Freunde hinzuzufügen.'
       },
       {
         question: 'Kann ich festlegen, was meine Freunde sehen?',
         answer:
-          'Ja. Mit einem Privatsphäre-Schalter kannst du festlegen, ob deine Freunde deine Statistiken und Aktivitäten sehen können.'
+          'Ja. Erwachsene legen in ihren Einstellungen fest, ob Freunde ihren Fortschritt sehen können. Bei allen unter 18 ist das Teilen immer ausgeschaltet.'
       },
       {
         question: 'Welche Arten von Herausforderungen kann ich starten?',
         answer:
-          'SkillQuest unterstützt Herausforderungen wie das XP-Rennen und den „Active Days“-Wettkampf, bei denen der Fortschritt gemeinsam verfolgt wird.'
+          'Ein XP-Rennen um die meisten XP oder eine Aktive-Tage-Schlacht um die meisten aktiven Tage. Bei beiden treten zwei Erwachsene gegeneinander an, 1 bis 30 Tage lang.'
       }
     ]
   },
@@ -2193,9 +2193,9 @@ pages.de = {
     metaDescription:
       'Nutze SkillQuest als Lern-Timer für Prüfungen, Hausaufgaben und zum Lernen. Verfolge deine Lernzeit pro Fach mit XP, Levels und Statistiken.',
     summary:
-      'Verwandle deine Lernsitzungen in sichtbare Fortschritte pro Fach – mit Konzentrations-Timern, XP und Statistiken, die speziell für wiederholtes Lernen entwickelt wurden und nicht nur für einen einmaligen Countdown.',
+      'Verwandle deine Lernsitzungen in sichtbare Fortschritte pro Fach – mit Fokus-Timern, XP und Statistiken, die speziell für wiederholtes Lernen entwickelt wurden und nicht nur für einen einmaligen Countdown.',
     cardSummary:
-      'Lernsitzungen nach Fach geordnet, mit XP, Stufen und Statistiken.',
+      'Lernsitzungen nach Fach geordnet, mit XP, Levels und Statistiken.',
     screenshot: '02-focus-timer.png',
     primaryCta: 'Fang an, mit SkillQuest zu lernen',
     secondaryCta: 'Fokus-Timer vergleichen',
@@ -2203,11 +2203,11 @@ pages.de = {
       {
         title: 'Erfasse die Lernzeit pro Fach, nicht nur die Gesamtzeit',
         body:
-          'Betrachte jedes Fach oder jede Prüfung als eigene Fähigkeit, damit du genau sehen kannst, wie sich die Lernzeit aufteilt, und nicht nur eine Gesamtzahl vor Augen hast.',
+          'Wähle für jedes Fach eine Fähigkeit, damit du genau sehen kannst, wie sich die Lernzeit aufteilt, und nicht nur eine Gesamtzahl vor Augen hast.',
         bullets: [
-          'Erstelle eine Fertigkeit pro Fach, Kurs oder Prüfung.',
+          'Wähle eine Fähigkeit pro Fach, zum Beispiel Mathematik, Biologie oder Geschichte.',
           'Wähle je nach Aufgabe zwischen Pomodoro, Deep Work oder Flowtime.',
-          'Sieh dir den Sitzungsverlauf und die Gesamtzahlen pro Fach an.'
+          'Sieh dir die Gesamtzahlen pro Fach an und, mit einem Konto, auch deine Sitzungen der letzten 30 Tage.'
         ]
       },
       {
@@ -2225,9 +2225,9 @@ pages.de = {
         body:
           'Lernroutinen lassen sich leichter durchhalten, wenn der Fortschritt sichtbar ist und nicht nur angedeutet wird.',
         bullets: [
-          'XP und Stufen pro Fach machen den Fortschritt sichtbar.',
-          'Aktive Tage zeigen, wie regelmäßig du lernst.',
-          'Die Statistiken zeigen, welche Themen Beachtung finden und welche nicht.'
+          'XP und Levels pro Fach machen den Fortschritt sichtbar.',
+          'Mit einem kostenlosen Konto zeigen aktive Tage, wie regelmäßig du lernst.',
+          'Die Statistiken zeigen, welche Fächer Aufmerksamkeit bekommen und welche nicht.'
         ]
       }
     ],
@@ -2235,7 +2235,7 @@ pages.de = {
       {
         question: 'Kann ich die Lernzeit pro Fach nachverfolgen?',
         answer:
-          'Ja. Erstelle für jedes Fach oder jede Prüfung eine eigene Fertigkeit, und SkillQuest erfasst Zeit, XP und Statistiken für jede davon separat.'
+          'Ja. Wähle für jedes Fach eine Fähigkeit, zum Beispiel Mathematik oder Biologie, und SkillQuest erfasst Zeit, XP und Statistiken für jedes Fach separat.'
       },
       {
         question: 'Welcher Timer eignet sich am besten zum Lernen?',
@@ -2245,14 +2245,14 @@ pages.de = {
       {
         question: 'Ist der Lern-Timer kostenlos?',
         answer:
-          'Ja. Die Funktionen Skill Tracking, Pomodoro, XP und Level sind in der kostenlosen Version verfügbar.'
+          'Ja. Fähigkeiten, Pomodoro, XP und Levels sind in der kostenlosen Version enthalten.'
       }
     ]
   },
   'deep-work-flowtime': {
     slug: 'deep-work-flowtime',
     eyebrow: 'Deep Work & Flowtime',
-    title: 'Längere Konzentrationsphasen für Aufgaben, die Tiefenkonzentration erfordern',
+    title: 'Längere Konzentrationsphasen für Aufgaben, die Tiefgang brauchen',
     metaTitle: 'Deep Work & Flowtime Timer | Längere Konzentrationsphasen | SkillQuest',
     metaDescription:
       'Nutze Deep Work, 52-17 und Flowtime in SkillQuest für längere, ununterbrochene Konzentrationsphasen. Kostenlos, mit eigener Dauer in Flowtime.',
@@ -2270,7 +2270,7 @@ pages.de = {
           'Deep Work ist für längere Arbeitsphasen konzipiert, in denen man sich ganz auf eine einzige Aufgabe konzentriert – für die Art von Arbeit, die an Wert verliert, wenn sie alle 25 Minuten unterbrochen wird.',
         bullets: [
           'Längere Konzentrationsphasen als beim Pomodoro-Prinzip, die auf eine einzige Aufgabe ausgerichtet sind.',
-          'Zählt genauso für die XP, Stufen und Werte wie jede andere Sitzung auch.',
+          'Zählt genauso für XP, Levels und Statistiken wie jede andere Sitzung.',
           'Kostenlos, wie jede andere Timer-Technik.'
         ]
       },
@@ -2279,19 +2279,19 @@ pages.de = {
         body:
           '52 Minuten konzentriertes Arbeiten, gefolgt von einer 17-minütigen Pause – das ist ein Rhythmus, der sich an natürlichen Aufmerksamkeitszyklen orientiert und sich gut für längere Arbeits- oder Lernphasen eignet.',
         bullets: [
-          'Ein festgelegtes, wissenschaftlich fundiertes Verhältnis von Fokus zu Unterbrechung.',
+          'Ein festes, von der Forschung inspiriertes Verhältnis von Fokus und Pause.',
           'Ideal für mehrstündige Arbeits- oder Lernsitzungen.',
           'Kostenlos, zusammen mit den anderen Timer-Techniken.'
         ]
       },
       {
-        title: 'Flowtime für flexible Trainingseinheiten, die du ganz nach deinem eigenen Tempo gestalten kannst',
+        title: 'Flowtime für flexible Sitzungen in deinem eigenen Tempo',
         body:
-          'Bei Flowtime bist du nicht an eine feste Dauer gebunden. Du arbeitest so lange, bis du ganz natürlich eine Pause brauchst, und die Sitzung zählt trotzdem.',
+          'Bei Flowtime wählst du selbst, wie lange du arbeitest, von 1 bis 120 Minuten. Die Sitzung zählt wie jede andere.',
         bullets: [
           'Individuelle Dauer, die du selbst festlegst, statt einer festgelegten Methode.',
           'Ideal für kreatives Arbeiten, Programmieren oder Schreibsitzungen.',
-          'Die Länge der Smart-Pausen richtet sich danach, wie lange du konzentriert gearbeitet hast.'
+          'Je länger du konzentriert arbeitest, desto länger ist die Pause danach.'
         ]
       }
     ],
@@ -2315,15 +2315,15 @@ pages.de = {
   },
   themes: {
     slug: 'themes',
-    eyebrow: 'Themen',
+    eyebrow: 'Designs',
     title: 'Mach SkillQuest zu deiner ganz persönlichen App',
     metaTitle: 'App-Designs & Personalisierung | Helle, dunkle und freischaltbare Designs | SkillQuest',
     metaDescription:
-      'SkillQuest unterstützt den hellen, den dunklen und den Systemmodus sowie freischaltbare Designs, die an deinen Fortschritt gekoppelt sind – so sieht die App genau so aus, wie du es möchtest.',
+      'Heller Modus, Dunkelmodus, Systemmodus und Designs, die du mit deinem Fortschritt freischaltest: So sieht SkillQuest aus, wie es dir gefällt.',
     summary:
       'Mit dem Hellmodus, dem Dunkelmodus, dem Systemmodus und einer Reihe von freischaltbaren Designs kannst du SkillQuest ganz nach deinen Wünschen gestalten – einige Designs hängen sogar von deinem eigenen Fortschritt ab.',
     cardSummary:
-      'Hell-, Dunkel- und Systemmodus sowie Designs, die du im Laufe des Spiels freischaltest.',
+      'Hell-, Dunkel- und Systemmodus sowie Designs, die du mit deinem Fortschritt freischaltest.',
     screenshot: '07-themes-profile.png',
     primaryCta: 'SkillQuest herunterladen',
     secondaryCta: 'Sieh dir an, wie aktive Tage funktionieren',
@@ -2335,23 +2335,23 @@ pages.de = {
         bullets: [
           'Der Systemmodus passt sich automatisch an dein Gerät an.',
           'Du kannst jederzeit manuell zwischen dem hellen und dem dunklen Modus wechseln.',
-          'Jedes Theme wurde nach den Material 3-Standards entwickelt, um einen einheitlichen Kontrast zu gewährleisten.'
+          'Jedes Design wurde nach den Material-3-Standards entwickelt, um einen einheitlichen Kontrast zu gewährleisten.'
         ]
       },
       {
-        title: 'Themen, die du freischaltest – und nicht einfach nur auswählst',
+        title: 'Designs, die du freischaltest – und nicht einfach nur auswählst',
         body:
           'Manche Designs sind an deinen Fortschritt gekoppelt, sodass die Personalisierung zu einer weiteren Form sichtbaren Fortschritts wird und nicht nur ein Einstellungsmenü ist.',
         bullets: [
           'Schalte durch kontinuierliche Fortschritte weitere Designs frei.',
           'Neben den kostenlosen Freischaltungen gibt es auch Premium-Designoptionen.',
-          'Designs schaltest du mit Levels und Meilensteinen bei aktiven Tagen frei.'
+          'Mit einem kostenlosen Konto schaltest du Designs mit Levels und Meilensteinen bei aktiven Tagen frei.'
         ]
       },
       {
         title: 'Personalisierung, die durchgängig bleibt',
         body:
-          'Themes ändern die Farbe und die Atmosphäre, nicht aber die Struktur der App – wenn du also das Theme wechselst, musst du nie wieder neu lernen, wo sich die Dinge befinden.',
+          'Designs ändern Farbe und Stimmung, nicht den Aufbau der App. Wenn du das Design wechselst, findest du alles dort wieder, wo es vorher war.',
         bullets: [
           'Einheitliches Layout bei allen Designs.',
           'Die Farben passen sich an, ohne dass die Lesbarkeit oder der Kontrast darunter leiden.',
@@ -2368,7 +2368,7 @@ pages.de = {
       {
         question: 'Wie schalte ich weitere Designs frei?',
         answer:
-          'Manche Designs schaltest du mit deinem Fortschritt frei, zum Beispiel mit Levels und aktiven Tagen. Premium bringt zusätzliche Designs.'
+          'Mit einem kostenlosen Konto schaltest du manche Designs mit deinem Fortschritt frei, zum Beispiel mit Levels und aktiven Tagen. Premium bringt zusätzliche Designs.'
       },
       {
         question: 'Beeinflussen Designs die Funktionsweise der App?',
@@ -2379,25 +2379,25 @@ pages.de = {
   },
   'guest-mode': {
     slug: 'guest-mode',
-    eyebrow: 'Guest Mode',
+    eyebrow: 'Gastmodus',
     title: 'Probier SkillQuest aus, bevor du ein Konto erstellst',
-    metaTitle: 'Guest Mode | Probier SkillQuest ohne Konto aus | SkillQuest',
+    metaTitle: 'Gastmodus | Probier SkillQuest ohne Konto aus | SkillQuest',
     metaDescription:
-      'Im SkillQuest-Guest Mode kannst du Fähigkeiten nachverfolgen, Fokus-Timer nutzen und lokal XP sammeln, bevor du ein Konto erstellst – so kannst du das Spiel ganz ohne Risiko ausprobieren.',
+      'Im Gastmodus von SkillQuest übst du Fähigkeiten mit Fokus-Timern und sammelst XP auf deinem Gerät. So probierst du die App ohne Konto und ohne Risiko aus.',
     summary:
-      'Im Guest Mode entfällt der Anmeldeschritt. Verfolge deine Fähigkeiten, nutze Fokus-Timer und sammle XP direkt auf deinem Gerät – und erstelle dann ein Konto, wann immer du bereit bist.',
+      'Im Gastmodus entfällt der Anmeldeschritt. Verfolge deine Fähigkeiten, nutze Fokus-Timer und sammle XP direkt auf deinem Gerät – und erstelle dann ein Konto, wann immer du bereit bist.',
     cardSummary:
-      'Probier die Erfassung der Kernkompetenzen und die Konzentrations-Timer erst mal lokal aus, bevor du ein Konto erstellst.',
+      'Probier Fähigkeiten und Fokus-Timer erst einmal auf deinem Gerät aus, bevor du ein Konto erstellst.',
     screenshot: '01-home-progress.png',
     primaryCta: 'Als Gast starten',
-    secondaryCta: 'Vergleiche Free, Premium und Family',
+    secondaryCta: 'Vergleiche Kostenlos, Premium und Familie',
     sections: [
       {
         title: 'Du brauchst kein Konto, um loszulegen',
         body:
-          'Im Guest Mode kannst du SkillQuest öffnen und sofort mit der Erfassung einer Fähigkeit beginnen, ohne dich vorher anmelden zu müssen.',
+          'Im Gastmodus öffnest du SkillQuest und übst sofort eine Fähigkeit, ohne dich vorher anzumelden.',
         bullets: [
-          'Die Erfassung der Kernfähigkeiten, Konzentrations-Timer, XP und Level funktionieren im Guest Mode.',
+          'Fähigkeiten, Fokus-Timer, XP und Levels funktionieren im Gastmodus.',
           'Der Fortschritt wird lokal auf deinem Gerät gespeichert.',
           'Du brauchst weder eine E-Mail-Adresse noch ein Konto, um die App auszuprobieren.'
         ]
@@ -2405,21 +2405,21 @@ pages.de = {
       {
         title: 'Erstelle ein Konto, wenn es Sinn macht',
         body:
-          'Der Guest Mode ist ein Ausgangspunkt, keine Sackgasse. Wenn du bereit bist für Synchronisierung, Freunde oder Herausforderungen, kannst du durch die Erstellung eines Kontos deinen lokalen Spielfortschritt übernehmen.',
+          'Der Gastmodus ist ein Ausgangspunkt, keine Sackgasse. Wenn du bereit bist für Synchronisierung, Freunde oder Herausforderungen, erstelle ein Konto. Die App fragt dich dann, ob du deinen bisherigen Fortschritt hinzufügen möchtest.',
         bullets: [
-          'Wechsle zu einem Vollkonto, ohne deinen lokalen Spielfortschritt zu verlieren.',
+          'Du entscheidest, ob du deinen bisherigen Fortschritt mitnimmst.',
           'Ermöglicht die Synchronisierung zwischen Geräten sowie Freunde und Herausforderungen.',
           'Du musst dich nicht entscheiden, bevor du die App ausprobiert hast.'
         ]
       },
       {
-        title: 'Was im Guest Mode eingeschränkt bleibt',
+        title: 'Was im Gastmodus eingeschränkt bleibt',
         body:
-          'Manche Funktionen sind naturgemäß an ein Konto gebunden, da sie andere Personen betreffen oder eine geräteübergreifende Synchronisierung erfordern.',
+          'Für manche Funktionen brauchst du ein Konto, zum Beispiel für Freunde, aktive Tage, zusätzliche Designs und die Synchronisierung zwischen Geräten.',
         bullets: [
           'Für Freunde und Herausforderungen brauchst du ein Konto.',
-          'Für die Family-Funktionen brauchst du ein Konto und eine Family-Gruppe.',
-          'Der lokal gespeicherte Spielfortschritt wird erst gesichert, wenn du ein Konto erstellst.'
+          'Für eine Familiengruppe brauchst du ein Konto. Den Timer für dein Kind und die vollständigen Statistiken gibt es nur mit dem Familienabo.',
+          'Dein Fortschritt als Gast ist nur auf deinem Gerät, bis du ihn einem Konto hinzufügst.'
         ]
       }
     ],
@@ -2427,17 +2427,17 @@ pages.de = {
       {
         question: 'Brauche ich ein Konto, um SkillQuest zu nutzen?',
         answer:
-          'Nein. Im Guest Mode kannst du die Kernfähigkeits-Tracking-Funktion und die Fokus-Timer nutzen, ohne ein Konto anzulegen.'
+          'Nein. Im Gastmodus kannst du Fähigkeiten üben und die Fokus-Timer nutzen, ohne ein Konto anzulegen.'
       },
       {
         question: 'Was passiert mit meinem Fortschritt, wenn ich später ein Konto erstelle?',
         answer:
-          'Wenn du vom Guest Mode umsteigst, wird dein lokaler Spielfortschritt in dein neues Konto übernommen.'
+          'Die App fragt dich, ob du ihn zu deinem neuen Konto hinzufügen möchtest. Bestätige das innerhalb von 7 Tagen nach der Registrierung, denn danach geht es nicht mehr.'
       },
       {
-        question: 'Was kann ich im Guest Mode nicht tun?',
+        question: 'Was kann ich im Gastmodus nicht tun?',
         answer:
-          'Für die Funktionen Freunde, Herausforderungen und Family ist ein Konto erforderlich, da sie die Synchronisierung mit anderen Personen beinhalten.'
+          'Dafür brauchst du ein Konto: Freunde, Herausforderungen, eine Familiengruppe, aktive Tage, ein Übungstagebuch, eine eigene Fähigkeit, zusätzliche Designs und deinen Fortschritt auf mehreren Geräten.'
       }
     ]
   }
@@ -2450,7 +2450,7 @@ pages.fr = {
     eyebrow: 'Minuteur de concentration',
     metaTitle: 'Minuteur de concentration | Pomodoro, Deep Work, Flowtime | SkillQuest',
     metaDescription:
-      'Utilise SkillQuest comme minuteur de concentration : Pomodoro, Deep Work, 52-17, Flowtime, Until Time et EMOM. Chaque session fait grimper tes XP et tes niveaux.',
+      'Utilise SkillQuest comme minuteur de concentration : Pomodoro, Deep Work, 52-17, Flowtime, Jusqu’à l’heure et EMOM. Chaque session fait grimper tes XP.',
     summary:
       'Lance un minuteur pour la compétence que tu développes. SkillQuest relie tes minutes de concentration aux XP, aux niveaux, aux statistiques et à une progression visible.',
     cardSummary:
@@ -2461,11 +2461,11 @@ pages.fr = {
       {
         title: 'Choisis le minuteur adapté à ta tâche',
         body:
-          'SkillQuest propose plusieurs façons de se concentrer, pour que tu ne sois pas limité à un seul rythme Pomodoro.',
+          'SkillQuest propose plusieurs façons de se concentrer : tu as donc le choix, au-delà du rythme Pomodoro.',
         bullets: [
           'Pomodoro pour des sessions courtes d’étude ou de travail.',
           'Deep Work et 52-17 pour des blocs de concentration plus longs.',
-          'Flowtime et Until Time pour des sessions flexibles.',
+          'Flowtime et Jusqu’à l’heure pour des sessions flexibles.',
           'EMOM pour les entraînements par intervalles et les routines actives.'
         ]
       },
@@ -2476,19 +2476,19 @@ pages.fr = {
         bullets: [
           'Gagne de l’XP après chaque session terminée.',
           'Suis ton temps de concentration par compétence.',
-          'Consulte tes sessions par compétence dans les statistiques.',
-          'Collectionne des jours actifs en pratiquant régulièrement.'
+          'Vois dans les statistiques à quelles compétences tu consacres le plus de temps.',
+          'Avec un compte gratuit, tu accumules aussi des jours actifs.'
         ]
       },
       {
         title: 'Toutes les techniques sont gratuites',
         body:
-          'Toutes les techniques de minuteur et ta propre durée font partie de l’app gratuite. Premium ajoute seulement des thèmes supplémentaires.',
+          'Toutes les techniques de minuteur et ta propre durée sont gratuites. Avec Premium, tu as plus de statistiques, d’objectifs et de thèmes.',
         bullets: [
           'Pomodoro, 52-17, Deep Work et Flowtime sans frais.',
           'Choisis ta propre durée avec Flowtime.',
-          'Les statistiques, les XP et les niveaux sont aussi gratuits.',
-          'Premium coûte EUR 3.99 par mois ou EUR 39.99 par an et ajoute des thèmes supplémentaires.'
+          'Les XP, les niveaux et les statistiques par jour et par semaine sont aussi gratuits.',
+          'Premium coûte 3,99 € par mois ou 39,99 € par an, avec l’historique complet, plus d’objectifs et plus de thèmes.'
         ]
       }
     ],
@@ -2496,7 +2496,7 @@ pages.fr = {
       {
         question: 'SkillQuest est-elle une application Pomodoro ?',
         answer:
-          'Oui. SkillQuest prend en charge Pomodoro et d’autres modes de concentration comme 52-17, Deep Work, Flowtime, Until Time et EMOM. Tous sont gratuits.'
+          'Oui. SkillQuest prend en charge Pomodoro et d’autres modes de concentration comme 52-17, Deep Work, Flowtime, Jusqu’à l’heure et EMOM. Tous sont gratuits.'
       },
       {
         question: 'Les minuteurs sont-ils liés aux compétences ?',
@@ -2512,23 +2512,23 @@ pages.fr = {
   },
   family: {
     ...pages.en.family,
-    title: 'Aide tes enfants à s’entraîner avec un cadre clair, des objectifs et des progrès visibles',
-    metaTitle: 'Family pour parents | Minuteurs, objectifs, statistiques | SkillQuest',
+    eyebrow: 'Famille', title: 'Aide tes enfants à s’entraîner avec un cadre clair, des objectifs et des progrès visibles',
+    metaTitle: 'Abonnement familial pour parents | Minuteurs, objectifs, stats | SkillQuest',
     metaDescription:
-      'Avec SkillQuest Family, les parents lancent des minuteurs pour leurs enfants, consultent leurs statistiques, fixent des objectifs hebdomadaires et envoient des compliments.',
+      'Avec SkillQuest Famille, lance un minuteur pour tes enfants, vois leurs statistiques, fixe des objectifs hebdomadaires et envoie des encouragements.',
     summary:
-      'Family donne un cadre aux parents sans prendre le contrôle de la progression de l’enfant. Minuteurs, objectifs, XP et compliments rendent le temps de pratique concret.',
+      'L’abonnement familial donne un cadre aux parents sans prendre le contrôle de la progression de l’enfant. Minuteurs, objectifs, XP et encouragements rendent le temps de pratique concret.',
     cardSummary:
-      'Les parents peuvent lancer des minuteurs, consulter les statistiques de leurs enfants, fixer des objectifs et les encourager positivement.',
-    primaryCta: 'Voir Family',
+      'Avec l’abonnement familial, les parents peuvent lancer des minuteurs, consulter les statistiques de leurs enfants, fixer des objectifs et envoyer des encouragements.',
+    primaryCta: 'Voir l’abonnement familial',
     secondaryCta: 'Télécharger l’app',
     sections: [
       {
-        title: 'Vois quand tes enfants pratiquent',
+        title: 'Vois ce que tes enfants pratiquent',
         body:
-          'Avec Family, les parents peuvent voir quelles sessions ont été lancées et suivre l’évolution de chaque compétence.',
+          'Avec l’abonnement familial, les parents peuvent voir les sessions terminées et suivre l’évolution de chaque compétence.',
         bullets: [
-          'Consulte l’activité des minuteurs de tes enfants.',
+          'Vois leur activité récente et la répartition par compétence.',
           'Vérifie leurs statistiques : sessions, minutes et XP.',
           'Discute de la progression par compétence.',
           'Un espace familial privé avec des rôles pour les parents.'
@@ -2537,23 +2537,23 @@ pages.fr = {
       {
         title: 'Lance des minuteurs pour tes enfants',
         body:
-          'Les parents et le titulaire du compte peuvent lancer un minuteur pour un enfant. La session est liée à l’enfant, pour que la progression reste visible de son côté.',
+          'Les parents et le propriétaire de la famille peuvent lancer un minuteur pour un enfant. La session est liée à l’enfant, pour que la progression reste visible de son côté.',
         bullets: [
           'Choisis un enfant et une compétence depuis l’espace famille.',
-          'Lance une session de pratique quand un objectif clair s’impose.',
+          'Lance la session quand c’est le moment de pratiquer.',
           'Relie les minutes de concentration aux XP et à la progression.',
-          'Les enfants voient les minuteurs lancés par leurs parents.'
+          'Le minuteur tourne sur ton propre téléphone, et le temps compte pour ton enfant.'
         ]
       },
       {
         title: 'Avancer ensemble vers des objectifs',
         body:
-          'Family prend en charge les objectifs hebdomadaires et les compliments, pour que l’accompagnement ne se résume pas au contrôle.',
+          'L’abonnement familial comprend des objectifs hebdomadaires et des encouragements, pour que l’accompagnement ne se résume pas au contrôle.',
         bullets: [
           'Fixe des objectifs en minutes ou en sessions.',
-          'Envoie des compliments pour l’effort et les progrès.',
+          'Envoie un encouragement, conviens d’une récompense ou crée un programme d’entraînement.',
           'Donne à ta famille une prochaine étape claire.',
-          'Family coûte EUR 6.99 par mois ou EUR 69.99 par an.'
+          'L’abonnement familial coûte 6,99 € par mois ou 69,99 € par an, avec Premium pour 6 membres maximum.'
         ]
       }
     ],
@@ -2561,22 +2561,22 @@ pages.fr = {
       {
         question: 'Les parents peuvent-ils lancer des minuteurs pour les enfants ?',
         answer:
-          'Oui. Avec Family, les parents et le titulaire du compte peuvent lancer des minuteurs pour les enfants au sein du groupe familial.'
+          'Oui. Avec l’abonnement familial, les parents et le propriétaire de la famille peuvent lancer des minuteurs pour les enfants du groupe familial.'
       },
       {
         question: 'Puis-je voir la progression de mon enfant ?',
         answer:
-          'Oui. Family inclut des statistiques enfant avec sessions, minutes, XP, répartition par compétence et activité récente.'
+          'Oui. Dans un groupe familial gratuit, tu vois combien de temps ton enfant a pratiqué au cours des 7 derniers jours. L’abonnement familial ajoute les statistiques complètes : sessions, minutes, XP, répartition par compétence et activité récente.'
       },
       {
-        question: 'Family est-il inclus dans Premium ?',
+        question: 'L’abonnement familial est-il inclus dans Premium ?',
         answer:
-          'Non. Family est un abonnement séparé pour le foyer. Il inclut les thèmes Premium, ainsi que la gestion de la famille, des minuteurs pour les enfants, des statistiques enfant, des objectifs et des compliments.'
+          'Non. C’est un abonnement séparé pour 6 membres maximum, et chaque membre profite de Premium. Les parents peuvent aussi lancer un minuteur pour un enfant, voir ses statistiques complètes et un rapport hebdomadaire, fixer des objectifs et envoyer des encouragements.'
       },
       {
         question: 'SkillQuest est-il destiné aux jeunes enfants ?',
         answer:
-          'SkillQuest s’adresse aux adultes et aux enfants. En dessous de l’âge du consentement numérique de ton pays (13 à 16 ans), un enfant a besoin de l’autorisation d’un parent pour avoir un compte. Avec Family, un parent peut aussi lancer un minuteur pour l’enfant.'
+          'SkillQuest s’adresse aux adultes et aux enfants. En dessous de l’âge du consentement numérique de ton pays (13 à 16 ans), un enfant a besoin de l’autorisation d’un parent pour avoir un compte. Avec l’abonnement familial, un parent peut aussi lancer un minuteur pour l’enfant.'
       }
     ]
   },
@@ -2586,7 +2586,7 @@ pages.fr = {
     eyebrow: 'Suivi de compétences',
     metaTitle: 'App de suivi de compétences | XP, niveaux et progression | SkillQuest',
     metaDescription:
-      'SkillQuest suit tes compétences en études, sport, musique, lecture, code, création et routines. Lance des minuteurs et suis tes XP, tes niveaux et tes progrès.',
+      'SkillQuest suit tes compétences en études, sport, musique, lecture, code, création et routines. Lance des minuteurs et suis tes XP, niveaux et progrès.',
     summary:
       'SkillQuest t’aide à développer tes compétences en reliant ton vrai temps de pratique à la progression, aux XP, aux niveaux et aux statistiques.',
     cardSummary:
@@ -2599,7 +2599,7 @@ pages.fr = {
         body:
           'SkillQuest rattache chaque session à une compétence, pour que travail, apprentissage et loisirs deviennent une progression visible.',
         bullets: [
-          'Utilise les compétences de départ ou crée les tiennes.',
+          'Choisis parmi plus de 180 compétences, et ajoute une compétence personnelle avec un compte gratuit.',
           'Suis tes études, le sport, la musique, la lecture, le code et la création.',
           'Associe minuteurs, XP, niveaux et jours actifs.',
           'Vois quelles compétences reçoivent vraiment ton attention.'
@@ -2613,18 +2613,18 @@ pages.fr = {
           'XP après les sessions terminées.',
           'Niveaux comme jalons visibles.',
           'Jours actifs pour les routines répétées.',
-          'Amis et défis pour une motivation supplémentaire.'
+          'Des amis et, pour les adultes, des défis : une motivation supplémentaire.'
         ]
       },
       {
         title: 'Commence gratuitement, passe à l’offre supérieure si besoin',
         body:
-          'Le mode invité et les fonctions Free t’aident à démarrer. Premium ajoute des thèmes supplémentaires, Family des outils pour les parents.',
+          'Le mode invité et les fonctions gratuites t’aident à démarrer. Premium ajoute des statistiques complètes, des analyses, plus d’objectifs et des thèmes supplémentaires, et l’abonnement familial ajoute des outils pour les parents.',
         bullets: [
           'Mode invité pour commencer rapidement.',
-          'Premium pour des thèmes supplémentaires.',
-          'Family pour une structure parent-enfant.',
-          'Synchronisation respectueuse de la vie privée pour les comptes.'
+          'Premium pour plus de statistiques, d’objectifs et de thèmes.',
+          'Famille pour accompagner tes enfants.',
+          'Un compte gratuit pour la synchronisation, les jours actifs, les amis et, entre adultes, les défis.'
         ]
       }
     ],
@@ -2637,7 +2637,7 @@ pages.fr = {
       {
         question: 'Puis-je créer mes propres compétences ?',
         answer:
-          'Oui. SkillQuest prend en charge les compétences personnalisées, pour que l’app colle à ta vraie routine.'
+          'Oui, avec un compte. Tu peux en créer une gratuitement, et jusqu’à 50 avec Premium. Tu as aussi le choix parmi plus de 180 compétences prêtes à l’emploi, de la lecture à la programmation.'
       },
       {
         question: 'SkillQuest est-elle une app de suivi d’habitudes ?',
@@ -2652,11 +2652,11 @@ pages.fr = {
     eyebrow: 'Suivi de la progression',
     metaTitle: 'Statistiques de progression | Suivi de compétences et XP | SkillQuest',
     metaDescription:
-      'Consulte tes statistiques SkillQuest par jour, semaine, mois et année : XP, sessions, minutes, répartition des compétences et, avec Family, statistiques des enfants.',
+      'Tes statistiques SkillQuest par jour et par semaine, et avec Premium par mois et par année. Avec Famille, les parents voient aussi celles de leur enfant.',
     summary:
-      'SkillQuest rend le temps de pratique mesurable avec statistiques, répartitions par compétence, XP, historique de sessions et progrès par période.',
+      'SkillQuest rend ton temps de pratique mesurable : statistiques, répartition par compétence, XP et progrès par période. Avec un compte gratuit, tu vois aussi tes sessions des 30 derniers jours.',
     cardSummary:
-      'Statistiques pour minutes de concentration, sessions, XP, compétences et progression enfant avec Family.',
+      'Statistiques de tes minutes de concentration, de tes sessions, de tes XP et de tes compétences et, avec l’abonnement familial, de la progression de tes enfants.',
     primaryCta: 'Télécharger SkillQuest',
     secondaryCta: 'Comparer les formules',
     sections: [
@@ -2668,7 +2668,7 @@ pages.fr = {
           'Consulte tes sessions et tes minutes par période.',
           'Compare tes compétences et ton activité.',
           'Utilise les XP et les niveaux comme repères de progression.',
-          'Vérifie tes sessions récentes et ton historique.'
+          'Avec un compte gratuit, revois tes sessions des 30 derniers jours.'
         ]
       },
       {
@@ -2677,19 +2677,19 @@ pages.fr = {
           'En plus du temps et des XP, SkillQuest compte les jours où tu as pratiqué au moins 10 minutes.',
         bullets: [
           'Un jour manqué n’enlève rien à ton total.',
-          'Statistiques par jour, semaine, mois et année.',
-          'Toutes les statistiques sont gratuites ; Premium ajoute seulement des thèmes supplémentaires.'
+          'Statistiques gratuites par jour et par semaine, et avec Premium par mois et par année.',
+          'Les jours actifs sont gratuits avec un compte.'
         ]
       },
       {
-        title: 'Rendre visible la progression des enfants avec Family',
+        title: 'Rendre visible la progression des enfants avec l’abonnement familial',
         body:
-          'Avec Family, les parents peuvent consulter la progression des enfants et faciliter la discussion autour du temps de pratique.',
+          'Avec l’abonnement familial, les parents peuvent consulter la progression des enfants et faciliter la discussion autour du temps de pratique.',
         bullets: [
           'Statistiques enfant avec sessions, minutes et XP.',
-          'Activité des minuteurs pour voir quand la pratique commence.',
-          'Objectifs et compliments rendent l’accompagnement plus concret.',
-          'Family est un abonnement séparé pour les familles.'
+          'Activité récente et répartition par compétence.',
+          'Objectifs et encouragements rendent l’accompagnement plus concret.',
+          'Famille est un abonnement séparé, pour toute la famille.'
         ]
       }
     ],
@@ -2697,17 +2697,17 @@ pages.fr = {
       {
         question: 'Quelles statistiques SkillQuest affiche-t-elle ?',
         answer:
-          'SkillQuest affiche sessions, minutes, XP, progression par compétence et activité sur différentes périodes.'
+          'SkillQuest affiche tes sessions, tes minutes, la répartition par compétence et tes progrès par période. Tu vois aussi tes XP et tes niveaux.'
       },
       {
         question: 'Puis-je voir des tendances à long terme ?',
         answer:
-          'Oui. Les statistiques sont disponibles par jour, semaine, mois et année, gratuitement pour tout le monde.'
+          'Oui, avec Premium : par mois, par année et depuis le début. Par jour et par semaine, jusqu’à 30 jours en arrière, c’est gratuit.'
       },
       {
         question: 'Les parents peuvent-ils voir les statistiques des enfants ?',
         answer:
-          'Oui. Family inclut des statistiques des enfants pour les parents et le titulaire du compte au sein du groupe familial.'
+          'Oui. L’abonnement familial inclut les statistiques des enfants pour les parents et le propriétaire de la famille.'
       }
     ]
   },
@@ -2717,9 +2717,9 @@ pages.fr = {
     title: 'Un minuteur Pomodoro adapté à tes compétences',
     metaTitle: 'Appli Pomodoro | Séances d\'étude et de concentration | SkillQuest',
     metaDescription:
-      'Minuteur Pomodoro gratuit pour étudier et travailler en toute concentration. Chaque sprint de 25 minutes te rapporte des XP et fait progresser tes compétences.',
+      'Minuteur Pomodoro gratuit pour étudier et travailler en toute concentration. Chaque sprint de 25 minutes te rapporte des XP pour la compétence choisie.',
     summary:
-      'Le rythme Pomodoro classique 25/5, intégré à SkillQuest, pour que chaque sprint te fasse gagner des XP, des niveaux et te fasse progresser dans la compétence que tu t\'entraînes à maîtriser.',
+      'Le rythme Pomodoro classique 25/5, intégré à SkillQuest : chaque sprint compte pour les XP, les niveaux et la progression de la compétence que tu pratiques.',
     cardSummary:
       'Le rythme Pomodoro classique 25/5, lié aux XP, aux niveaux et à la progression des compétences.',
     screenshot: '02-focus-timer.png',
@@ -2742,8 +2742,8 @@ pages.fr = {
           'Un minuteur Pomodoro, à lui seul, ne fait que mesurer le temps. SkillQuest associe chaque sprint à la compétence que tu as choisie, ce qui te permet de transformer ta concentration en progrès visibles.',
         bullets: [
           'Gagne des XP après chaque session Pomodoro terminée.',
-          'Consulte les sessions classées par compétence dans tes statistiques.',
-          'Collectionne des jours actifs en pratiquant régulièrement.',
+          'Vois ton temps par compétence dans tes statistiques.',
+          'Avec un compte gratuit, tu accumules aussi des jours actifs.',
         ]
       },
       {
@@ -2752,8 +2752,8 @@ pages.fr = {
           'Certaines tâches nécessitent des sessions de concentration plus longues ou plus flexibles que 25 minutes. SkillQuest propose d\'autres techniques auxquelles tu peux passer sans quitter l\'appli.',
         bullets: [
           '« Deep Work » et « 52-17 » pour les sessions plus longues.',
-          '« Flowtime » et « Until Time » pour des durées flexibles.',
-          'Toutes les techniques de minuteur sont gratuites.',
+          '« Flowtime » et « Jusqu’à l’heure » pour des durées flexibles.',
+          'Toutes les techniques sont gratuites. Avec Premium, tu peux enregistrer des séries personnalisées, comme 4 × 25 minutes.',
         ]
       },
     ],
@@ -2761,12 +2761,12 @@ pages.fr = {
       {
         question: 'Le minuteur Pomodoro est-il gratuit dans SkillQuest ?',
         answer:
-          'Oui. Pomodoro est disponible dans la version gratuite, tout comme les XP, les niveaux et les statistiques.'
+          'Oui. Pomodoro est gratuit, tout comme les XP, les niveaux et les statistiques par jour et par semaine.'
       },
       {
         question: 'Est-ce que je peux utiliser la méthode Pomodoro pour étudier ?',
         answer:
-          'Oui. Beaucoup d\'utilisateurs gèrent leurs sessions d\'étude avec Pomodoro, en associant chaque sprint à une compétence liée aux études.'
+          'Oui. Choisis une compétence d’étude, comme les mathématiques, et lance un minuteur Pomodoro. Chaque sprint compte pour cette compétence.'
       },
       {
         question: 'Que se passe-t-il une fois qu\'une session Pomodoro est terminée ?',
@@ -2816,7 +2816,7 @@ pages.fr = {
         bullets: [
           'Des étapes à 7, 30 et 100 jours actifs, et au-delà.',
           'Certains thèmes se débloquent quand tu atteins un certain nombre de jours actifs.',
-          'Défie tes amis dans une Bataille des jours actifs.'
+          'Les adultes peuvent défier un ami dans une Bataille des jours actifs.'
         ]
       }
     ],
@@ -2834,7 +2834,7 @@ pages.fr = {
       {
         question: 'Les jours actifs sont-ils gratuits ?',
         answer:
-          'Oui. Les jours actifs, les XP, les niveaux et les statistiques font partie de l’app gratuite.'
+          'Oui, avec un compte gratuit. Les XP, les niveaux et les statistiques par jour et par semaine sont aussi gratuits.'
       }
     ]
   },
@@ -2844,9 +2844,9 @@ pages.fr = {
     title: 'Rends la progression un peu plus conviviale',
     metaTitle: 'Amis et défis | Garde la motivation pour tes compétences | SkillQuest',
     metaDescription:
-      'Ajoute des amis, lance des défis (Course XP, Bataille des jours actifs) et partage tes progrès comme tu veux, grâce aux paramètres de confidentialité de SkillQuest.',
+      'Ajoute des amis, lance des défis (Course XP, Bataille des jours actifs) et décide toi-même si tu partages tes progrès avec tes amis.',
     summary:
-      'Ajoute des amis, lance des défis et trouve la motivation dont tu as besoin quand tu le souhaites, grâce à des paramètres de confidentialité qui te permettent de partager ce que tu veux, comme tu le veux.',
+      'Ajoute des amis, lance des défis et trouve de la motivation quand tu en as envie. C’est toi qui décides si tes amis voient tes progrès.',
     cardSummary:
       'Des amis, des défis et un fil d\'activité, avec des paramètres de confidentialité que tu gères toi-même.',
     screenshot: '01-home-progress.png',
@@ -2856,10 +2856,10 @@ pages.fr = {
       {
         title: 'Ajoute des amis pour te motiver vraiment',
         body:
-          'Quand on s’entraîne tout seul, on a vite tendance à perdre sa motivation. En ajoutant des amis sur SkillQuest, tu profites de l’élan que te donnent les personnes que tu connais vraiment.',
+          'Quand on s’entraîne en solo, on a vite tendance à perdre sa motivation. En ajoutant des amis sur SkillQuest, tu profites de l’élan que te donnent les personnes que tu connais vraiment.',
         bullets: [
           'Envoie et accepte des demandes d\'amis directement depuis l\'appli.',
-          'Consulte les statistiques de tes amis dès que chacun a donné son accord.',
+          'Consulte les statistiques d’un ami quand il les partage.',
           'Un bouton de confidentialité te permet de contrôler le partage de tes données.',
         ]
       },
@@ -2868,18 +2868,18 @@ pages.fr = {
         body:
           'Les défis transforment la pratique individuelle en un effort collectif, qu\'il s\'agisse d\'une Course XP ou d\'une Bataille des jours actifs.',
         bullets: [
-          'Lance une Course XP ou une Bataille des jours actifs avec tes amis.',
+          'Des amis adultes peuvent lancer ensemble une Course XP ou une Bataille des jours actifs.',
           'Suis la progression du défi et les dernières activités avec tes amis.',
           'Découvre qui est en tête sans perdre de vue tes propres progrès.',
         ]
       },
       {
-        title: 'Un fil d\'activité qui met à l\'honneur les moments forts',
+        title: 'Un fil d’activité pour tes amis',
         body:
-          'Les étapes de jours actifs peuvent apparaître sous forme de publications d\'activité, ce qui permet de mettre en avant tes progrès sans pour autant créer un fil d\'actualité public.',
+          'Tes amis peuvent voir quand tu termines une session ou que tu passes au niveau suivant. Ainsi, tes progrès ne passent pas inaperçus, sans pour autant devenir publics.',
         bullets: [
-          'Des publications automatiques pour marquer des étapes comme 7, 30 ou 100 jours d\'activité.',
-          'La publication respectueuse de la vie privée tient compte de tes paramètres.',
+          'Tes sessions terminées et tes nouveaux niveaux s’affichent automatiquement.',
+          'Les adultes peuvent désactiver le partage dans leurs paramètres. Avant 18 ans, il est toujours désactivé.',
           'Conçu pour tes amis et tes contacts approuvés, pas pour un mur public.',
         ]
       },
@@ -2888,17 +2888,17 @@ pages.fr = {
       {
         question: 'Est-ce que j\'ai besoin d\'amis pour utiliser SkillQuest ?',
         answer:
-          'Non. Les amis et les défis sont des fonctionnalités sociales facultatives qui viennent s\'ajouter au suivi des compétences de base.'
+          'Non, les amis et les défis sont facultatifs, et il faut un compte pour en profiter. Les défis sont réservés aux adultes. Avant 18 ans, il faut l’autorisation d’un parent pour ajouter des amis.'
       },
       {
         question: 'Est-ce que je peux choisir ce que mes amis voient ?',
         answer:
-          'Oui. Un bouton de confidentialité te permet de choisir si tes amis peuvent voir tes statistiques et ton activité.'
+          'Oui. Les adultes choisissent dans leurs paramètres si leurs amis peuvent voir leurs progrès. Pour les moins de 18 ans, le partage est toujours désactivé.'
       },
       {
         question: 'Quels types de défis je peux lancer ?',
         answer:
-          'SkillQuest prend en charge différents types de défis, comme la « Course XP » et la « Bataille des jours actifs », avec un suivi commun des progrès.'
+          'Une Course XP pour gagner le plus d’XP, ou une Bataille des jours actifs pour cumuler le plus de jours actifs. Chaque défi se joue entre deux adultes et dure de 1 à 30 jours.'
       },
     ]
   },
@@ -2920,11 +2920,11 @@ pages.fr = {
       {
         title: 'Suis le temps d\'étude par matière, pas seulement le temps total',
         body:
-          'Considère chaque matière ou chaque examen comme une compétence à part entière, pour que tu puisses voir exactement comment se répartit ton temps d\'étude, et pas seulement un chiffre global.',
+          'Choisis une compétence par matière, pour que tu puisses voir exactement comment se répartit ton temps d\'étude, et pas seulement un chiffre global.',
         bullets: [
-          'Crée une compétence par matière, cours ou examen.',
+          'Choisis une compétence par matière, comme les mathématiques, la biologie ou l’histoire.',
           'Choisis entre « Pomodoro », « Deep Work » ou « Flowtime » selon la tâche à accomplir.',
-          'Consulte l\'historique des sessions et les totaux par matière.',
+          'Consulte les totaux par matière et, avec un compte, tes sessions des 30 derniers jours.',
         ]
       },
       {
@@ -2933,7 +2933,7 @@ pages.fr = {
           'Pour réviser ses examens, on alterne souvent entre de courtes sessions de révision rapide et des sessions plus longues et plus approfondies. SkillQuest prend en charge les deux sans configuration supplémentaire.',
         bullets: [
           'De courtes sessions Pomodoro pour les fiches de révision et une révision rapide.',
-          'Des sessions plus longues de « Deep Work » ou de « Flowtime » pour t\'entraîner aux examens blancs.',
+          'Des sessions plus longues de « Deep Work » ou de « Flowtime » pour faire des examens blancs.',
           'Des pauses intelligentes adaptées à la technique que tu choisis.',
         ]
       },
@@ -2943,7 +2943,7 @@ pages.fr = {
           'Il est plus facile de garder ses habitudes d’étude quand on voit clairement ses progrès, au lieu de devoir les deviner.',
         bullets: [
           'Les XP et les niveaux par matière te permettent de suivre tes progrès.',
-          'Les jours actifs montrent à quel point tu étudies régulièrement.',
+          'Avec un compte gratuit, les jours actifs montrent si tu étudies régulièrement.',
           'Les statistiques montrent quelles matières tu travailles le plus et lesquelles tu délaisses.',
         ]
       },
@@ -2952,12 +2952,12 @@ pages.fr = {
       {
         question: 'Est-ce que je peux suivre le temps d\'étude par matière ?',
         answer:
-          'Oui. Crée une compétence pour chaque matière ou chaque examen, et SkillQuest enregistre le temps, les XP et les statistiques séparément pour chacune d\'entre elles.'
+          'Oui. Choisis une compétence pour chaque matière, comme les mathématiques ou la biologie, et SkillQuest enregistre le temps, les XP et les statistiques séparément pour chacune d\'entre elles.'
       },
       {
         question: 'Quel minuteur est le mieux adapté pour étudier ?',
         answer:
-          'La méthode Pomodoro marche bien pour les sessions de révision rapides, tandis que le « Deep Work » ou le « Flowtime » conviennent mieux aux sessions d\'étude plus longues ou aux entraînements aux examens.'
+          'La méthode Pomodoro marche bien pour les sessions de révision rapides, tandis que le « Deep Work » ou le « Flowtime » conviennent mieux aux sessions d\'étude plus longues ou aux examens blancs.'
       },
       {
         question: 'Le minuteur d\'étude est-il gratuit ?',
@@ -3004,7 +3004,7 @@ pages.fr = {
       {
         title: 'Flowtime pour des séances flexibles, à ton rythme',
         body:
-          'Avec Flowtime, tu n\'es pas obligé de respecter une durée fixe. Tu travailles jusqu\'à ce que tu aies naturellement envie de faire une pause, et la session est quand même comptabilisée.',
+          'Avec Flowtime, tu choisis combien de temps tu travailles, de 1 à 120 minutes. La session compte comme toutes les autres.',
         bullets: [
           'Une durée personnalisée, que tu définis toi-même, plutôt qu\'une technique fixe.',
           'Idéal pour le travail créatif, le codage ou les séances d\'écriture.',
@@ -3062,7 +3062,7 @@ pages.fr = {
         bullets: [
           'Débloque des thèmes supplémentaires en progressant régulièrement.',
           'Les déblocages gratuits coexistent avec les options de thèmes Premium.',
-          'Les thèmes se débloquent au fil des niveaux et des étapes de jours actifs.',
+          'Avec un compte gratuit, des thèmes se débloquent au fil de tes niveaux et de tes jours actifs.',
         ]
       },
       {
@@ -3085,7 +3085,7 @@ pages.fr = {
       {
         question: 'Comment faire pour débloquer d\'autres thèmes ?',
         answer:
-          'Certains thèmes se débloquent avec ta progression, par exemple les niveaux et les jours actifs. Premium ajoute des thèmes supplémentaires.'
+          'Avec un compte gratuit, tu débloques certains thèmes en progressant, par exemple quand tu montes de niveau ou que tu cumules des jours actifs. Premium ajoute des thèmes supplémentaires.'
       },
       {
         question: 'Est-ce que les thèmes modifient le fonctionnement de l\'appli ?',
@@ -3100,21 +3100,21 @@ pages.fr = {
     title: 'Essaie SkillQuest avant de créer un compte',
     metaTitle: 'Mode invité | Essaie SkillQuest sans compte | SkillQuest',
     metaDescription:
-      'Le mode invité de SkillQuest te permet de suivre tes compétences, de lancer des minuteurs de concentration et de gagner des XP en local avant de créer un compte.',
+      'Avec le mode invité de SkillQuest, suis tes compétences, lance des minuteurs de concentration et gagne des XP en local avant de créer un compte.',
     summary:
-      'Le mode invité t\'épargne l\'inscription. Suis tes compétences, lance des minuteurs de concentration et gagne des XP directement sur ton appareil, puis crée un compte quand tu seras prêt.',
+      'Le mode invité t\'épargne l\'inscription. Suis tes compétences, lance des minuteurs de concentration et gagne des XP directement sur ton appareil, puis crée un compte quand tu voudras.',
     cardSummary:
       'Essaie le suivi des compétences et les minuteurs de concentration en local, avant de créer un compte.',
     screenshot: '01-home-progress.png',
     primaryCta: 'Commencer en tant qu\'invité',
-    secondaryCta: 'Comparer les formules Free, Premium et Family',
+    secondaryCta: 'Comparer les formules Gratuit, Premium et Famille',
     sections: [
       {
         title: 'Pas besoin de compte pour commencer',
         body:
           'Le mode invité te permet d\'ouvrir SkillQuest et de commencer tout de suite à suivre une compétence, sans avoir à t\'inscrire au préalable.',
         bullets: [
-          'Le suivi des compétences principales, les minuteurs de concentration, l\'XP et les niveaux fonctionnent en mode invité.',
+          'Le suivi des compétences, les minuteurs de concentration, les XP et les niveaux fonctionnent en mode invité.',
           'Ta progression est enregistrée localement sur ton appareil.',
           'Pas besoin d\'adresse e-mail ni de compte pour essayer l\'appli.',
         ]
@@ -3122,9 +3122,9 @@ pages.fr = {
       {
         title: 'Crée un compte quand ça te semble utile',
         body:
-          'Le mode invité, c\'est un point de départ, pas une impasse. Quand tu seras prêt pour la synchronisation, les amis ou les défis, créer un compte te permettra de conserver ta progression locale.',
+          'Le mode invité, c\'est un point de départ, pas une impasse. Quand tu veux synchroniser tes appareils, ajouter des amis ou lancer des défis, crée un compte. L’appli te demande alors si tu veux y ajouter ta progression en mode invité.',
         bullets: [
-          'Passe à un compte complet sans perdre ta progression locale.',
+          'Tu décides si ta progression en mode invité est ajoutée à ton compte.',
           'Active la synchronisation entre tes appareils et débloque les amis et les défis.',
           'Pas besoin de te décider avant d\'avoir testé l\'appli.',
         ]
@@ -3132,11 +3132,11 @@ pages.fr = {
       {
         title: 'Ce qui reste limité en mode invité',
         body:
-          'Certaines fonctionnalités nécessitent forcément un compte, car elles impliquent d\'autres personnes ou une synchronisation entre appareils.',
+          'Certaines fonctionnalités nécessitent un compte, comme les amis, les jours actifs, les thèmes à débloquer et la synchronisation entre appareils.',
         bullets: [
           'Pour accéder aux amis et aux défis, il faut un compte.',
-          'Pour profiter des fonctionnalités Family, il faut un compte et un groupe Family.',
-          'Ta progression n’est pas sauvegardée en ligne tant que tu n’as pas créé de compte.',
+          'Pour un groupe familial, il faut un compte. Pour lancer un minuteur pour ton enfant et voir ses statistiques complètes, il faut aussi l’abonnement familial.',
+          'Ta progression en mode invité reste uniquement sur ton appareil tant que tu ne l’as pas ajoutée à un compte.',
         ]
       },
     ],
@@ -3149,12 +3149,12 @@ pages.fr = {
       {
         question: 'Qu\'est-ce qui va se passer avec ma progression si je crée un compte plus tard ?',
         answer:
-          'En quittant le mode invité, ta progression locale sera transférée vers ton nouveau compte.'
+          'L’appli te demande si tu veux l’ajouter à ton nouveau compte. Dis oui dans les 7 jours après ton inscription : ensuite, ce n’est plus possible.'
       },
       {
         question: 'Qu\'est-ce que je ne peux pas faire en mode invité ?',
         answer:
-          'Les fonctionnalités « Amis », « Défis » et « Family » nécessitent un compte, car elles impliquent une synchronisation avec d\'autres personnes.'
+          'Il te faut un compte pour les amis, les défis, un groupe familial, les jours actifs, un journal de pratique, une compétence personnelle, les thèmes à débloquer et pour voir ta progression sur plusieurs appareils.'
       },
     ]
   },
@@ -3162,49 +3162,49 @@ pages.fr = {
 
 pages.es = {
   'focus-timer': {
-    ...pages.en['focus-timer'],
-    title: 'Un Focus Timer que registra tu progreso',
-    metaTitle: 'App Focus Timer | Pomodoro, Deep Work y Flowtime | SkillQuest',
+    ...pages.en['focus-timer'], eyebrow: 'Temporizador de concentración',
+    title: 'Un temporizador de concentración que registra tu progreso',
+    metaTitle: 'App temporizador de concentración | Pomodoro, Deep Work y Flowtime | SkillQuest',
     metaDescription:
-      'Usa SkillQuest como Focus Timer para Pomodoro, Deep Work, 52-17, Flowtime, Until Time y EMOM. Cada sesión cuenta para XP, niveles y progreso.',
+      'Usa SkillQuest como temporizador de concentración con Pomodoro, Deep Work, 52-17, Flowtime, Hasta la hora y EMOM. Cada sesión cuenta para XP, niveles y progreso.',
     summary:
-      'Inicia un timer para la habilidad que estás desarrollando. SkillQuest conecta los minutos de enfoque con XP, niveles, estadísticas y crecimiento visible.',
+      'Inicia un temporizador para la habilidad que estás desarrollando. SkillQuest conecta los minutos de concentración con XP, niveles, estadísticas y crecimiento visible.',
     cardSummary:
-      'Pomodoro, Deep Work, Flowtime y otros modos de timer conectados con progreso real de habilidades.',
+      'Pomodoro, Deep Work, Flowtime y otros modos de temporizador conectados con el progreso real de tus habilidades.',
     primaryCta: 'Descargar SkillQuest',
     secondaryCta: 'Comparar planes',
     sections: [
       {
-        title: 'Elige el timer que encaja con tu tarea',
+        title: 'Elige el temporizador que encaja con tu tarea',
         body:
-          'SkillQuest admite varias formas de enfoque, para que no dependas de un único flujo Pomodoro.',
+          'SkillQuest incluye varias formas de concentrarte, para que no dependas de un único flujo Pomodoro.',
         bullets: [
           'Pomodoro para sesiones cortas de estudio y trabajo.',
           'Deep Work y 52-17 para bloques de concentración más largos.',
-          'Flowtime y Until Time para sesiones flexibles.',
+          'Flowtime y Hasta la hora para sesiones flexibles.',
           'EMOM para entrenamientos por intervalos y rutinas activas.'
         ]
       },
       {
         title: 'Cada minuto cuenta para una habilidad',
         body:
-          'Un timer no está separado del progreso. Primero eliges una habilidad y después ves crecer XP, niveles y estadísticas.',
+          'El temporizador no va separado del progreso. Primero eliges una habilidad y después ves crecer tus XP, tus niveles y tus estadísticas.',
         bullets: [
           'Gana XP después de sesiones completadas.',
-          'Sigue el tiempo de enfoque por habilidad.',
-          'Revisa sesiones por habilidad en estadísticas.',
-          'Suma días activos practicando con regularidad.'
+          'Consulta en las estadísticas cuánto tiempo dedicas a cada habilidad.',
+          'Usa descansos inteligentes en las técnicas que los admiten.',
+          'Con una cuenta gratuita, también sumas días activos.'
         ]
       },
       {
         title: 'Todas las técnicas son gratis',
         body:
-          'Todas las técnicas de temporizador y tu propia duración forman parte de la app gratuita. Premium solo añade temas extra.',
+          'Todas las técnicas de temporizador y la opción de elegir tu propia duración son gratis. Premium añade más estadísticas, más objetivos y más temas.',
         bullets: [
           'Pomodoro, 52-17, Deep Work y Flowtime sin coste.',
           'Elige tu propia duración con Flowtime.',
-          'Las estadísticas, los XP y los niveles también son gratis.',
-          'Premium cuesta EUR 3.99 al mes o EUR 39.99 al año y añade temas extra.'
+          'Los XP, los niveles y las estadísticas por día y semana también son gratis.',
+          'Premium cuesta 3,99 € al mes o 39,99 € al año, con el historial completo, más objetivos y más temas.'
         ]
       }
     ],
@@ -3212,10 +3212,10 @@ pages.es = {
       {
         question: '¿SkillQuest es una app Pomodoro?',
         answer:
-          'Sí. SkillQuest admite Pomodoro y otros modos de enfoque como 52-17, Deep Work, Flowtime, Until Time y EMOM. Todos son gratis.'
+          'Sí. SkillQuest incluye Pomodoro y otros modos de concentración como 52-17, Deep Work, Flowtime, Hasta la hora y EMOM. Todos son gratis.'
       },
       {
-        question: '¿Los timers se conectan con habilidades?',
+        question: '¿Los temporizadores se conectan con habilidades?',
         answer:
           'Sí. Las sesiones completadas se vinculan con la habilidad elegida, haciendo visibles XP, estadísticas y progreso.'
       },
@@ -3227,72 +3227,72 @@ pages.es = {
     ]
   },
   family: {
-    ...pages.en.family,
-    title: 'Ayuda a los niños a practicar con estructura, metas y progreso visible',
-    metaTitle: 'App Family para padres | Timers, metas y estadísticas infantiles | SkillQuest',
+    ...pages.en.family, eyebrow: 'Familia',
+    title: 'Ayuda a los niños a practicar con estructura, objetivos y progreso visible',
+    metaTitle: 'App familiar para padres | Temporizadores, objetivos y estadísticas | SkillQuest',
     metaDescription:
-      'Con SkillQuest Family, los padres pueden iniciar timers para niños, ver estadísticas infantiles, definir metas semanales y enviar cumplidos.',
+      'Con SkillQuest Familia, los padres pueden iniciar temporizadores para niños, ver sus estadísticas, fijar objetivos semanales y enviar mensajes de ánimo.',
     summary:
-      'Family da estructura a los padres sin tomar el control del progreso del niño. Timers, metas, XP y cumplidos hacen concreto el tiempo de práctica.',
+      'Familia da estructura a los padres sin tomar el control del progreso del niño. Temporizadores, objetivos, XP y mensajes de ánimo hacen concreto el tiempo de práctica.',
     cardSummary:
-      'Los padres pueden iniciar timers, ver estadísticas infantiles, definir metas y apoyar con feedback positivo.',
-    primaryCta: 'Ver Family',
+      'Con la suscripción familiar, los padres pueden iniciar temporizadores, ver las estadísticas de sus hijos, fijar objetivos y enviar mensajes de ánimo.',
+    primaryCta: 'Ver Familia',
     secondaryCta: 'Descargar la app',
     sections: [
       {
-        title: 'Ve cuándo practican los niños',
+        title: 'Ve qué han practicado los niños',
         body:
-          'Con Family, los padres pueden ver qué sesiones se iniciaron y cómo evoluciona el progreso por habilidad.',
+          'Con Familia, los padres pueden ver las sesiones completadas y cómo evoluciona el progreso por habilidad.',
         bullets: [
-          'Consulta la actividad de timers de los niños.',
-          'Revisa estadísticas infantiles de sesiones, minutos y XP.',
+          'Consulta la actividad reciente y el tiempo por habilidad.',
+          'Revisa las estadísticas de tu hijo: sesiones, minutos y XP.',
           'Habla del progreso por habilidad.',
           'Entorno familiar privado con roles de padres.'
         ]
       },
       {
-        title: 'Inicia timers para niños',
+        title: 'Inicia temporizadores para niños',
         body:
-          'Los padres y propietarios pueden iniciar un timer para un niño. La sesión se vincula al niño para que el progreso siga visible allí.',
+          'Los padres y el propietario pueden iniciar un temporizador para un niño. La sesión queda vinculada al niño, así que el progreso se ve en su cuenta.',
         bullets: [
           'Elige un niño y una habilidad desde el entorno familiar.',
-          'Inicia tiempo de práctica cuando se necesita una meta clara.',
-          'Conecta minutos de enfoque con XP y progreso.',
-          'Los niños ven los timers iniciados por los padres.'
+          'Convierte el tiempo de práctica en un siguiente paso claro.',
+          'Conecta minutos de concentración con XP y progreso.',
+          'El temporizador funciona en tu propio móvil y el tiempo cuenta para tu hijo o hija.'
         ]
       },
       {
-        title: 'Trabajad juntos hacia metas',
+        title: 'Trabaja con tu hijo o hija hacia un objetivo',
         body:
-          'Family admite metas semanales y cumplidos, para que el acompañamiento no sea solo control.',
+          'Familia incluye objetivos semanales y mensajes de ánimo, para que el acompañamiento no sea solo control.',
         bullets: [
-          'Define metas en minutos o sesiones.',
-          'Envía cumplidos por esfuerzo y progreso.',
-          'Da a la familia un siguiente paso claro.',
-          'Family cuesta EUR 6.99 al mes o EUR 69.99 al año.'
+          'Fija objetivos en minutos o sesiones.',
+          'Envía un mensaje de ánimo, acuerda una recompensa o crea un plan de práctica.',
+          'Consulta un informe semanal de cada hijo o hija y, si lo activas, recibe un mensaje después de la práctica.',
+          'Familia cuesta 6,99 € al mes o 69,99 € al año, con Premium para un máximo de 6 miembros.'
         ]
       }
     ],
     faq: [
       {
-        question: '¿Los padres pueden iniciar timers para niños?',
+        question: '¿Los padres pueden iniciar temporizadores para niños?',
         answer:
-          'Sí. Con Family, padres y propietarios pueden iniciar timers para niños dentro del entorno familiar.'
+          'Sí. Con Familia, padres y propietarios pueden iniciar temporizadores para niños dentro del entorno familiar.'
       },
       {
         question: '¿Puedo ver el progreso de mi hijo?',
         answer:
-          'Sí. Family incluye estadísticas infantiles con sesiones, minutos, XP, desglose por habilidad y actividad reciente.'
+          'Sí. En un grupo familiar gratuito, ves cuánto tiempo ha practicado tu hijo o hija en los últimos 7 días. El plan Familia añade estadísticas completas, con sesiones, minutos, XP, desglose por habilidad y actividad reciente.'
       },
       {
-        question: '¿Family está incluido en Premium?',
+        question: '¿Está Familia incluida en Premium?',
         answer:
-          'No. Family es una suscripción aparte para el hogar. Incluye los temas Premium, además de gestión familiar, timers para niños, estadísticas infantiles, metas y cumplidos.'
+          'No. Familia es una suscripción aparte para un máximo de 6 miembros, y todos tienen Premium. Además, los padres pueden iniciar un temporizador para un hijo o hija, ver todas sus estadísticas y un informe semanal, fijar objetivos y enviar mensajes de ánimo.'
       },
       {
-        question: '¿SkillQuest está pensado para niños pequeños?',
+        question: '¿SkillQuest está pensada para niños pequeños?',
         answer:
-          'SkillQuest es para adultos y niños. Por debajo de la edad de consentimiento de tu país (de 13 a 16 años), un niño necesita el permiso de un padre o una madre para tener una cuenta. Con Family, un padre o una madre también puede iniciar un temporizador para el niño.'
+          'SkillQuest es para adultos y niños. Por debajo de la edad de consentimiento de tu país (de 13 a 16 años), un niño necesita el permiso de un padre o una madre para tener una cuenta. Con Familia, un padre o una madre también puede iniciar un temporizador para el niño.'
       }
     ]
   },
@@ -3301,22 +3301,22 @@ pages.es = {
     title: 'Sigue habilidades, no solo tareas',
     metaTitle: 'App Skill Tracker | XP, niveles y progreso | SkillQuest',
     metaDescription:
-      'SkillQuest es un Skill Tracker para estudio, deporte, música, lectura, código, trabajo creativo y rutinas. Inicia timers y sigue XP, niveles y progreso.',
+      'SkillQuest es un Skill Tracker para estudio, deporte, música, lectura, programación y trabajo creativo. Usa temporizadores y sigue XP, niveles y progreso.',
     summary:
       'SkillQuest te ayuda a desarrollar habilidades conectando tiempo real de práctica con progreso, XP, niveles y estadísticas.',
     cardSummary:
-      'Sigue habilidades, XP, niveles, días activos y tiempo de enfoque en una app móvil.',
+      'Sigue habilidades, XP, niveles, días activos y tiempo de concentración en una app móvil.',
     primaryCta: 'Descargar SkillQuest',
-    secondaryCta: 'Ver Focus Timers',
+    secondaryCta: 'Ver temporizadores de concentración',
     sections: [
       {
         title: 'Empieza con la habilidad, no con una tarea genérica',
         body:
           'SkillQuest orienta cada sesión hacia una habilidad, para que trabajo, aprendizaje y aficiones se conviertan en desarrollo visible.',
         bullets: [
-          'Usa habilidades iniciales o crea las tuyas.',
+          'Más de 180 habilidades, y una propia si tienes una cuenta gratuita.',
           'Sigue estudio, deporte, música, lectura, código y trabajo creativo.',
-          'Combina timers con XP, niveles y días activos.',
+          'Combina temporizadores con XP, niveles y días activos.',
           'Ve qué habilidades reciben atención real.'
         ]
       },
@@ -3332,14 +3332,14 @@ pages.es = {
         ]
       },
       {
-        title: 'Empieza gratis y mejora cuando lo necesites',
+        title: 'Empieza gratis y mejora tu plan cuando lo necesites',
         body:
-          'Guest Mode y las funciones Free ayudan a empezar. Premium añade temas extra y Family, herramientas para padres.',
+          'El modo invitado y las funciones gratuitas ayudan a empezar. Premium añade más estadísticas, objetivos y temas. Familia da Premium a cada miembro y añade herramientas para padres.',
         bullets: [
-          'Guest Mode para empezar rápido.',
-          'Premium para temas extra.',
-          'Family para estructura entre padres e hijos.',
-          'Sincronización centrada en la privacidad para cuentas.'
+          'Modo invitado para empezar rápido.',
+          'Premium para más estadísticas, objetivos y temas.',
+          'Familia para estructura entre padres e hijos.',
+          'Más adelante, crea una cuenta gratuita para sincronizar tu progreso, sumar días activos, añadir amigos y participar en retos entre adultos.'
         ]
       }
     ],
@@ -3347,30 +3347,30 @@ pages.es = {
       {
         question: '¿Qué habilidades puedo seguir?',
         answer:
-          'SkillQuest puede usarse para estudiar, trabajar, fitness, música, lectura, programación, proyectos creativos y rutinas propias.'
+          'SkillQuest puede usarse para estudio, trabajo, fitness, música, lectura, programación, proyectos creativos y rutinas propias.'
       },
       {
         question: '¿Puedo crear mis propias habilidades?',
         answer:
-          'Sí. SkillQuest admite habilidades personalizadas para que la app encaje con tu rutina real.'
+          'Sí, con una cuenta: una gratis y hasta 50 con Premium. Además, hay más de 180 habilidades listas para usar, desde la lectura hasta la programación.'
       },
       {
         question: '¿SkillQuest es un habit tracker?',
         answer:
-          'SkillQuest se solapa con los habit trackers, pero se centra más en habilidades, tiempo de enfoque, XP, niveles y progreso medible.'
+          'SkillQuest se solapa con los habit trackers, pero se centra más en habilidades, tiempo de concentración, XP, niveles y progreso medible.'
       }
     ]
   },
   'progress-statistics': {
-    ...pages.en['progress-statistics'],
+    ...pages.en['progress-statistics'], eyebrow: 'Seguimiento del progreso',
     title: 'Ve tu progreso en estadísticas, XP e historial de habilidades',
     metaTitle: 'Estadísticas de progreso | Skill Tracking y XP | SkillQuest',
     metaDescription:
-      'Consulta estadísticas de SkillQuest por día, semana, mes y año. Sigue XP, sesiones, minutos, desglose de habilidades y estadísticas infantiles con Family.',
+      'Consulta tus estadísticas de SkillQuest por día y semana y, con Premium, por mes y año. Con Familia, los padres también ven las de sus hijos.',
     summary:
-      'SkillQuest hace medible el tiempo de práctica con estadísticas, desgloses por habilidad, XP, historial de sesiones y progreso por periodo.',
+      'SkillQuest hace medible el tiempo de práctica con estadísticas, desgloses por habilidad, XP y progreso por periodo. Con una cuenta gratuita, también ves tus sesiones de los últimos 30 días.',
     cardSummary:
-      'Estadísticas de minutos de enfoque, sesiones, XP, habilidades y progreso infantil con Family.',
+      'Estadísticas de minutos de concentración, sesiones, XP, habilidades y progreso de tus hijos con Familia.',
     primaryCta: 'Descargar SkillQuest',
     secondaryCta: 'Comparar planes',
     sections: [
@@ -3380,9 +3380,9 @@ pages.es = {
           'Las estadísticas ayudan a ver patrones en el tiempo de práctica y el enfoque por habilidad, sin presentarlos como resultados garantizados.',
         bullets: [
           'Consulta sesiones y minutos por periodo.',
-          'Compara habilidades y actividad.',
+          'Con Premium o Familia: compara periodos, consulta tus récords y fija objetivos a largo plazo.',
           'Usa XP y niveles como señales de progreso.',
-          'Revisa sesiones recientes e historial.'
+          'Con una cuenta: revisa tus sesiones de los últimos 30 días.'
         ]
       },
       {
@@ -3391,19 +3391,19 @@ pages.es = {
           'Además del tiempo y los XP, SkillQuest cuenta los días en los que practicaste al menos 10 minutos.',
         bullets: [
           'Saltarte un día no le quita nada a tu total.',
-          'Estadísticas por día, semana, mes y año.',
-          'Todas las estadísticas son gratis; Premium solo añade temas extra.'
+          'Las estadísticas por día y semana son gratis. Por mes y año vienen con Premium.',
+          'Los días activos son gratis con una cuenta.'
         ]
       },
       {
-        title: 'Haz visible el progreso infantil con Family',
+        title: 'Haz visible el progreso de tus hijos con Familia',
         body:
-          'Con Family, los padres pueden revisar el progreso de los niños y hablar con más claridad sobre el tiempo de práctica.',
+          'Con Familia, los padres pueden revisar el progreso de los niños y hablar con más claridad sobre el tiempo de práctica.',
         bullets: [
-          'Estadísticas infantiles con sesiones, minutos y XP.',
-          'Actividad de timers para ver cuándo empieza la práctica.',
-          'Metas y cumplidos hacen más concreto el acompañamiento.',
-          'Family es una suscripción separada para familias.'
+          'Estadísticas de tu hijo con sesiones, minutos y XP.',
+          'Tiempo por habilidad y actividad reciente.',
+          'Los objetivos y los mensajes de ánimo hacen más concreto el acompañamiento.',
+          'Familia es una suscripción aparte para familias.'
         ]
       }
     ],
@@ -3411,17 +3411,17 @@ pages.es = {
       {
         question: '¿Qué estadísticas muestra SkillQuest?',
         answer:
-          'SkillQuest muestra sesiones, minutos, XP, progreso por habilidad y actividad en diferentes periodos.'
+          'SkillQuest muestra tus sesiones, tus minutos, el desglose por habilidad y tu progreso por periodo. También ves tus XP y tus niveles.'
       },
       {
         question: '¿Puedo ver tendencias a largo plazo?',
         answer:
-          'Sí. Las estadísticas van por día, semana, mes y año, y son gratis para todos.'
+          'Sí, con Premium: por mes, por año y desde que empezaste. Las estadísticas por día y semana, hasta 30 días atrás, son gratis.'
       },
       {
         question: '¿Los padres pueden ver estadísticas de los niños?',
         answer:
-          'Sí. Family incluye estadísticas infantiles para padres y propietarios dentro del entorno familiar.'
+          'Sí. Familia incluye las estadísticas de los niños para padres y propietarios dentro del entorno familiar.'
       }
     ]
   },
@@ -3429,16 +3429,16 @@ pages.es = {
     slug: 'pomodoro-timer',
     eyebrow: 'Temporizador Pomodoro',
     title: 'Un temporizador Pomodoro adaptado a tus habilidades',
-    metaTitle: 'App Pomodoro Timer | Sesiones de estudio y concentración | SkillQuest',
+    metaTitle: 'App temporizador Pomodoro | Sesiones de estudio y concentración | SkillQuest',
     metaDescription:
-      'Usa SkillQuest como temporizador Pomodoro gratuito para estudiar y trabajar concentrado. Cada sesión de 25 minutos te da XP, te hace subir de nivel y te ayuda a mejorar tus habilidades.',
+      'Usa SkillQuest como temporizador Pomodoro gratis para estudiar y concentrarte. Cada sesión de 25 minutos cuenta para tus XP, tus niveles y tu progreso.',
     summary:
       'El clásico ritmo Pomodoro de 25/5, integrado en SkillQuest para que cada sprint te dé XP, subas de nivel y avances en la habilidad que estás practicando.',
     cardSummary:
-      'El clásico ritmo de enfoque 25/5, vinculado a los XP, los niveles y el progreso de las habilidades.',
+      'El clásico ritmo de concentración 25/5, vinculado a los XP, los niveles y el progreso de las habilidades.',
     screenshot: '02-focus-timer.png',
     primaryCta: 'Descarga SkillQuest',
-    secondaryCta: 'Compara las técnicas de temporización',
+    secondaryCta: 'Compara las técnicas de temporizador',
     sections: [
       {
         title: 'La técnica Pomodoro, sin necesidad de una app aparte',
@@ -3447,7 +3447,7 @@ pages.es = {
         bullets: [
           'Sesiones de concentración de 25 minutos con descansos incorporados.',
           'Está disponible en el plan gratuito, sin necesidad de suscripción.',
-          'Sirve para estudiar, hacer tareas del trabajo, leer o cualquier habilidad que quieras llevar un seguimiento.',
+          'Sirve para estudiar, hacer tareas del trabajo, leer o para cualquier habilidad de la que quieras llevar un seguimiento.',
         ]
       },
       {
@@ -3456,8 +3456,8 @@ pages.es = {
           'Un temporizador Pomodoro por sí solo solo mide el tiempo. SkillQuest vincula cada sprint a la habilidad que has elegido, así que tu concentración se convierte en un progreso visible.',
         bullets: [
           'Gana XP cada vez que termines una sesión de Pomodoro.',
-          'Echa un vistazo a las sesiones agrupadas por habilidad en tus estadísticas.',
-          'Suma días activos practicando con regularidad.',
+          'Consulta en tus estadísticas cuánto tiempo dedicas a cada habilidad.',
+          'Con una cuenta gratuita, también sumas días activos.',
         ]
       },
       {
@@ -3466,8 +3466,8 @@ pages.es = {
           'Hay tareas que requieren sesiones de concentración más largas o más flexibles que 25 minutos. SkillQuest incluye otras técnicas a las que puedes cambiar sin salir de la app.',
         bullets: [
           '«Deep Work» y «52-17» para sesiones más largas.',
-          '«Flowtime» y «Until Time» para duraciones flexibles.',
-          'Todas las técnicas de temporizador son gratis.',
+          '«Flowtime» y «Hasta la hora» para duraciones flexibles.',
+          'Todas las técnicas son gratis. Con Premium puedes guardar una serie personalizada, como 4 × 25 minutos.',
         ]
       },
     ],
@@ -3475,12 +3475,12 @@ pages.es = {
       {
         question: '¿El temporizador Pomodoro es gratis en SkillQuest?',
         answer:
-          'Sí. Pomodoro está disponible en el plan gratuito, junto con los XP, los niveles y las estadísticas.'
+          'Sí. Pomodoro es gratis, igual que los XP, los niveles y las estadísticas por día y semana.'
       },
       {
         question: '¿Puedo usar la técnica Pomodoro para estudiar?',
         answer:
-          'Sí. Muchos usuarios llevan un seguimiento de sus sesiones de estudio con Pomodoro, vinculando cada sprint a una habilidad relacionada con el estudio.'
+          'Sí. Elige una habilidad de estudio, como matemáticas, e inicia un temporizador Pomodoro. Cada sprint cuenta para esa habilidad.'
       },
       {
         question: '¿Qué pasa cuando acaba una sesión de Pomodoro?',
@@ -3530,7 +3530,7 @@ pages.es = {
         bullets: [
           'Hitos a los 7, 30 y 100 días activos, y más allá.',
           'Algunos temas se desbloquean al alcanzar cierto número de días activos.',
-          'Reta a tus amigos a una Batalla de días activos.'
+          'Los adultos pueden retar a un amigo a una Batalla de días activos.'
         ]
       }
     ],
@@ -3548,7 +3548,7 @@ pages.es = {
       {
         question: '¿Los días activos son gratis?',
         answer:
-          'Sí. Los días activos, los XP, los niveles y las estadísticas forman parte de la app gratuita.'
+          'Sí, con una cuenta gratuita. Los XP, los niveles y las estadísticas por día y semana también son gratis.'
       }
     ]
   },
@@ -3558,11 +3558,11 @@ pages.es = {
     title: 'Haz que el progreso sea un poco más social',
     metaTitle: 'App «Amigos y retos» | Compromiso para mejorar la concentración y las habilidades | SkillQuest',
     metaDescription:
-      'Añade amigos, participa en los retos «XP Race» y «Active Days», y comparte tus progresos como más te apetezca gracias a las funciones sociales y los controles de privacidad de SkillQuest.',
+      'Añade amigos, inicia una Carrera XP o una Batalla de días activos y decide qué compartes gracias a los controles de privacidad de SkillQuest.',
     summary:
-      'Añade amigos, lanza retos y consigue que te animen cuando quieras, con controles de privacidad que te permiten compartir lo que quieras, como tú quieras.',
+      'Añade amigos, lanza retos y suma un extra de compromiso cuando te apetezca, con controles de privacidad para que decidas tú lo que compartes.',
     cardSummary:
-      'Amigos, retos y un feed de actividades, con opciones de privacidad que tú mismo gestionas.',
+      'Amigos, retos y un feed de actividades, con opciones de privacidad que controlas tú.',
     screenshot: '01-home-progress.png',
     primaryCta: 'Descarga SkillQuest',
     secondaryCta: 'Cómo funcionan los días activos',
@@ -3570,30 +3570,30 @@ pages.es = {
       {
         title: 'Añade amigos para que te hagan rendir cuentas de verdad',
         body:
-          'Si solo llevas un seguimiento de tus progresos, es fácil que se te pasen por alto. Añadir amigos en SkillQuest te aporta ese sentido de la responsabilidad que te dan las personas que realmente conoces.',
+          'Un progreso que solo sigues tú es fácil de pasar por alto. Añadir amigos en SkillQuest te aporta ese sentido de la responsabilidad que te dan las personas que realmente conoces.',
         bullets: [
           'Envía y acepta solicitudes de amistad desde la app.',
-          'Ver las estadísticas de tus amigos cuando ambas partes lo permitan.',
+          'Mira las estadísticas de un amigo cuando las comparta contigo.',
           'Un botón de privacidad te permite controlar lo que compartes.',
         ]
       },
       {
         title: 'Retos que nos acercan a un objetivo común',
         body:
-          'Los retos convierten el esfuerzo individual en un esfuerzo conjunto, ya sea en una carrera de XP o en una batalla de «Días Activos».',
+          'Los retos convierten el esfuerzo individual en un esfuerzo conjunto, ya sea en una Carrera XP o en una Batalla de días activos.',
         bullets: [
-          'Inicia una carrera de XP o una batalla de «Días Activos» con tus amigos.',
-          'Seguid juntos el progreso del reto y la actividad reciente.',
+          'Los amigos adultos pueden iniciar juntos una Carrera XP o una Batalla de días activos.',
+          'Consulta el progreso del reto y la actividad reciente.',
           'Mira quién va en cabeza sin perder de vista tu propio progreso.',
         ]
       },
       {
-        title: 'Un feed de actividades que celebra los hitos',
+        title: 'Un feed de actividades para amigos',
         body:
-          'Los hitos de días activos pueden aparecer como publicaciones de actividad, así que se nota tu progreso sin que se convierta en un feed público.',
+          'Tus amigos pueden ver cuándo terminas una sesión o alcanzas un nivel nuevo, así que tu progreso se nota sin convertirse en un feed público.',
         bullets: [
-          'Publicaciones automáticas para hitos como 7, 30 o 100 días de actividad.',
-          'Las publicaciones que respetan la privacidad tienen en cuenta tu configuración.',
+          'Las sesiones terminadas y los niveles nuevos aparecen automáticamente.',
+          'Los adultos pueden desactivar la opción de compartir en los ajustes. Para los menores de 18 años, siempre está desactivada.',
           'Hecho para amigos y contactos aceptados, no para un muro público.',
         ]
       },
@@ -3602,17 +3602,17 @@ pages.es = {
       {
         question: '¿Necesito tener amigos para usar SkillQuest?',
         answer:
-          'No. Los amigos y los retos son funciones sociales opcionales que se suman al seguimiento básico de tus habilidades.'
+          'No, los amigos y los retos son opcionales, y para usarlos necesitas una cuenta. Los retos son para adultos. Los menores de 18 años necesitan permiso de su madre o padre para añadir amigos.'
       },
       {
         question: '¿Puedo controlar lo que ven mis amigos?',
         answer:
-          'Sí. Hay un botón de privacidad que te permite decidir si tus amigos pueden ver tus estadísticas y tu actividad.'
+          'Sí. Los adultos eligen en los ajustes si sus amigos pueden ver su progreso. Para los menores de 18 años, la opción de compartir siempre está desactivada.'
       },
       {
         question: '¿Qué tipo de retos puedo poner en marcha?',
         answer:
-          'SkillQuest admite tipos de retos como la «Carrera de XP» y la «Batalla de días activos», con seguimiento compartido del progreso.'
+          'Una Carrera XP, para ver quién gana más XP, o una Batalla de días activos, para ver quién suma más días activos. Ambas son entre dos adultos y duran de 1 a 30 días.'
       },
     ]
   },
@@ -3620,9 +3620,9 @@ pages.es = {
     slug: 'study-timer',
     eyebrow: 'Temporizador de estudio',
     title: 'Un temporizador de estudio que hace mucho más que marcar el tiempo',
-    metaTitle: 'App Study Timer | Lleva un control de tus sesiones de estudio por asignatura | SkillQuest',
+    metaTitle: 'App temporizador de estudio | Registra tus sesiones por asignatura | SkillQuest',
     metaDescription:
-      'Usa SkillQuest como temporizador de estudio para exámenes, deberes y repaso. Lleva un control del tiempo de estudio por asignatura con XP, niveles y estadísticas.',
+      'Usa SkillQuest como temporizador de estudio para exámenes, deberes y repaso. Registra el tiempo por asignatura con XP, niveles y estadísticas.',
     summary:
       'Convierte las sesiones de estudio en un progreso visible por asignatura, con temporizadores de concentración, XP y estadísticas pensadas para el estudio repetido, no solo para una cuenta atrás puntual.',
     cardSummary:
@@ -3634,17 +3634,17 @@ pages.es = {
       {
         title: 'Lleva un control del tiempo que dedicas a cada asignatura, no solo del tiempo total',
         body:
-          'Considera cada asignatura o examen como una habilidad en sí misma, para que puedas ver exactamente cómo se distribuye el tiempo de estudio, y no solo una cifra global.',
+          'Elige una habilidad para cada asignatura, para que puedas ver exactamente cómo se distribuye el tiempo de estudio, y no solo una cifra global.',
         bullets: [
-          'Crea una habilidad por asignatura, curso o examen.',
+          'Elige una habilidad por asignatura, como matemáticas, biología o historia.',
           'Elige entre Pomodoro, Deep Work o Flowtime según la tarea.',
-          'Consulta el historial de sesiones y los totales por asignatura.',
+          'Consulta los totales por asignatura y, con una cuenta, tus sesiones de los últimos 30 días.',
         ]
       },
       {
         title: 'Estructura integrada para los periodos de exámenes',
         body:
-          'Estudiar para los exámenes suele implicar alternar entre sesiones cortas de repaso y sesiones más largas y intensas. SkillQuest te permite hacer ambas cosas sin necesidad de configuraciones adicionales.',
+          'Estudiar para los exámenes suele implicar alternar entre sesiones cortas de repaso y sesiones más largas e intensas. SkillQuest te permite hacer ambas cosas sin necesidad de configuraciones adicionales.',
         bullets: [
           'Sprints cortos del método Pomodoro para fichas de estudio y repaso rápido.',
           'Sesiones más largas de «Deep Work» o «Flowtime» para hacer exámenes de práctica.',
@@ -3657,8 +3657,8 @@ pages.es = {
           'Es más fácil mantener las rutinas de estudio cuando el progreso se ve, y no solo se intuye.',
         bullets: [
           'Los XP y los niveles por asignatura te permiten ver el progreso que vas haciendo.',
-          'Los días activos muestran con qué regularidad estudias.',
-          'Las estadísticas muestran qué temas están llamando la atención y cuáles no.',
+          'Con una cuenta gratuita, los días activos muestran con qué regularidad estudias.',
+          'Las estadísticas muestran a qué asignaturas dedicas tiempo y a cuáles no.',
         ]
       },
     ],
@@ -3666,7 +3666,7 @@ pages.es = {
       {
         question: '¿Puedo llevar un control del tiempo de estudio por asignatura?',
         answer:
-          'Sí. Crea una habilidad para cada asignatura o examen, y SkillQuest lleva un registro del tiempo, los XP y las estadísticas por separado para cada una.'
+          'Sí. Elige una habilidad para cada asignatura, como matemáticas o biología, y SkillQuest lleva un registro del tiempo, los XP y las estadísticas por separado para cada una.'
       },
       {
         question: '¿Qué temporizador es el mejor para estudiar?',
@@ -3693,7 +3693,7 @@ pages.es = {
       'Deep Work, 52-17 y Flowtime para sesiones de concentración más largas y flexibles.',
     screenshot: '02-focus-timer.png',
     primaryCta: 'Descarga SkillQuest',
-    secondaryCta: 'Ver todas las técnicas con el cronómetro',
+    secondaryCta: 'Ver todas las técnicas de temporizador',
     sections: [
       {
         title: '«Deep Work» para sesiones de concentración sin interrupciones',
@@ -3701,16 +3701,16 @@ pages.es = {
           '«Deep Work» está pensado para sesiones largas en las que te centras en una sola tarea, para ese tipo de trabajo que pierde valor si te interrumpen cada 25 minutos.',
         bullets: [
           'Bloques de concentración más largos que los del método Pomodoro, centrados en una sola tarea.',
-          'Cuenta para la misma XP, los mismos niveles y las mismas estadísticas que cualquier otra sesión.',
+          'Cuenta para los mismos XP, los mismos niveles y las mismas estadísticas que cualquier otra sesión.',
           'Gratis, como cualquier otra técnica de temporizador.',
         ]
       },
       {
-        title: '52-17 para un ritmo estructurado de enfoque a largo plazo',
+        title: '52-17 para un ritmo estructurado con bloques largos',
         body:
           '52 minutos de concentración seguidos de un descanso de 17 minutos es un ritmo que se basa en los ciclos naturales de atención, muy útil para sesiones largas de trabajo o estudio.',
         bullets: [
-          'Una relación fija entre atención y distracción, basada en la investigación.',
+          'Una proporción fija entre concentración y descanso, inspirada en la investigación.',
           'Ideal para sesiones de trabajo o estudio de varias horas.',
           'Gratis, junto con las demás técnicas de temporizador.',
         ]
@@ -3718,11 +3718,11 @@ pages.es = {
       {
         title: 'Flowtime: sesiones flexibles que puedes hacer a tu propio ritmo',
         body:
-          'Flowtime no te obliga a seguir una duración fija. Trabajas hasta que, de forma natural, te apetezca tomarte un descanso, y la sesión sigue contando.',
+          'Con Flowtime eliges cuánto tiempo trabajas, de 1 a 120 minutos. La sesión cuenta como cualquier otra.',
         bullets: [
-          'Duración personalizada, que decides tú mismo en lugar de seguir una técnica fija.',
+          'Una duración a tu medida, que decides tú en lugar de seguir una técnica fija.',
           'Ideal para trabajos creativos, programar o sesiones de escritura.',
-          'Los descansos inteligentes varían en función del tiempo que hayas estado concentrado.',
+          'Los descansos inteligentes varían según la duración de la sesión.',
         ]
       },
     ],
@@ -3738,7 +3738,7 @@ pages.es = {
           'No. 52-17 utiliza periodos de concentración y descansos más largos que el ritmo clásico Pomodoro de 25/5.'
       },
       {
-        question: '¿Estas técnicas con el temporizador son gratis?',
+        question: '¿Estas técnicas de temporizador son gratis?',
         answer:
           'Sí. «Deep Work», «52-17» y «Flowtime» son gratis, incluida tu propia duración en «Flowtime».'
       },
@@ -3750,7 +3750,7 @@ pages.es = {
     title: 'Haz que SkillQuest parezca tu propia app',
     metaTitle: 'Temas y personalización de la app | Temas claros, oscuros y desbloqueables | SkillQuest',
     metaDescription:
-      'SkillQuest admite los modos claro, oscuro y de sistema, además de temas desbloqueables vinculados a tu progreso, para que la app tenga el aspecto que tú quieras.',
+      'SkillQuest tiene modo claro, oscuro y de sistema, además de temas que desbloqueas con tu progreso, para que la app tenga el aspecto que quieras.',
     summary:
       'El modo claro, el modo oscuro, el modo del sistema y un conjunto de temas desbloqueables te permiten personalizar SkillQuest a tu gusto, y algunos temas dependen de tu propio progreso.',
     cardSummary:
@@ -3762,7 +3762,7 @@ pages.es = {
       {
         title: 'Modo claro, oscuro y de sistema',
         body:
-          'SkillQuest se adapta a la configuración de tu dispositivo por defecto, pero puedes fijarlo en el modo claro o oscuro cuando quieras.',
+          'SkillQuest se adapta a la configuración de tu dispositivo por defecto, pero puedes fijarlo en el modo claro u oscuro cuando quieras.',
         bullets: [
           'El modo del sistema se adapta automáticamente a tu dispositivo.',
           'Puedes cambiar al modo claro u oscuro manualmente en cualquier momento.',
@@ -3776,7 +3776,7 @@ pages.es = {
         bullets: [
           'Desbloquea temas adicionales a medida que vas avanzando.',
           'Los desbloqueos gratuitos se ofrecen junto con las opciones de temas Premium.',
-          'Los temas se desbloquean al alcanzar niveles e hitos de días activos.',
+          'Con una cuenta gratuita, desbloqueas temas al subir de nivel y alcanzar hitos de días activos.',
         ]
       },
       {
@@ -3799,7 +3799,7 @@ pages.es = {
       {
         question: '¿Cómo puedo desbloquear más temas?',
         answer:
-          'Algunos temas se desbloquean con tu progreso, como los niveles y los días activos. Premium añade temas extra.'
+          'Con una cuenta gratuita, algunos temas se desbloquean con tu progreso, como los niveles y los días activos. Premium añade temas extra.'
       },
       {
         question: '¿Los temas cambian el funcionamiento de la app?',
@@ -3810,25 +3810,25 @@ pages.es = {
   },
   'guest-mode': {
     slug: 'guest-mode',
-    eyebrow: 'Guest Mode',
+    eyebrow: 'Modo invitado',
     title: 'Prueba SkillQuest antes de crear una cuenta',
-    metaTitle: 'Guest Mode | Prueba SkillQuest sin necesidad de crear una cuenta | SkillQuest',
+    metaTitle: 'Modo invitado | Prueba SkillQuest sin crear una cuenta | SkillQuest',
     metaDescription:
-      'El Guest Mode de SkillQuest te permite llevar un seguimiento de tus habilidades, usar temporizadores de concentración y ganar XP de forma local antes de crear una cuenta, para que puedas probarlo sin ningún riesgo.',
+      'Con el modo invitado de SkillQuest puedes registrar habilidades, usar temporizadores y ganar XP en tu dispositivo antes de crear una cuenta.',
     summary:
-      'El «Guest Mode» te ahorra el paso de registrarte. Lleva un seguimiento de tus habilidades, usa temporizadores de concentración y gana XP directamente en tu dispositivo; luego, crea una cuenta cuando estés listo.',
+      'El modo invitado te ahorra el paso de registrarte. Lleva un seguimiento de tus habilidades, usa temporizadores de concentración y gana XP directamente en tu dispositivo; luego, crea una cuenta cuando quieras.',
     cardSummary:
-      'Prueba las funciones de seguimiento de habilidades básicas y los temporizadores de concentración sin necesidad de registrarte, antes de crear una cuenta.',
+      'Prueba las funciones básicas de seguimiento de habilidades y los temporizadores de concentración sin necesidad de registrarte, antes de crear una cuenta.',
     screenshot: '01-home-progress.png',
     primaryCta: 'Empieza como invitado',
-    secondaryCta: 'Compara las versiones Gratis, Premium y Family',
+    secondaryCta: 'Compara las versiones Gratis, Premium y Familia',
     sections: [
       {
         title: 'No hace falta tener una cuenta para empezar',
         body:
-          'El «Guest Mode» te permite abrir SkillQuest y empezar a hacer un seguimiento de una habilidad al instante, sin tener que registrarte.',
+          'El modo invitado te permite abrir SkillQuest y empezar a hacer un seguimiento de una habilidad al instante, sin tener que registrarte.',
         bullets: [
-          'El seguimiento de habilidades básicas, los temporizadores de concentración, la XP y los niveles funcionan en el Guest Mode.',
+          'Las funciones básicas de seguimiento de habilidades, los temporizadores de concentración, los XP y los niveles funcionan en el modo invitado.',
           'El progreso se guarda localmente en tu dispositivo.',
           'No hace falta un correo electrónico ni una cuenta para probar la app.',
         ]
@@ -3836,21 +3836,21 @@ pages.es = {
       {
         title: 'Crea una cuenta cuando te parezca oportuno',
         body:
-          'El «Guest Mode» es un punto de partida, no un callejón sin salida. Cuando estés listo para la sincronización, los amigos o los retos, al crear una cuenta podrás conservar tu progreso local.',
+          'El modo invitado es un punto de partida, no un callejón sin salida. Cuando quieras sincronizar, añadir amigos o participar en retos, crea una cuenta. La app te pregunta entonces si quieres añadir el progreso del modo invitado.',
         bullets: [
-          'Cambia a una cuenta completa sin perder el progreso local.',
+          'Tú decides si el progreso del modo invitado pasa a tu cuenta.',
           'Te permite sincronizar entre dispositivos y usar amigos y retos.',
-          'No te sientas presionado a decidirte antes de haber probado la app.',
+          'Sin presión para decidir antes de haber probado la app.',
         ]
       },
       {
-        title: 'Qué funciones están limitadas en el Guest Mode',
+        title: 'Qué funciones están limitadas en el modo invitado',
         body:
-          'Algunas funciones dependen, por su propia naturaleza, de tener una cuenta, ya que implican a otras personas o la sincronización entre dispositivos.',
+          'Algunas funciones necesitan una cuenta, como los amigos, los días activos, los temas adicionales y la sincronización entre dispositivos.',
         bullets: [
           'Para acceder a los amigos y los retos, necesitas una cuenta.',
-          'Para usar las funciones Family, necesitas una cuenta y un grupo Family.',
-          'El progreso que solo se guarda localmente no se guarda en la nube hasta que crees una cuenta.',
+          'Para un grupo familiar necesitas una cuenta. Para iniciar un temporizador para tu hijo o hija y ver todas sus estadísticas, también necesitas la suscripción familiar.',
+          'El progreso del modo invitado está solo en tu dispositivo hasta que lo añades a una cuenta.',
         ]
       },
     ],
@@ -3858,17 +3858,17 @@ pages.es = {
       {
         question: '¿Necesito una cuenta para usar SkillQuest?',
         answer:
-          'No. El «Guest Mode» te permite usar las funciones básicas de seguimiento de habilidades y los temporizadores de concentración sin necesidad de crear una cuenta.'
+          'No. El modo invitado te permite usar las funciones básicas de seguimiento de habilidades y los temporizadores de concentración sin necesidad de crear una cuenta.'
       },
       {
         question: '¿Qué pasa con mi progreso si me hago una cuenta más adelante?',
         answer:
-          'Al pasar del Guest Mode, tu progreso local se transfiere a tu nueva cuenta.'
+          'La app te pregunta si quieres añadirlo a tu cuenta nueva. Di que sí en los 7 días siguientes al registro, porque después ya no se puede añadir.'
       },
       {
-        question: '¿Qué es lo que no puedo hacer en el Guest Mode?',
+        question: '¿Qué es lo que no puedo hacer en el modo invitado?',
         answer:
-          'Las funciones de «Amigos», «Retos» y «Family» requieren una cuenta, ya que implican sincronizarse con otras personas.'
+          'Para todo esto necesitas una cuenta: amigos, retos, un grupo familiar, días activos, un registro de práctica, una habilidad propia, temas adicionales y ver tu progreso en más de un dispositivo.'
       },
     ]
   },
@@ -3881,7 +3881,7 @@ pages.it = {
     eyebrow: 'Timer di concentrazione',
     metaTitle: 'Timer di concentrazione | Pomodoro, Deep Work, Flowtime | SkillQuest',
     metaDescription:
-      'Usa SkillQuest come timer di concentrazione per Pomodoro, Deep Work, 52-17, Flowtime, Until Time ed EMOM. Ogni sessione conta per XP, livelli e progressi.',
+      'Usa SkillQuest come timer di concentrazione per Pomodoro, Deep Work, 52-17, Flowtime, Fino all’ora ed EMOM. Ogni sessione conta per XP e livelli.',
     summary:
       'Avvia un timer per l’abilità su cui stai lavorando. SkillQuest collega i minuti di concentrazione a XP, livelli, statistiche e crescita visibile.',
     cardSummary:
@@ -3892,11 +3892,11 @@ pages.it = {
       {
         title: 'Scegli il timer adatto alla tua attività',
         body:
-          'SkillQuest supporta diverse forme di concentrazione, così non resti bloccato in un unico flusso Pomodoro.',
+          'SkillQuest supporta diverse forme di concentrazione, così non devi limitarti al solo Pomodoro.',
         bullets: [
           'Pomodoro per brevi sprint di studio e lavoro.',
           'Deep Work e 52-17 per blocchi di concentrazione più lunghi.',
-          'Flowtime e Until Time per sessioni flessibili.',
+          'Flowtime e Fino all’ora per sessioni flessibili.',
           'EMOM per allenamenti a intervalli e routine attive.'
         ]
       },
@@ -3907,19 +3907,19 @@ pages.it = {
         bullets: [
           'Guadagna XP dopo le sessioni completate.',
           'Monitora il tempo di concentrazione per abilità.',
-          'Rivedi le sessioni per abilità nelle statistiche.',
-          'Accumula giorni attivi esercitandoti con regolarità.'
+          'Vedi nelle statistiche come si divide il tuo tempo tra le abilità.',
+          'Con un account gratuito accumuli anche giorni attivi.'
         ]
       },
       {
         title: 'Tutte le tecniche sono gratuite',
         body:
-          'Tutte le tecniche di timer e la tua durata personalizzata fanno parte dell’app gratuita. Premium aggiunge solo temi extra.',
+          'Tutte le tecniche di timer e la durata che scegli tu sono gratis. Premium aggiunge più statistiche, obiettivi e temi.',
         bullets: [
           'Pomodoro, 52-17, Deep Work e Flowtime senza costi.',
           'Imposta la tua durata con Flowtime.',
-          'Anche statistiche, XP e livelli sono gratuiti.',
-          'Premium costa EUR 3.99 al mese o EUR 39.99 all’anno e aggiunge temi extra.'
+          'Anche XP, livelli e statistiche per giorno e settimana sono gratis.',
+          'Premium costa 3,99 € al mese o 39,99 € all’anno, con lo storico completo, più obiettivi e più temi.'
         ]
       }
     ],
@@ -3927,7 +3927,7 @@ pages.it = {
       {
         question: 'SkillQuest è un’app Pomodoro?',
         answer:
-          'Sì. SkillQuest supporta Pomodoro e altre modalità di concentrazione come 52-17, Deep Work, Flowtime, Until Time ed EMOM. Sono tutte gratuite.'
+          'Sì. SkillQuest supporta Pomodoro e altre modalità di concentrazione come 52-17, Deep Work, Flowtime, Fino all’ora ed EMOM. Sono tutte gratuite.'
       },
       {
         question: 'I timer sono collegati alle abilità?',
@@ -3942,25 +3942,25 @@ pages.it = {
     ]
   },
   family: {
-    ...pages.en.family,
+    ...pages.en.family, eyebrow: 'Famiglia',
     title: 'Aiuta i tuoi figli a esercitarsi con metodo, obiettivi e progressi visibili',
-    metaTitle: 'Family per genitori | Timer, obiettivi e statistiche | SkillQuest',
+    metaTitle: 'Piano Famiglia per genitori | Timer, obiettivi e statistiche | SkillQuest',
     metaDescription:
-      'Con SkillQuest Family, i genitori possono avviare i timer per i figli, vedere le statistiche dei figli, impostare obiettivi settimanali e inviare complimenti.',
+      'Con SkillQuest Famiglia, i genitori possono avviare timer per i figli, vedere le loro statistiche, fissare obiettivi settimanali e inviare incoraggiamenti.',
     summary:
-      'Family offre ai genitori una struttura, senza togliere ai figli il controllo dei propri progressi. Timer, obiettivi, XP e complimenti rendono concreta la pratica.',
+      'Il piano Famiglia offre ai genitori una struttura, senza togliere ai figli il controllo dei propri progressi. Timer, obiettivi, XP e incoraggiamenti rendono concreta la pratica.',
     cardSummary:
-      'I genitori possono avviare i timer, vedere le statistiche dei figli, impostare obiettivi e sostenerli con feedback positivi.',
-    primaryCta: 'Vedi Family',
+      'Con il piano Famiglia, i genitori possono avviare i timer, vedere le statistiche dei figli, fissare obiettivi e inviare incoraggiamenti.',
+    primaryCta: 'Vedi il piano Famiglia',
     secondaryCta: 'Scarica l’app',
     sections: [
       {
-        title: 'Vedi quando i tuoi figli si esercitano',
+        title: 'Vedi quanto si esercitano i tuoi figli',
         body:
-          'Con Family, i genitori possono vedere quali sessioni sono state avviate e come si sviluppa il progresso per abilità.',
+          'Con il piano Famiglia, i genitori possono vedere le sessioni completate e come crescono i progressi in ogni abilità.',
         bullets: [
-          'Consulta l’attività timer dei figli.',
-          'Controlla statistiche dei figli per sessioni, minuti e XP.',
+          'Consulta l’attività recente dei figli e il tempo per abilità.',
+          'Controlla le statistiche dei figli: sessioni, minuti e XP.',
           'Parla dei progressi per abilità.',
           'Spazio familiare privato con ruoli per i genitori.'
         ]
@@ -3968,23 +3968,23 @@ pages.it = {
       {
         title: 'Avvia timer per i figli',
         body:
-          'Genitori e proprietari possono avviare un timer per un figlio. La sessione viene collegata al figlio, così i suoi progressi restano visibili nel suo account.',
+          'Con il piano Famiglia, genitori e proprietari possono avviare un timer per un figlio. La sessione viene collegata al figlio, così i suoi progressi restano visibili nel suo account.',
         bullets: [
           'Scegli un figlio e un’abilità dalla sezione Famiglia.',
           'Avvia una sessione di pratica quando serve un obiettivo chiaro.',
           'Collega minuti di concentrazione a XP e progresso.',
-          'I figli vedono i timer avviati dai genitori.'
+          'Il timer scorre sul tuo telefono e il tempo conta per tuo figlio.'
         ]
       },
       {
         title: 'Obiettivi da raggiungere insieme',
         body:
-          'Family supporta obiettivi settimanali e complimenti, così il sostegno dei genitori non si riduce al semplice controllo.',
+          'Il piano Famiglia offre obiettivi settimanali e incoraggiamenti, così il sostegno dei genitori non si riduce al semplice controllo.',
         bullets: [
           'Imposta obiettivi in minuti o sessioni.',
-          'Invia complimenti per impegno e crescita.',
+          'Invia un incoraggiamento, concorda una ricompensa o crea un programma di pratica.',
           'Offri alla famiglia un percorso chiaro da seguire.',
-          'Family costa EUR 6.99 al mese o EUR 69.99 all’anno.'
+          'Il piano Famiglia costa 6,99 € al mese o 69,99 € all’anno, con Premium per un massimo di 6 membri.'
         ]
       }
     ],
@@ -3992,22 +3992,22 @@ pages.it = {
       {
         question: 'I genitori possono avviare timer per i figli?',
         answer:
-          'Sì. Con Family, genitori e proprietari possono avviare i timer per i figli all’interno della sezione Famiglia.'
+          'Sì. Con il piano Famiglia, genitori e proprietari possono avviare i timer per i figli all’interno della sezione Famiglia.'
       },
       {
         question: 'Posso vedere i progressi di mio figlio?',
         answer:
-          'Sì. Family include statistiche dei figli con sessioni, minuti, XP, suddivisione per abilità e attività recente.'
+          'Sì. In un gruppo famiglia gratuito vedi per quanto tempo tuo figlio si è esercitato negli ultimi 7 giorni. Il piano Famiglia aggiunge le statistiche complete, con sessioni, minuti, XP, suddivisione per abilità e attività recente.'
       },
       {
-        question: 'Family è incluso in Premium?',
+        question: 'Il piano Famiglia è incluso in Premium?',
         answer:
-          'No. Family è un abbonamento separato per la famiglia. Include i temi Premium, più gestione della famiglia, timer per i figli, statistiche dei figli, obiettivi e complimenti.'
+          'No. Famiglia è un abbonamento separato per un massimo di 6 membri, e tutti hanno Premium. I genitori possono anche avviare un timer per un figlio, vedere le statistiche complete e un rapporto settimanale, fissare obiettivi e inviare incoraggiamenti.'
       },
       {
-        question: 'SkillQuest è pensato per bambini piccoli?',
+        question: 'SkillQuest è pensata per bambini piccoli?',
         answer:
-          'SkillQuest è per adulti e bambini. Sotto l’età del consenso del tuo paese (da 13 a 16 anni), un bambino ha bisogno del permesso di un genitore per avere un account. Con Family, un genitore può anche avviare un timer per il bambino.'
+          'SkillQuest è per adulti e bambini. Sotto l’età del consenso del tuo paese (da 13 a 16 anni), un bambino ha bisogno del permesso di un genitore per avere un account. Con il piano Famiglia, un genitore può anche avviare un timer per il bambino.'
       }
     ]
   },
@@ -4017,7 +4017,7 @@ pages.it = {
     eyebrow: 'Tracciamento delle abilità',
     metaTitle: 'App per tracciare le abilità | XP, livelli e progresso | SkillQuest',
     metaDescription:
-      'SkillQuest ti aiuta a tracciare le abilità: studio, sport, musica, lettura, programmazione, lavoro creativo e routine. Avvia i timer e segui XP, livelli e progressi.',
+      'Traccia le tue abilità con SkillQuest: studio, sport, musica, lettura, programmazione, creatività e routine. Avvia i timer e segui XP, livelli e progressi.',
     summary:
       'SkillQuest ti aiuta a sviluppare abilità collegando tempo reale di pratica a progresso, XP, livelli e statistiche.',
     cardSummary:
@@ -4030,7 +4030,7 @@ pages.it = {
         body:
           'SkillQuest orienta ogni sessione verso un’abilità, così lavoro, apprendimento e hobby diventano sviluppo visibile.',
         bullets: [
-          'Usa abilità iniziali o crea abilità personalizzate.',
+          'Più di 180 abilità e, con un account gratuito, anche un’abilità personale.',
           'Monitora studio, sport, musica, lettura, programmazione e lavoro creativo.',
           'Combina timer con XP, livelli e giorni attivi.',
           'Vedi quali abilità ricevono davvero attenzione.'
@@ -4043,18 +4043,18 @@ pages.it = {
         bullets: [
           'XP dopo le sessioni completate.',
           'Livelli come traguardi visibili.',
-          'Giorni attivi per routine ricorrenti.',
-          'Amici e sfide per motivazione extra.'
+          'Con un account gratuito, giorni attivi per routine ricorrenti.',
+          'Con un account, amici e sfide tra adulti per una motivazione in più.'
         ]
       },
       {
         title: 'Inizia gratis, passa a un piano superiore quando serve',
         body:
-          'La Modalità ospite e le funzioni Free aiutano a iniziare. Premium aggiunge temi extra, Family strumenti per i genitori.',
+          'La Modalità ospite e le funzioni gratuite aiutano a iniziare. Premium aggiunge più statistiche, obiettivi e temi. Il piano Famiglia aggiunge strumenti per i genitori e Premium per ogni membro.',
         bullets: [
           'Modalità ospite per iniziare subito.',
-          'Premium per temi extra.',
-          'Family per struttura genitore-figlio.',
+          'Premium per più statistiche, obiettivi e temi.',
+          'Piano Famiglia per guidare la pratica dei figli.',
           'Sincronizzazione rispettosa della privacy per gli account.'
         ]
       }
@@ -4063,12 +4063,12 @@ pages.it = {
       {
         question: 'Quali abilità posso monitorare?',
         answer:
-          'SkillQuest può essere usato per studio, lavoro, fitness, musica, lettura, programmazione, progetti creativi e routine personali.'
+          'Puoi usare SkillQuest per studio, lavoro, fitness, musica, lettura, programmazione, progetti creativi e routine personali.'
       },
       {
         question: 'Posso creare abilità personalizzate?',
         answer:
-          'Sì. SkillQuest supporta abilità personalizzate, così l’app si adatta alla tua routine reale.'
+          'Sì, con un account: una gratis, fino a 50 con Premium. Puoi anche scegliere tra più di 180 abilità già pronte, dalla lettura alla programmazione.'
       },
       {
         question: 'SkillQuest è un habit tracker?',
@@ -4083,11 +4083,11 @@ pages.it = {
     eyebrow: 'Monitoraggio dei progressi',
     metaTitle: 'Statistiche di progresso | Tracciamento abilità e XP | SkillQuest',
     metaDescription:
-      'Consulta le statistiche di SkillQuest per giorno, settimana, mese e anno: XP, sessioni, minuti, suddivisione per abilità e statistiche dei figli con Family.',
+      'Vedi le statistiche di SkillQuest per giorno e settimana e, con Premium, per mese e anno. Con Famiglia, i genitori vedono anche quelle dei figli.',
     summary:
-      'SkillQuest rende misurabile il tempo di pratica con statistiche, suddivisioni per abilità, XP, storico sessioni e progresso per periodo.',
+      'SkillQuest rende misurabile il tempo di pratica con statistiche, suddivisioni per abilità, XP e progressi per periodo. Con un account gratuito vedi anche le tue sessioni degli ultimi 30 giorni.',
     cardSummary:
-      'Statistiche per minuti di concentrazione, sessioni, XP, abilità e progresso dei figli con Family.',
+      'Statistiche su minuti di concentrazione, sessioni, XP e abilità e, con il piano Famiglia, sui progressi dei figli.',
     primaryCta: 'Scarica SkillQuest',
     secondaryCta: 'Confronta i piani',
     sections: [
@@ -4096,31 +4096,31 @@ pages.it = {
         body:
           'Le statistiche ti aiutano a individuare schemi nel tempo di pratica e nella concentrazione per abilità, senza presentarli come risultati garantiti.',
         bullets: [
-          'Vedi sessioni e minuti per periodo.',
-          'Confronta abilità e attività.',
+          'Vedi il tempo di pratica e le sessioni per periodo, e il tempo per abilità.',
+          'Con Premium o Famiglia: confronta i periodi, vedi i tuoi record e fissa obiettivi a lungo termine.',
           'Usa XP e livelli come segnali di progresso.',
-          'Controlla sessioni recenti e storico.'
+          'Con un account, rivedi le tue sessioni degli ultimi 30 giorni.'
         ]
       },
       {
         title: 'I giorni attivi mostrano la tua costanza',
         body:
-          'Oltre a tempo e XP, SkillQuest conta i giorni in cui ti sei esercitato per almeno 10 minuti.',
+          'Oltre a tempo e XP, SkillQuest conta i giorni in cui hai fatto pratica per almeno 10 minuti.',
         bullets: [
           'Un giorno saltato non toglie nulla al tuo totale.',
-          'Statistiche per giorno, settimana, mese e anno.',
-          'Tutte le statistiche sono gratuite; Premium aggiunge solo temi extra.'
+          'Statistiche per giorno e settimana gratis, con Premium anche per mese e anno.',
+          'I giorni attivi sono gratis con un account.'
         ]
       },
       {
-        title: 'Rendi visibile il progresso dei figli con Family',
+        title: 'Con il piano Famiglia rendi visibili i progressi dei figli',
         body:
-          'Con Family, i genitori possono rivedere i progressi dei figli e rendere più semplice parlare del tempo di pratica.',
+          'Con il piano Famiglia, i genitori possono rivedere i progressi dei figli e rendere più semplice parlare del tempo di pratica.',
         bullets: [
           'Statistiche dei figli con sessioni, minuti e XP.',
-          'Attività timer per vedere quando inizia la pratica.',
-          'Obiettivi e complimenti rendono il sostegno più concreto.',
-          'Family è un abbonamento separato per famiglie.'
+          'Tempo per abilità e attività recente.',
+          'Obiettivi e incoraggiamenti rendono il sostegno più concreto.',
+          'Famiglia è un abbonamento separato, per un massimo di 6 membri.'
         ]
       }
     ],
@@ -4128,17 +4128,17 @@ pages.it = {
       {
         question: 'Quali statistiche mostra SkillQuest?',
         answer:
-          'SkillQuest mostra sessioni, minuti, XP, progresso per abilità e attività su diversi periodi.'
+          'SkillQuest mostra le tue sessioni, i minuti, la suddivisione per abilità e i progressi per periodo. Vedi anche i tuoi XP e i tuoi livelli.'
       },
       {
         question: 'Posso vedere trend a lungo termine?',
         answer:
-          'Sì. Le statistiche sono per giorno, settimana, mese e anno, e sono gratuite per tutti.'
+          'Sì, con Premium: per mese, per anno o dall’inizio a oggi. Le statistiche per giorno e settimana, fino a 30 giorni fa, sono gratis.'
       },
       {
         question: 'I genitori possono vedere le statistiche dei figli?',
         answer:
-          'Sì. Family include statistiche dei figli per genitori e proprietari nella sezione Famiglia.'
+          'Sì. Il piano Famiglia include le statistiche dei figli per genitori e proprietari nella sezione Famiglia.'
       }
     ]
   },
@@ -4148,9 +4148,9 @@ pages.it = {
     title: 'Un timer Pomodoro su misura per le tue abilità',
     metaTitle: 'Timer Pomodoro | Sessioni di studio e concentrazione | SkillQuest',
     metaDescription:
-      'Timer Pomodoro gratuito per studiare e lavorare con concentrazione. Ogni sprint di 25 minuti ti fa guadagnare XP, salire di livello e crescere nelle tue abilità.',
+      'Timer Pomodoro gratuito per studiare e lavorare con concentrazione. Ogni sprint di 25 minuti conta per gli XP, i livelli e i progressi delle tue abilità.',
     summary:
-      'Il classico ritmo Pomodoro 25/5, integrato in SkillQuest in modo che ogni sprint ti faccia guadagnare XP, livelli e progressi per l\'abilità che stai esercitando.',
+      'Il classico ritmo Pomodoro 25/5, integrato in SkillQuest: ogni sprint conta per gli XP, i livelli e i progressi dell’abilità che stai esercitando.',
     cardSummary:
       'Il classico ritmo Pomodoro 25/5, legato a XP, livelli e progressi nelle abilità.',
     screenshot: '02-focus-timer.png',
@@ -4173,8 +4173,8 @@ pages.it = {
           'Un semplice timer Pomodoro misura soltanto il tempo. SkillQuest collega ogni sprint all’abilità che hai scelto, così la concentrazione si trasforma in un progresso tangibile.',
         bullets: [
           'Guadagna XP dopo ogni sessione Pomodoro completata.',
-          'Guarda le sessioni raggruppate per abilità nelle tue statistiche.',
-          'Accumula giorni attivi esercitandoti con regolarità.',
+          'Guarda il tuo tempo per abilità nelle statistiche.',
+          'Con un account gratuito accumuli anche giorni attivi.',
         ]
       },
       {
@@ -4183,8 +4183,8 @@ pages.it = {
           'Alcune attività richiedono sessioni di concentrazione più lunghe o più flessibili rispetto ai 25 minuti. SkillQuest include altre tecniche a cui puoi passare senza uscire dall\'app.',
         bullets: [
           '"Deep Work" e "52-17" per le sessioni più lunghe.',
-          '"Flowtime" e "Until Time" per durate flessibili.',
-          'Tutte le tecniche di timer sono gratuite.',
+          '"Flowtime" e "Fino all’ora" per durate flessibili.',
+          'Tutte le tecniche sono gratis. Con Premium puoi salvare una serie personalizzata, come 4 × 25 minuti.',
         ]
       },
     ],
@@ -4192,12 +4192,12 @@ pages.it = {
       {
         question: 'Il timer Pomodoro è gratuito su SkillQuest?',
         answer:
-          'Sì. Pomodoro è disponibile nel piano gratuito, insieme agli XP, ai livelli e alle statistiche.'
+          'Sì. Pomodoro è gratis, come gli XP, i livelli e le statistiche per giorno e settimana.'
       },
       {
         question: 'Posso usare il metodo Pomodoro per studiare?',
         answer:
-          'Sì. Molti utenti tengono traccia delle sessioni di studio con Pomodoro, associando ogni sprint a un’abilità legata allo studio.'
+          'Sì. Scegli un’abilità di studio, come matematica, e avvia un timer Pomodoro. Ogni sprint conta per quell’abilità.'
       },
       {
         question: 'Cosa succede quando finisce una sessione Pomodoro?',
@@ -4227,7 +4227,7 @@ pages.it = {
         bullets: [
           'Ogni minuto intero di pratica vale 1 XP, quindi 10 minuti valgono 10 XP.',
           'Le sessioni più brevi della stessa giornata si sommano.',
-          'Ogni giorno conta una volta sola, per quanto tempo tu ti eserciti.'
+          'Ogni giorno conta una volta sola, non importa per quanto tempo ti eserciti.'
         ]
       },
       {
@@ -4243,11 +4243,11 @@ pages.it = {
       {
         title: 'Traguardi che mostrano la pratica regolare',
         body:
-          'Nel corso di settimane e mesi, i giorni attivi mostrano quanto spesso ti sei davvero esercitato, non solo per quanto tempo.',
+          'Nel corso di settimane e mesi, i giorni attivi mostrano quanto spesso hai davvero fatto pratica, non solo per quanto tempo.',
         bullets: [
           'Traguardi a 7, 30 e 100 giorni attivi, e oltre.',
           'Alcuni temi si sbloccano quando raggiungi un certo numero di giorni attivi.',
-          'Sfida i tuoi amici in una Battaglia dei giorni attivi.'
+          'Gli adulti possono sfidare un amico in una Battaglia dei giorni attivi.'
         ]
       }
     ],
@@ -4265,7 +4265,7 @@ pages.it = {
       {
         question: 'I giorni attivi sono gratuiti?',
         answer:
-          'Sì. Giorni attivi, XP, livelli e statistiche fanno parte dell’app gratuita.'
+          'Sì, con un account gratuito. Anche XP, livelli e statistiche per giorno e settimana sono gratis.'
       }
     ]
   },
@@ -4273,7 +4273,7 @@ pages.it = {
     slug: 'friends-challenges',
     eyebrow: 'Amici e sfide',
     title: 'Rendi il progresso un po’ più social',
-    metaTitle: 'Amici e sfide | Resta motivato e migliora le tue abilità | SkillQuest',
+    metaTitle: 'Amici e sfide | Più motivazione per le tue abilità | SkillQuest',
     metaDescription:
       'Aggiungi amici, partecipa alle sfide (Gara XP, Battaglia dei giorni attivi) e condividi i progressi come vuoi, con le impostazioni sulla privacy di SkillQuest.',
     summary:
@@ -4285,12 +4285,12 @@ pages.it = {
     secondaryCta: 'Come funzionano i giorni attivi',
     sections: [
       {
-        title: 'Aggiungi amici per sentirti davvero coinvolto',
+        title: 'Aggiungi amici per non perdere la motivazione',
         body:
-          'Se segui i tuoi progressi da solo, è facile lasciar perdere. Con gli amici su SkillQuest hai la spinta in più che arriva dalle persone che conosci davvero.',
+          'Se segui i tuoi progressi per conto tuo, è facile lasciar perdere. Con gli amici su SkillQuest hai la spinta in più che arriva dalle persone che conosci davvero.',
         bullets: [
           'Invia e accetta richieste di amicizia direttamente dall\'app.',
-          'Visualizza le statistiche dei tuoi amici se entrambi avete attivato la condivisione.',
+          'Vedi le statistiche di un amico quando le condivide.',
           'Un’opzione per la privacy ti permette di gestire la condivisione come vuoi.',
         ]
       },
@@ -4299,18 +4299,18 @@ pages.it = {
         body:
           'Le sfide trasformano l\'allenamento individuale in uno sforzo collettivo, che si tratti di una Gara XP o di una Battaglia dei giorni attivi.',
         bullets: [
-          'Avvia una Gara XP o una Battaglia dei giorni attivi con gli amici.',
+          'Gli amici adulti possono avviare insieme una Gara XP o una Battaglia dei giorni attivi.',
           'Segui i progressi della sfida e le attività recenti insieme ai tuoi amici.',
           'Scopri chi è in testa senza perdere di vista i tuoi progressi.',
         ]
       },
       {
-        title: 'Un feed delle attività che celebra i traguardi raggiunti',
+        title: 'Un feed delle attività per gli amici',
         body:
-          'I traguardi dei giorni attivi possono apparire come post di attività, così i tuoi progressi si notano senza finire su una bacheca pubblica.',
+          'I tuoi amici possono vedere quando completi una sessione o raggiungi un nuovo livello, così i tuoi progressi si notano senza finire su una bacheca pubblica.',
         bullets: [
-          'Post automatici per traguardi come 7, 30 o 100 giorni di attività.',
-          'La condivisione rispetta sempre la tua privacy e le tue impostazioni.',
+          'Le sessioni completate e i nuovi livelli compaiono in automatico.',
+          'Gli adulti possono disattivare la condivisione nelle impostazioni. Per chi ha meno di 18 anni è sempre disattivata.',
           'Pensato per gli amici e i contatti approvati, non per una bacheca pubblica.',
         ]
       },
@@ -4319,17 +4319,17 @@ pages.it = {
       {
         question: 'Devo avere degli amici per usare SkillQuest?',
         answer:
-          'No. Gli amici e le sfide sono funzioni social facoltative che si aggiungono al monitoraggio delle abilità di base.'
+          'No, amici e sfide sono facoltativi e per usarli serve un account. Le sfide sono per adulti. Chi ha meno di 18 anni può aggiungere amici solo con il permesso di un genitore.'
       },
       {
         question: 'Posso decidere cosa vedono i miei amici?',
         answer:
-          'Sì. C\'è un\'opzione di privacy che ti permette di decidere se i tuoi amici possono vedere le tue statistiche e la tua attività.'
+          'Sì. Gli adulti scelgono nelle impostazioni se gli amici possono vedere i loro progressi. Per chi ha meno di 18 anni la condivisione è sempre disattivata.'
       },
       {
         question: 'Che tipo di sfide posso lanciare?',
         answer:
-          'SkillQuest supporta tipi di sfide come la "Gara XP" e la "Battaglia dei giorni attivi", con monitoraggio condiviso dei progressi.'
+          'Una Gara XP (vince chi guadagna più XP) o una Battaglia dei giorni attivi (vince chi ha più giorni attivi). Entrambe sono tra due adulti e durano da 1 a 30 giorni.'
       },
     ]
   },
@@ -4339,7 +4339,7 @@ pages.it = {
     title: 'Un timer per lo studio che non si limita a fare da cronometro',
     metaTitle: 'Timer per lo studio | Sessioni per materia | SkillQuest',
     metaDescription:
-      'Usa SkillQuest come timer per studiare in vista di esami, compiti e ripassi. Tieni traccia del tempo dedicato allo studio per ogni materia con XP, livelli e statistiche.',
+      'Usa SkillQuest come timer per lo studio: esami, compiti e ripassi. Tieni traccia del tempo per ogni materia, con XP, livelli e statistiche.',
     summary:
       'Trasforma le sessioni di studio in progressi tangibili per ogni materia, grazie a timer di concentrazione, XP e statistiche pensate per lo studio ripetuto, non solo per un singolo conto alla rovescia.',
     cardSummary:
@@ -4351,11 +4351,11 @@ pages.it = {
       {
         title: 'Tieni traccia del tempo dedicato allo studio per materia, non solo del totale',
         body:
-          'Considera ogni materia o esame come un’abilità a sé stante, così potrai vedere esattamente come si ripartisce il tempo dedicato allo studio, invece di avere solo un numero complessivo.',
+          'Scegli un’abilità per ogni materia, così potrai vedere esattamente come si ripartisce il tempo dedicato allo studio, invece di avere solo un numero complessivo.',
         bullets: [
-          'Crea un’abilità per materia, corso o esame.',
+          'Scegli un’abilità per materia, come matematica, biologia o storia.',
           'Scegli tra Pomodoro, Deep Work o Flowtime a seconda dell\'attività.',
-          'Visualizza la cronologia delle sessioni e i totali per materia.',
+          'Vedi i totali per materia e, con un account, le tue sessioni degli ultimi 30 giorni.',
         ]
       },
       {
@@ -4374,7 +4374,7 @@ pages.it = {
           'È più facile mantenere le abitudini di studio quando i progressi sono visibili, non solo intuibili.',
         bullets: [
           'I punti XP e i livelli per materia ti permettono di tenere sotto controllo i tuoi progressi.',
-          'I giorni attivi mostrano con quanta regolarità studi.',
+          'Con un account gratuito, i giorni attivi mostrano con quanta regolarità studi.',
           'Le statistiche mostrano a quali materie stai dedicando attenzione e a quali no.',
         ]
       },
@@ -4383,7 +4383,7 @@ pages.it = {
       {
         question: 'Posso tenere traccia del tempo dedicato allo studio per ogni materia?',
         answer:
-          'Sì. Crea un\'abilità per ogni materia o esame, e SkillQuest tiene traccia del tempo, degli XP e delle statistiche separatamente per ciascuna di esse.'
+          'Sì. Scegli un’abilità per ogni materia, come matematica o biologia, e SkillQuest tiene traccia del tempo, degli XP e delle statistiche separatamente per ciascuna di esse.'
       },
       {
         question: 'Qual è il timer migliore per studiare?',
@@ -4435,11 +4435,11 @@ pages.it = {
       {
         title: 'Flowtime per sessioni flessibili e personalizzate',
         body:
-          'Flowtime non ti impone una durata fissa. Lavori finché non senti il bisogno naturale di fare una pausa, e la sessione viene comunque conteggiata.',
+          'Con Flowtime scegli tu per quanto tempo lavorare, da 1 a 120 minuti. La sessione conta come tutte le altre.',
         bullets: [
           'Durata personalizzata, che decidi tu invece di seguire una tecnica fissa.',
           'Ideale per il lavoro creativo, la programmazione o le sessioni di scrittura.',
-          'Le pause intelligenti variano in base a quanto tempo sei rimasto concentrato.',
+          'Le pause intelligenti si adattano alla durata della sessione.',
         ]
       },
     ],
@@ -4467,7 +4467,7 @@ pages.it = {
     title: 'Personalizza SkillQuest per renderla davvero tua',
     metaTitle: 'Temi e personalizzazione | Chiaro, scuro e sbloccabili | SkillQuest',
     metaDescription:
-      'SkillQuest supporta la modalità chiara, scura e quella di sistema, oltre a temi sbloccabili legati ai tuoi progressi, così l\'app avrà proprio l\'aspetto che desideri.',
+      'SkillQuest ha la modalità chiara, scura e di sistema. Con un account gratuito sblocchi altri temi con i tuoi progressi.',
     summary:
       'La modalità chiara, quella scura, la modalità di sistema e una serie di temi sbloccabili ti permettono di personalizzare l\'aspetto e l\'esperienza di SkillQuest proprio come vuoi tu, con alcuni temi legati ai tuoi progressi.',
     cardSummary:
@@ -4493,7 +4493,7 @@ pages.it = {
         bullets: [
           'Sblocca temi aggiuntivi continuando a progredire.',
           'I temi sbloccabili gratuitamente si affiancano alle opzioni del piano Premium.',
-          'I temi si sbloccano raggiungendo livelli e traguardi di giorni attivi.',
+          'Con un account gratuito, i temi si sbloccano quando raggiungi certi livelli e traguardi di giorni attivi.',
         ]
       },
       {
@@ -4516,7 +4516,7 @@ pages.it = {
       {
         question: 'Come faccio a sbloccare altri temi?',
         answer:
-          'Alcuni temi si sbloccano con i tuoi progressi, ad esempio livelli e giorni attivi. Premium aggiunge temi extra.'
+          'Con un account gratuito, alcuni temi si sbloccano con i tuoi progressi, ad esempio livelli e giorni attivi. Premium aggiunge temi extra.'
       },
       {
         question: 'I temi cambiano il funzionamento dell\'app?',
@@ -4533,12 +4533,12 @@ pages.it = {
     metaDescription:
       'La Modalità ospite di SkillQuest ti permette di tracciare le tue abilità, usare i timer di concentrazione e guadagnare XP in locale, prima di creare un account.',
     summary:
-      'La Modalità ospite ti permette di saltare la fase di registrazione. Tieni traccia delle tue abilità, imposta i timer di concentrazione e guadagna XP direttamente sul tuo dispositivo, poi crea un account quando sei pronto.',
+      'La Modalità ospite ti permette di saltare la fase di registrazione. Tieni traccia delle tue abilità, imposta i timer di concentrazione e guadagna XP direttamente sul tuo dispositivo, poi crea un account quando vuoi.',
     cardSummary:
       'Prova le funzioni di monitoraggio delle abilità fondamentali e i timer di concentrazione in locale, prima di creare un account.',
     screenshot: '01-home-progress.png',
     primaryCta: 'Inizia come ospite',
-    secondaryCta: 'Confronta i piani Free, Premium e Family',
+    secondaryCta: 'Confronta i piani Gratis, Premium e Famiglia',
     sections: [
       {
         title: 'Non serve un account per iniziare',
@@ -4553,9 +4553,9 @@ pages.it = {
       {
         title: 'Crea un account quando vuoi',
         body:
-          'La Modalità ospite è un punto di partenza, non un vicolo cieco. Quando sarai pronto per la sincronizzazione, gli amici o le sfide, creando un account potrai portare avanti i tuoi progressi locali.',
+          'La Modalità ospite è un punto di partenza, non un vicolo cieco. Quando ti servono la sincronizzazione, gli amici o le sfide, crea un account. L’app ti chiede poi se vuoi aggiungere i progressi fatti come ospite.',
         bullets: [
-          'Passa a un account completo senza perdere i tuoi progressi locali.',
+          'Scegli tu se portare con te i progressi fatti come ospite.',
           'Sblocca la sincronizzazione tra dispositivi, gli amici e le sfide.',
           'Non c\'è alcuna fretta di decidere prima di aver provato l\'app.',
         ]
@@ -4563,11 +4563,11 @@ pages.it = {
       {
         title: 'Cosa rimane limitato nella Modalità ospite',
         body:
-          'Alcune funzioni sono per loro natura legate all\'account, dato che coinvolgono altre persone o la sincronizzazione tra dispositivi.',
+          'Alcune funzioni richiedono un account, come gli amici, i giorni attivi, i temi extra e la sincronizzazione tra dispositivi.',
         bullets: [
           'Per gli amici e le sfide serve un account.',
-          'Per usare le funzioni Family servono un account e un gruppo Family.',
-          'I progressi salvati solo in locale non vengono sottoposti a backup finché non crei un account.',
+          'Per un gruppo famiglia serve un account. Un timer per tuo figlio e le statistiche complete richiedono anche l’abbonamento Famiglia.',
+          'I progressi fatti come ospite restano solo sul tuo dispositivo finché non li aggiungi a un account.',
         ]
       },
     ],
@@ -4580,12 +4580,12 @@ pages.it = {
       {
         question: 'Cosa succede ai miei progressi se creo un account più avanti?',
         answer:
-          'Se passi dalla Modalità ospite, i tuoi progressi locali verranno trasferiti nel tuo nuovo account.'
+          'L’app ti chiede se vuoi aggiungerli al tuo nuovo account. Rispondi di sì entro 7 giorni dalla registrazione, perché dopo non è più possibile aggiungerli.'
       },
       {
         question: 'Cosa non posso fare in Modalità ospite?',
         answer:
-          'Le funzioni "Amici", "Sfide" e "Family" richiedono un account, poiché prevedono la sincronizzazione con altre persone.'
+          'Per queste cose serve un account: amici, sfide, un gruppo famiglia, giorni attivi, un diario di pratica, un’abilità personale, temi extra e vedere i tuoi progressi su più di un dispositivo.'
       },
     ]
   },

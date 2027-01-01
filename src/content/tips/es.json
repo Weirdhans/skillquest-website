@@ -26,7 +26,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "De ahí surgió SkillQuest. Eliges una habilidad, como leer o tocar un instrumento, pones en marcha un temporizador y, tras cada sesión, ves cómo va mejorando. Ganas puntos por cada minuto que practicas, no por el resultado. Con el modo familiar, como padre o madre, puedes ver el progreso de tu hijo."
+        "body": "De ahí surgió SkillQuest. Eliges una habilidad, como leer o tocar un instrumento, pones en marcha un temporizador y, tras cada sesión, ves cómo crece esa habilidad. Ganas puntos por cada minuto que practicas, no por el resultado. En un grupo familiar gratuito, como padre o madre puedes ver cuánto tiempo ha practicado tu hijo en los últimos 7 días."
       },
       "sections": [
         {
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "title": "6. Leed juntos de vez en cuando",
+          "title": "6. Lee con tu hijo de vez en cuando",
           "paragraphs": [
             "Lee una página cada uno por turnos, o lee tú en voz alta y deja que tu hijo lea el último trozo. Leer juntos se parece menos a hacer los deberes y más a pasar tiempo juntos.",
             "Además, es una forma estupenda de hablar de palabras difíciles sin que parezca una clase."
@@ -95,7 +95,7 @@
         },
         {
           "question": "¿A partir de qué edad puede un niño usar SkillQuest?",
-          "answer": "SkillQuest está pensada para niños y adultos. Los niños usan el temporizador, sus habilidades y su propio progreso; los amigos, las clasificaciones y las compras están desactivadas para ellos. Si tu hijo aún es pequeño, con el modo familiar también puedes poner en marcha el temporizador en tu propio móvil, y el tiempo de práctica se suma al de tu hijo."
+          "answer": "SkillQuest está pensada para niños y adultos. Los niños usan el temporizador, sus habilidades y su propio progreso. Solo pueden añadir amigos con permiso de un padre o una madre, y no pueden comprar nada. Con la suscripción familiar (de pago), puedes poner en marcha el temporizador en tu propio móvil y el tiempo cuenta para tu hijo."
         }
       ]
     },
@@ -112,15 +112,15 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "En SkillQuest eliges una habilidad, como la guitarra o el piano, pones en marcha un temporizador y, tras cada sesión, ves cómo va mejorando. Ganas 1 XP por cada minuto que practicas, así que la app premia el esfuerzo y no el resultado. Puedes ver los niveles y el progreso semanal. Con la función familiar, un padre o una madre puede ver el progreso de su hijo o hija y también puedes poner en marcha el temporizador desde tu propio móvil para que practique. No necesitas la app para practicar, pero te facilita mucho llevar un registro."
+        "body": "En SkillQuest eliges una habilidad, como la guitarra o el piano, pones en marcha un temporizador y, tras cada sesión, ves el progreso. Ganas 1 XP por cada minuto que practicas, así que la app premia el esfuerzo y no el resultado. Puedes ver los niveles y el progreso semanal. Con la suscripción familiar (de pago), puedes ver todas las estadísticas de tu hijo o hija y ponerle en marcha un temporizador desde tu propio móvil. No necesitas la app para practicar, pero te facilita mucho llevar un registro."
       },
       "sections": [
         {
           "title": "1. Empieza con cinco minutos",
           "paragraphs": [
-            "Media hora de práctica es una montaña para un niño. Cinco o diez minutos parecen factibles, y normalmente el juego acaba surgiendo por sí solo.",
-            "Las sesiones cortas que haces cada día funcionan mejor que una sola sesión larga el fin de semana. Tus manos y tu cabeza retienen más si juegas un rato de vez en cuando.",
-            "Acuerda que solo sean cinco minutos. Si tu hijo sigue jugando por su cuenta después de eso, genial. Si no, al menos habrás cumplido lo acordado y mañana será más fácil volver a intentarlo."
+            "Media hora de práctica es una montaña para un niño. Cinco o diez minutos parecen factibles y, normalmente, las ganas de tocar acaban surgiendo solas.",
+            "Las sesiones cortas que haces cada día funcionan mejor que una sola sesión larga el fin de semana. Las manos y la cabeza retienen más si se toca poco rato, pero a menudo.",
+            "Acuerda que solo sean cinco minutos. Si tu hijo sigue tocando por su cuenta después de eso, genial. Si no, al menos habrás cumplido lo acordado y mañana será más fácil volver a intentarlo."
           ]
         },
         {
@@ -159,7 +159,7 @@
           "title": "6. Saber cuándo hay que parar",
           "paragraphs": [
             "Si tu hijo tiene un día realmente malo, deja de practicar sin darle más vueltas. La presión convierte el practicar en algo aburrido, y eso es lo último que quieres.",
-            "Si sigue costándole semanas, habla con el profesorsor. Quizás la pieza sea demasiado difícil, la clase demasiado larga o el instrumento ya no le vaya bien. A veces, lo mejor es tomarse un descanso o cambiar de instrumento.",
+            "Si sigue costándole semanas, habla con el profesor. Quizás la pieza sea demasiado difícil, la clase demasiado larga o el instrumento ya no le vaya bien. A veces, lo mejor es tomarse un descanso o cambiar de instrumento.",
             "Es normal que a un niño le apetezca menos hacer cosas de vez en cuando. En esos casos, fíjate sobre todo en la evolución a largo plazo: si unas semanas más tarde vuelve a estar mejor, solo habrá sido un bajón."
           ]
         }
@@ -175,11 +175,11 @@
         },
         {
           "question": "¿No es una app simplemente más tiempo frente a la pantalla?",
-          "answer": "En SkillQuest, el temporizador sigue corriendo mientras tu hijo juega; nadie tiene que mirar la pantalla. La pantalla solo sirve para poner en marcha el temporizador y ver el resumen después."
+          "answer": "En SkillQuest, el temporizador sigue corriendo mientras tu hijo toca; nadie tiene que mirar la pantalla. La pantalla solo sirve para poner en marcha el temporizador y ver el resumen después."
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "La instalación es gratis y no tiene anuncios. También hay una versión de pago con extras; puedes ver qué incluye dentro de la propia app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -196,7 +196,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "En SkillQuest eliges una habilidad, pones en marcha un temporizador y, tras cada sesión, ves cómo va mejorando. Ganas 1 XP por cada minuto que practicas, así que la app premia el esfuerzo y no el resultado. Puedes ver los niveles y el progreso semanal. Con la función Familia, un padre o una madre puede ver el progreso de su hijo o hija, y también puedes poner en marcha el temporizador desde tu propio móvil para tu hijo o hija. El temporizador sigue corriendo mientras tu hijo o hija practica; nadie tiene que estar mirando la pantalla. SkillQuest está pensada para practicar, como leer o tocar un instrumento. Para los deberes del colegio, la usas sobre todo como temporizador. No necesitas una app para crear una rutina: un temporizador de cocina normal también sirve."
+        "body": "En SkillQuest eliges una habilidad, pones en marcha un temporizador y, tras cada sesión, ves cómo crece el progreso. Ganas 1 XP por cada minuto que practicas, así que la app premia el esfuerzo y no el resultado. Puedes ver los niveles y el progreso semanal. Con la suscripción familiar (de pago), puedes ver todas las estadísticas de tu hijo o hija y ponerle en marcha un temporizador desde tu propio móvil. El temporizador sigue corriendo mientras tu hijo o hija practica; nadie tiene que estar mirando la pantalla. SkillQuest está pensada para practicar, como leer o tocar un instrumento. Para los deberes del colegio, la usas sobre todo como temporizador. No necesitas una app para crear una rutina: un temporizador de cocina normal también sirve."
       },
       "sections": [
         {
@@ -263,7 +263,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "La instalación es gratis y no tiene anuncios. También hay una versión de pago con extras; puedes ver qué incluye en la propia app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -280,7 +280,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "Si acuerdas con tu hijo o hija practicar un poco durante las vacaciones, SkillQuest te permite elegir una habilidad, programar un temporizador con una duración fija y ver el progreso después de cada sesión. El temporizador sigue funcionando mientras tu hijo practica, así que puedes dejar el móvil a un lado. Los días activos se acumulan, aunque no sean consecutivos; un día que no se complete no reinicia el recuento total. SkillQuest sirve para practicar habilidades, no para gestionar los deberes del colegio. No necesitas una app para tu rutina de vacaciones; basta con un temporizador de cocina y un acuerdo con tu hijo."
+        "body": "Si acuerdas con tu hijo o hija practicar un poco durante las vacaciones, SkillQuest te permite elegir una habilidad, programar un temporizador con una duración fija y ver el progreso después de cada sesión. El temporizador sigue funcionando mientras tu hijo practica, así que puedes dejar el móvil a un lado. Con una cuenta gratuita, los días activos se acumulan, aunque no sean consecutivos; un día que no se complete no reinicia el recuento total. SkillQuest sirve para practicar habilidades, no para gestionar los deberes del colegio. No necesitas una app para tu rutina de vacaciones; basta con un temporizador de cocina y un acuerdo con tu hijo."
       },
       "sections": [
         {
@@ -343,7 +343,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. Hay una versión de pago que ofrece funciones adicionales; puedes ver los detalles en la propia app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -360,7 +360,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "Para una nueva afición, como tocar un instrumento, SkillQuest te permite elegir la habilidad y poner en marcha un temporizador con una duración fija. Cada minuto de práctica da 1 XP, así que el tiempo dedicado a intentarlo cuenta incluso mientras la primera melodía aún está tomando forma. Tu hijo puede ver su progreso después de cada sesión, y el temporizador funciona mientras practica sin que nadie tenga que estar mirando la pantalla. Con un plan familiar, puedes seguir su progreso y poner en marcha su temporizador desde tu propio móvil. Es una forma de llevar un registro de la práctica; aunque un calendario de papel y un temporizador de cocina también bastan para crear una rutina."
+        "body": "Para una nueva afición, como tocar un instrumento, SkillQuest te permite elegir la habilidad y poner en marcha un temporizador con una duración fija. Cada minuto de práctica da 1 XP, así que el tiempo dedicado a intentarlo cuenta incluso mientras la primera melodía aún está tomando forma. Tu hijo puede ver su progreso después de cada sesión, y el temporizador funciona mientras practica sin que nadie tenga que estar mirando la pantalla. Con la suscripción familiar (de pago), puedes seguir su progreso y poner en marcha su temporizador desde tu propio móvil. Es una forma de llevar un registro de la práctica; aunque un calendario de papel y un temporizador de cocina también bastan para crear una rutina."
       },
       "sections": [
         {
@@ -421,7 +421,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; la app te muestra todo lo que incluye."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -438,7 +438,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "Para las familias que quieren que la práctica en sí misma cuente, SkillQuest da 1 XP por cada minuto que se practica, sin importar el resultado. Después de elegir una habilidad y usar un temporizador con una duración fija, tu hijo puede ver el progreso después de cada sesión, junto con los niveles y el progreso semanal. El temporizador funciona mientras practica, así que nadie tiene que mirar la pantalla. Estas son formas de hacer visible el tiempo dedicado; sigues decidiendo con tu hijo si ofrecer algo extra. Un calendario de papel también puede servir para eso, y no necesitas una app para crear una rutina."
+        "body": "Para las familias que quieren que la práctica en sí misma cuente, SkillQuest da 1 XP por cada minuto que se practica, sin importar el resultado. Después de elegir una habilidad y usar un temporizador con una duración fija, tu hijo puede ver el progreso después de cada sesión, junto con los niveles y el progreso semanal. El temporizador funciona mientras practica, así que nadie tiene que mirar la pantalla. Estas son formas de hacer visible el tiempo dedicado, y un calendario de papel también sirve para eso. Sigues decidiendo con tu hijo si ofrecer algo extra. Con la suscripción familiar (de pago), también puedes acordar una recompensa en la app, como elegir la cena o una noche de cine. Eso sí, no necesitas una app para crear una rutina."
       },
       "sections": [
         {
@@ -504,7 +504,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; la app te muestra lo que incluye."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -584,7 +584,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; los detalles se muestran en la propia app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -663,7 +663,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; los detalles se muestran en la app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -680,7 +680,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "Para una primera semana más corta, puedes elegir una habilidad en SkillQuest, poner un temporizador con una duración fija y ver el progreso después de cada sesión. El progreso semanal te da algo que repasar con tu hijo cuando acaba la semana. Los días activos se acumulan, aunque no sean consecutivos; un día que no se complete no reinicia el recuento total. SkillQuest sirve para practicar, como leer o tocar un instrumento, más que para gestionar los deberes del colegio. No necesitas una app para recuperar la rutina; basta con un plan en papel y un temporizador de cocina para empezar."
+        "body": "Para una primera semana más corta, puedes elegir una habilidad en SkillQuest, poner un temporizador con una duración fija y ver el progreso después de cada sesión. El progreso semanal te da algo que repasar con tu hijo cuando acaba la semana. Con una cuenta gratuita, los días activos se acumulan, aunque no sean consecutivos; un día que no se complete no reinicia el recuento total. SkillQuest sirve para practicar, como leer o tocar un instrumento, más que para gestionar los deberes del colegio. No necesitas una app para recuperar la rutina; basta con un plan en papel y un temporizador de cocina para empezar."
       },
       "sections": [
         {
@@ -743,7 +743,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; los detalles se muestran en la propia app."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -825,7 +825,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y sin anuncios. La versión de pago ofrece funciones adicionales, y la app te muestra todo lo que incluye."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     },
@@ -842,7 +842,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Cómo te ayuda SkillQuest con esto",
-        "body": "SkillQuest puede ofrecer a tu hijo una forma de empezar a practicar por su cuenta: elegir una habilidad, poner un temporizador con una duración fija y ver el progreso al terminar la sesión. Con un plan familiar, cada niño tiene su propio progreso para que los padres lo sigan. Para los más pequeños, puedes poner en marcha el temporizador desde tu propio móvil mientras se preparan para practicar. Es una herramienta para practicar, no un gestor de deberes, y también se puede crear una rutina con una lista de tareas en papel y un temporizador de cocina."
+        "body": "SkillQuest puede ofrecer a tu hijo una forma de empezar a practicar por su cuenta: elegir una habilidad, poner un temporizador con una duración fija y ver el progreso al terminar la sesión. Con la suscripción familiar (de pago), puedes crear un plan de práctica que tu hijo ve en la app, y también seguir su progreso. Para los más pequeños, con esa suscripción también puedes poner en marcha el temporizador desde tu propio móvil mientras se preparan para practicar. Es una herramienta para practicar, no un gestor de deberes, y también se puede crear una rutina con una lista de tareas en papel y un temporizador de cocina."
       },
       "sections": [
         {
@@ -904,7 +904,7 @@
         },
         {
           "question": "¿Cuánto cuesta SkillQuest?",
-          "answer": "Puedes instalar SkillQuest gratis y no tiene anuncios. La versión de pago ofrece funciones adicionales; la app te muestra lo que incluye."
+          "answer": "Puedes usar SkillQuest gratis y sin anuncios. La suscripción Premium añade estadísticas por mes y año, análisis y un objetivo semanal para cada habilidad. La suscripción familiar da Premium a un máximo de 6 miembros y añade herramientas para padres. La app muestra los precios actuales."
         }
       ]
     }
