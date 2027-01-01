@@ -2,14 +2,20 @@
 
 import {useEffect, useRef, useState} from 'react';
 import Image from 'next/image';
-import {screenshotNames, screenshotPath, type Locale} from '@/lib/marketing';
+import SubscriptionLabel from '@/components/SubscriptionLabel';
+import {
+  screenshotNames,
+  screenshotPath,
+  type Locale,
+  type MarketingCopy
+} from '@/lib/marketing';
 import {usePrefersReducedMotion} from '@/lib/use-prefers-reduced-motion';
 
 // The phone stays pinned while the captions scroll past it, and the screen
 // changes to match the caption you are reading. The captions are the product
 // loop in order (pick a skill, focus, earn XP, review, family, personalise),
-// so the section tells that loop instead of listing it. The images are the
-// set of 29 October 2026: no Rankings tab and no "streaks" in a caption.
+// so the section tells that loop instead of listing it. A screen that needs a
+// subscription says so under its caption.
 //
 // Uses the screenshots that already ship for all six locales. No new assets.
 //
@@ -22,11 +28,13 @@ const STEP_VH = 58;
 export default function ProductScrollTour({
   locale,
   captions,
+  labels,
   heading,
   body
 }: {
   locale: Locale;
   captions: readonly string[];
+  labels: MarketingCopy['product']['subscriptionLabels'];
   heading: string;
   body: string;
 }) {
@@ -94,6 +102,7 @@ export default function ProductScrollTour({
               </div>
               <figcaption className="mt-4 font-display text-subsection theme-title">
                 {captions[i]}
+                <SubscriptionLabel name={name} labels={labels} />
               </figcaption>
             </figure>
           ))}
@@ -129,6 +138,7 @@ export default function ProductScrollTour({
                         style={{fontSize: 'clamp(1.75rem, 2.6vw, 2.5rem)'}}
                       >
                         {caption}
+                        <SubscriptionLabel name={screenshotNames[i]} labels={labels} />
                       </span>
                     </div>
                   </li>

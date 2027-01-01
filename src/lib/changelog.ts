@@ -9,16 +9,28 @@ export type ChangelogEntry = {
 const changelogEntries: Record<Locale, ChangelogEntry[]> = {
   en: [
     {
+      date: '2027-01-01',
+      title: 'App version 1.0.13: reminders, a widget, and a skill of your own',
+      description:
+        'New and free: a practice reminder at the time you choose, a home screen widget and, with an account, a skill of your own. With Premium you can now save your own series of rounds and breaks. With Family you can send an encouragement, agree on a reward, and make a practice schedule.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'App version 1.0.12: long-term goals and a weekly report',
+      description:
+        'New in Premium: long-term goals, insights, a comparison with the period before, a weekly goal for every skill, and five new themes. New in Family: a weekly report for each child.'
+    },
+    {
       date: '2026-11-14',
       title: 'A newsletter instead of a waitlist',
       description:
         'The product updates form is now a newsletter. You confirm with a link in your email, every newsletter has a link to unsubscribe in one click, and we only keep what we need for that.'
     },
     {
-      date: '2026-07-24',
-      title: 'Android Early Access, the easy way',
+      date: '2026-10-30',
+      title: 'SkillQuest is on Google Play',
       description:
-        'The Android download route now explains the three steps clearly: join the Google Group, opt in to the Play test with the same account, and install SkillQuest from Google Play.'
+        'On Android you no longer need a test group. Open SkillQuest on Google Play and tap Install.'
     },
     {
       date: '2026-07-24',
@@ -40,12 +52,24 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: 'New FAQ page',
+      title: 'Answers on the support page',
       description:
-        'Added a searchable FAQ covering pricing, Family, focus timers, and privacy, with structured data so answers can show up directly in Google search results.'
+        'Added answers to common questions about pricing, Family, focus timers, and privacy.'
     }
   ],
   nl: [
+    {
+      date: '2027-01-01',
+      title: 'Appversie 1.0.13: herinneringen, een widget en een eigen vaardigheid',
+      description:
+        'Nieuw en gratis: een oefenherinnering op de tijd die jij kiest, een widget op je beginscherm en, met een account, een eigen vaardigheid. Met Premium bewaar je nu je eigen reeksen van rondes en pauzes. Met Familie stuur je een aanmoediging, spreek je een beloning af en maak je een oefenschema.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'Appversie 1.0.12: langetermijndoelen en een weekrapport',
+      description:
+        'Nieuw in Premium: langetermijndoelen, inzichten, een vergelijking met de periode ervoor, een weekdoel voor elke vaardigheid en vijf nieuwe thema’s. Nieuw in Familie: een weekrapport per kind.'
+    },
     {
       date: '2026-11-14',
       title: 'Een nieuwsbrief in plaats van een wachtlijst',
@@ -53,10 +77,10 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
         'Het formulier voor productupdates is nu een nieuwsbrief. Je bevestigt je inschrijving met een link in je mail, in elke nieuwsbrief kun je je met één klik afmelden, en we bewaren alleen wat daarvoor nodig is.'
     },
     {
-      date: '2026-07-24',
-      title: 'Android Early Access, zonder gedoe',
+      date: '2026-10-30',
+      title: 'SkillQuest staat op Google Play',
       description:
-        'De Android-downloadroute legt de drie stappen nu duidelijk uit: word lid van de Google Group, meld je met hetzelfde account aan voor de Play-test en installeer SkillQuest via Google Play.'
+        'Op Android heb je geen testgroep meer nodig. Open SkillQuest in Google Play en tik op Installeren.'
     },
     {
       date: '2026-07-24',
@@ -78,12 +102,24 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: "Nieuwe FAQ-pagina",
+      title: "Antwoorden op de supportpagina",
       description:
-        'Een doorzoekbare FAQ toegevoegd over prijzen, Family, focus timers en privacy, met gestructureerde data zodat antwoorden direct in Google-zoekresultaten kunnen verschijnen.'
+        'Antwoorden toegevoegd op veelgestelde vragen over prijzen, Familie, focustimers en privacy.'
     }
   ],
   de: [
+    {
+      date: '2027-01-01',
+      title: 'App-Version 1.0.13: Erinnerungen, ein Widget und eine eigene Fähigkeit',
+      description:
+        'Neu und kostenlos: eine Übungserinnerung zu der Zeit, die du wählst, ein Widget für den Startbildschirm und, mit einem Konto, eine eigene Fähigkeit. Mit Premium speicherst du jetzt deine eigenen Serien aus Runden und Pausen. Mit Familie kannst du eine Ermutigung senden, eine Belohnung vereinbaren und einen Übungsplan erstellen.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'App-Version 1.0.12: langfristige Ziele und ein Wochenbericht',
+      description:
+        'Neu in Premium: langfristige Ziele, Einblicke, ein Vergleich mit dem Zeitraum davor, ein Wochenziel für jede Fähigkeit und fünf neue Designs. Neu in Familie: ein Wochenbericht für jedes Kind.'
+    },
     {
       date: '2026-11-14',
       title: 'Ein Newsletter statt einer Warteliste',
@@ -91,10 +127,10 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
         'Das Formular für Produkt-Updates ist jetzt ein Newsletter. Du bestätigst die Anmeldung über einen Link in deiner E-Mail, jeder Newsletter enthält einen Link zum Abmelden mit einem Klick, und wir speichern nur das, was wir dafür benötigen.'
     },
     {
-      date: '2026-07-24',
-      title: 'Android Early Access – ganz einfach',
+      date: '2026-10-30',
+      title: 'SkillQuest gibt es bei Google Play',
       description:
-        'Die Android-Downloadseite erklärt jetzt drei klare Schritte: Google-Gruppe beitreten, mit demselben Konto am Play-Test teilnehmen und SkillQuest über Google Play installieren.'
+        'Auf Android brauchst du keine Testgruppe mehr. Öffne SkillQuest bei Google Play und tippe auf „Installieren“.'
     },
     {
       date: '2026-07-24',
@@ -116,12 +152,24 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: 'Neue FAQ-Seite',
+      title: 'Antworten auf der Support-Seite',
       description:
-        'Wir haben eine durchsuchbare FAQ hinzugefügt, die Themen wie Preise, Family, Fokus-Timer und Datenschutz abdeckt. Sie enthält strukturierte Daten, sodass die Antworten direkt in den Google-Suchergebnissen angezeigt werden können.'
+        'Wir haben Antworten auf häufige Fragen zu Preisen, zum Familienabo, zu Fokus-Timern und zum Datenschutz hinzugefügt.'
     }
   ],
   fr: [
+    {
+      date: '2027-01-01',
+      title: 'Version 1.0.13 de l’app : rappels, widget et compétence personnelle',
+      description:
+        'Nouveau et gratuit : un rappel pour pratiquer à l’heure que tu choisis, un widget pour ton écran d’accueil et, avec un compte, une compétence personnelle. Avec Premium, tu peux maintenant enregistrer tes propres séries de tours et de pauses. Avec Famille, tu peux envoyer un encouragement, convenir d’une récompense et créer un programme d’entraînement.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'Version 1.0.12 de l’app : objectifs à long terme et rapport hebdomadaire',
+      description:
+        'Nouveau dans Premium : des objectifs à long terme, des analyses, une comparaison avec la période précédente, un objectif hebdomadaire pour chaque compétence et cinq nouveaux thèmes. Nouveau dans Famille : un rapport hebdomadaire pour chaque enfant.'
+    },
     {
       date: '2026-11-14',
       title: "Une newsletter plutôt qu'une liste d'attente",
@@ -129,10 +177,10 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
         'Le formulaire des actualités produit est désormais une newsletter. Tu confirmes ton inscription avec un lien reçu par e-mail, chaque newsletter contient un lien pour te désabonner en un clic, et nous ne conservons que ce qui est nécessaire pour cela.'
     },
     {
-      date: '2026-07-24',
-      title: 'Accès anticipé Android, en toute simplicité',
+      date: '2026-10-30',
+      title: 'SkillQuest est sur Google Play',
       description:
-        'La page de téléchargement Android explique maintenant trois étapes simples : rejoindre le groupe Google, accepter le test Play avec le même compte et installer SkillQuest depuis Google Play.'
+        'Sur Android, tu n’as plus besoin d’un groupe de test. Ouvre SkillQuest sur Google Play et appuie sur « Installer ».'
     },
     {
       date: '2026-07-24',
@@ -154,12 +202,24 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: 'Nouvelle page FAQ',
+      title: 'Des réponses sur la page Support',
       description:
-        'On a ajouté une FAQ avec fonction de recherche qui couvre les tarifs, le forfait Family, les minuteurs de concentration et la confidentialité, avec des données structurées pour que les réponses apparaissent directement dans les résultats de recherche Google.'
+        'On a ajouté des réponses aux questions fréquentes sur les tarifs, l’abonnement familial, les minuteurs de concentration et la confidentialité.'
     }
   ],
   es: [
+    {
+      date: '2027-01-01',
+      title: 'Versión 1.0.13 de la app: recordatorios, un widget y una habilidad propia',
+      description:
+        'Nuevo y gratis: un recordatorio de práctica a la hora que elijas, un widget para la pantalla de inicio y, con una cuenta, una habilidad propia. Con Premium ahora puedes guardar tus propias series de rondas y descansos. Con Familia puedes enviar un mensaje de ánimo, acordar una recompensa y crear un plan de práctica.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'Versión 1.0.12 de la app: objetivos a largo plazo y un informe semanal',
+      description:
+        'Nuevo en Premium: objetivos a largo plazo, análisis, una comparación con el periodo anterior, un objetivo semanal para cada habilidad y cinco temas nuevos. Nuevo en Familia: un informe semanal de cada hijo o hija.'
+    },
     {
       date: '2026-11-14',
       title: 'Un boletín informativo en lugar de una lista de espera',
@@ -167,10 +227,10 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
         'El formulario de actualizaciones del producto ahora es un boletín. Lo confirmas con un enlace que te llega por correo electrónico; cada boletín tiene un enlace para darte de baja con un solo clic, y solo guardamos lo necesario para eso.'
     },
     {
-      date: '2026-07-24',
-      title: 'Acceso anticipado de Android, de forma sencilla',
+      date: '2026-10-30',
+      title: 'SkillQuest está en Google Play',
       description:
-        'La página de descarga de Android explica ahora tres pasos sencillos: unirse al grupo de Google, aceptar la prueba de Play con la misma cuenta e instalar SkillQuest desde Google Play.'
+        'En Android ya no necesitas un grupo de prueba. Abre SkillQuest en Google Play y pulsa «Instalar».'
     },
     {
       date: '2026-07-24',
@@ -192,12 +252,24 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: 'Nueva página de preguntas frecuentes',
+      title: 'Respuestas en la página de soporte',
       description:
-        'Hemos añadido una sección de preguntas frecuentes con función de búsqueda que abarca precios, el plan Family, los temporizadores de concentración y la privacidad, con datos estructurados para que las respuestas aparezcan directamente en los resultados de búsqueda de Google.'
+        'Hemos añadido respuestas a preguntas frecuentes sobre los precios, el plan Familia, los temporizadores de concentración y la privacidad.'
     }
   ],
   it: [
+    {
+      date: '2027-01-01',
+      title: 'Versione 1.0.13 dell’app: promemoria, un widget e un’abilità personale',
+      description:
+        'Nuovo e gratis: un promemoria per esercitarti all’ora che scegli tu, un widget per la schermata Home e, con un account, un’abilità personale. Con Premium ora puoi salvare le tue serie di giri e pause. Con Famiglia puoi inviare un incoraggiamento, concordare una ricompensa e creare un programma di pratica.'
+    },
+    {
+      date: '2026-12-25',
+      title: 'Versione 1.0.12 dell’app: obiettivi a lungo termine e un rapporto settimanale',
+      description:
+        'Nuovo in Premium: obiettivi a lungo termine, analisi, un confronto con il periodo precedente, un obiettivo settimanale per ogni abilità e cinque nuovi temi. Nuovo in Famiglia: un rapporto settimanale per ogni figlio.'
+    },
     {
       date: '2026-11-14',
       title: 'Una newsletter invece di una lista d’attesa',
@@ -205,10 +277,10 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
         'Il modulo per gli aggiornamenti sul prodotto ora è una newsletter. Confermi tramite un link nella tua email, ogni newsletter ha un link per disiscriverti con un clic e conserviamo solo i dati necessari a tal fine.'
     },
     {
-      date: '2026-07-24',
-      title: 'Accesso anticipato Android, in modo semplicissimo',
+      date: '2026-10-30',
+      title: 'SkillQuest è su Google Play',
       description:
-        'La pagina di download Android ora spiega tre semplici passaggi: unirsi al gruppo Google, accettare il test Play con lo stesso account e installare SkillQuest da Google Play.'
+        'Su Android non serve più un gruppo di test. Apri SkillQuest su Google Play e tocca «Installa».'
     },
     {
       date: '2026-07-24',
@@ -230,9 +302,9 @@ const changelogEntries: Record<Locale, ChangelogEntry[]> = {
     },
     {
       date: '2026-07-24',
-      title: 'Nuova pagina delle domande frequenti',
+      title: 'Risposte nella pagina di supporto',
       description:
-        'Abbiamo aggiunto una sezione FAQ con funzione di ricerca che tratta prezzi, il piano Family, i timer di concentrazione e la privacy, con dati strutturati in modo che le risposte possano apparire direttamente nei risultati di ricerca di Google.'
+        'Abbiamo aggiunto le risposte alle domande più comuni su prezzi, piano Famiglia, timer di concentrazione e privacy.'
     }
   ]
 };

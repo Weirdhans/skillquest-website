@@ -4,7 +4,7 @@ import {test} from 'node:test';
 import ts from 'typescript';
 
 // The website must say what the app does (checked against the app on
-// 25 November 2026): the app counts active days and has no streaks or streak
+// 1 January 2027): the app counts active days and has no streaks or streak
 // freezes. These tests scan the marketing sources that describe the product.
 // Out of scope on purpose: src/content/terms, the privacy texts in
 // messages/*.json, and blog and tips articles (they may discuss streaks as a
@@ -41,9 +41,16 @@ const streakWords = [
   /\bserien?\b(?! di )/i
 ];
 
+// A "custom series" (Premium, since app 1.0.13) is a saved set of rounds and
+// breaks: eigene Serie, série personnalisée, serie personalizada. Those words
+// are fine; any other "Serie" is still a streak.
+const ownSeries =
+  /(?:eigenen?|propres|propias?|tue|proprie) s[ée]ries?n?\b|\bs[ée]ries? person\w+/gi;
+
 function assertNoStreak(text, label) {
+  const rest = text.replace(ownSeries, '');
   for (const pattern of streakWords) {
-    assert.doesNotMatch(text, pattern, `${label} mentions a streak (${pattern})`);
+    assert.doesNotMatch(rest, pattern, `${label} mentions a streak (${pattern})`);
   }
 }
 
@@ -94,10 +101,10 @@ test('the streaks guide became the active-days guide in every locale', () => {
 });
 
 test('every screenshot comes from the current set and exists in every language', async () => {
-  // The set of 29 October 2026 (the Google Play listing): no Rankings tab, 185
-  // skills, no "streaks" in a caption. The two files below belonged to the old
-  // set and showed the Rankings tab.
-  const retired = ['05-rankings.png', '06-social-family.png'];
+  // The set of 1 January 2027 (the store listings of app 1.0.14): a practice
+  // schedule and the home screen widget are new, the family dashboard is gone,
+  // and no theme text speaks of "consecutive days".
+  const retired = ['05-rankings.png', '06-social-family.png', '06-family-dashboard.png'];
   // Only the current set is on disk: the old per-language folders are gone.
   assert.deepEqual(await readdir(new URL('public/screenshots/', root)), [marketing.SCREENSHOT_SET]);
   const used = new Set(marketing.screenshotNames);
@@ -186,27 +193,63 @@ test('no guide, marketing copy, support text, welcome mail or parents page claim
   }
 });
 
-// Premium locks only extra themes (PremiumFeatures.allFeatures in the app is
-// [premiumThemes]). Timer techniques, your own duration, statistics, XP,
-// levels, active days, friends and challenges are free. The catalog has 185
-// skills.
+// What each plan gives (checked against the app on 1 January 2027, app 1.0.13
+// and 1.0.14; the words are those of the store description). Free is statistics
+// by day and week up to 30 days back. Month, year, comparison, insights,
+// long-term goals, more weekly goals, custom series, more reminders, more own
+// skills and extra themes are Premium. A paid Family gives every member, up to
+// 6, Premium and adds the tools for parents. A family group itself is free.
+const planNames = {
+  en: ['Family', 'Premium', 'Free'],
+  nl: ['Familie', 'Premium', 'Gratis'],
+  de: ['Familie', 'Premium', 'Kostenlos'],
+  fr: ['Famille', 'Premium', 'Gratuit'],
+  es: ['Familia', 'Premium', 'Gratis'],
+  it: ['Famiglia', 'Premium', 'Gratis']
+};
 const themeWord = {nl: /thema/i, en: /theme/i, de: /Design/, fr: /thème/i, es: /tema/i, it: /tem[ai]/i};
+const yearWord = {nl: /jaar/, en: /year/, de: /Jahr/, fr: /année/, es: /año/, it: /anno/};
 
-test('the pricing page names only extra themes under Premium, in every locale', () => {
+test('the pricing page leads with Family and names what each plan gives, in every locale', () => {
   for (const locale of locales) {
     const {plans} = marketing.getMarketingCopy(locale).pricing;
-    assert.deepEqual(plans.map((plan) => plan.name), ['Free', 'Premium', 'Family'], locale);
-    const [free, premium, family] = plans;
-    assert.equal(premium.features.length, 2, `${locale}: extra themes and everything in Free`);
-    assert.match(premium.features[0], themeWord[locale], `${locale}: Premium is extra themes`);
-    assert.match(premium.features[1], /Free/, `${locale}: plus everything in Free`);
-    assert.doesNotMatch(
-      JSON.stringify(premium),
-      /statist|estad[ií]stic|timer|minuteur|temporizador|histor|verlauf|cronolog|unlimited|onbeperkt|unbegrenzt|illimit|ilimitad/i,
-      `${locale}: Premium claims only themes`
-    );
-    assert.ok(free.features.some((f) => f.startsWith('185 ')), `${locale}: 185 skills`);
-    assert.match(family.features.at(-1), /Premium/, `${locale}: Family includes the Premium themes`);
+    assert.deepEqual(plans.map((plan) => plan.name), planNames[locale], locale);
+    assert.deepEqual(plans.map((plan) => plan.highlighted), [true, false, false], `${locale}: Family is the highlighted plan`);
+    const [family, premium, free] = plans.map((plan) => plan.groups.flatMap((group) => group.features));
+    assert.match(family[0], /Premium/, `${locale}: every member gets Premium`);
+    assert.match(plans[0].description, /\b6\b/, `${locale}: up to 6 members`);
+    assert.ok(premium.some((text) => yearWord[locale].test(text)), `${locale}: statistics by month and year are Premium`);
+    assert.ok(premium.some((text) => themeWord[locale].test(text)), `${locale}: extra themes`);
+    assert.match(free[0], /\b180\b/, `${locale}: more than 180 skills`);
+    assert.ok(free.some((text) => /\b30\b/.test(text) && !yearWord[locale].test(text)), `${locale}: free statistics go back 30 days`);
+    assert.equal(plans[2].groups.length, 2, `${locale}: free without and with an account`);
+  }
+});
+
+test('no page still says that Premium is only themes, or names compliments', async () => {
+  // True until app 1.0.10. Compliments became encouragements, rewards and a
+  // practice schedule in 1.0.13.
+  const onlyThemes = /only adds extra themes|voegt alleen extra thema|bringt nur zusätzliche Designs|ajoute (?:seulement|uniquement) des thèmes|solo añade temas|aggiunge solo temi/i;
+  const compliments = /\bcompliment|\bKompliment|\bcomplimenti\b|\bcumplidos?\b/i;
+  for (const locale of locales) {
+    const text = JSON.stringify(features.getFeatureLandingPages(locale)) + JSON.stringify(marketing.getMarketingCopy(locale));
+    assert.doesNotMatch(text, onlyThemes, locale);
+    assert.doesNotMatch(text, compliments, locale);
+    assert.doesNotMatch(text, /\b185\b/, `${locale}: the list grows, say more than 180`);
+  }
+  for (const path of ['src/app/[locale]/support/page.tsx', 'src/lib/parents-page.ts']) {
+    assert.doesNotMatch(await read(path), onlyThemes, path);
+    assert.doesNotMatch(await read(path), compliments, path);
+  }
+});
+
+test('the plans have the name that the app and the stores use, in every locale', async () => {
+  // The paywall says "Familie", "Famille", "Familia" and "Famiglia".
+  for (const locale of locales.filter((item) => item !== 'en')) {
+    const text = JSON.stringify(features.getFeatureLandingPages(locale)) + JSON.stringify(marketing.getMarketingCopy(locale)) +
+      (await read(`src/content/blog/${locale}.json`)) + (await read(`src/content/tips/${locale}.json`));
+    // Google Family Link is a product of Google and keeps its name.
+    assert.doesNotMatch(text, /\bFamily\b(?! Link)/, locale);
   }
 });
 
@@ -223,24 +266,10 @@ test('no guide or pricing text says a timer technique, own duration or statistic
       assert.doesNotMatch(JSON.stringify(page), pattern, `en/${page.slug}`);
     }
   }
-  // Every locale: a text that names Premium must be about themes, or compare
-  // it with Free or Family. "Premium unlocks every timer technique" fails.
-  const strings = (value) =>
-    typeof value === 'string' ? [value] : Object.values(value ?? {}).flatMap(strings);
-  for (const locale of locales) {
-    const texts = [
-      ...features.getFeatureLandingPages(locale).flatMap(strings),
-      ...strings(marketing.getMarketingCopy(locale).pricing),
-      ...strings(marketing.getMarketingCopy(locale).featuresPage)
-    ];
-    for (const text of texts.filter((item) => /Premium/.test(item) && item !== 'Premium')) {
-      assert.match(text, new RegExp(`${themeWord[locale].source}|Family|Free`, 'i'), `${locale}: ${text}`);
-    }
-  }
   for (const locale of locales) {
     const text = JSON.stringify(features.getFeatureLandingPages(locale)) +
       JSON.stringify(marketing.getMarketingCopy(locale));
-    assert.doesNotMatch(text, /\b78\b/, `${locale}: the catalog has 185 skills, not 78`);
+    assert.doesNotMatch(text, /\b78\b/, `${locale}: the catalog has more than 180 skills, not 78`);
   }
 });
 
@@ -331,14 +360,15 @@ test('the support page and the family guide state no minimum age of 13', async (
   }
 });
 
-test('no guide promises custom skills and no blog post says guest progress is lost', async () => {
-  // The app has a fixed list of 185 skills, and offers to add guest progress
-  // to an account that is created later.
-  const custom = /(oder|Oder) erstelle eigene|unterstützt eigene|Erstelle [^.]{0,40}(Skill|Fertigkeit|Fähigkeit)|(Crée|crée) (une compétence|les tiennes)|compétences personnalisées|(Crea|crea) (una habilidad|las tuyas|un.abilità|abilità)|habilidades personalizadas|supporta abilità|(Create|create) a skill|custom skills|(Maak|maak) een (eigen )?skill/;
+test('no guide calls the skill list fixed and no blog post says guest progress is lost', async () => {
+  // Since app 1.0.13 you can add skills of your own, with an account: one for
+  // free, up to 50 with Premium. The app also offers to add guest progress to
+  // an account that is created later.
+  const fixedList = /fixed list|vaste lijst|festen Liste|liste fixe|lista fija|lista fissa|elenco fisso/i;
   const lost = /does not (transfer|move)|verhuist niet mee|gaat niet over|wird nicht (auf|in) ein|ne se transfère pas|n'est pas transférée|no se transfiere|non vengono trasferiti/i;
   for (const locale of locales) {
     for (const page of features.getFeatureLandingPages(locale)) {
-      assert.doesNotMatch(JSON.stringify(page), custom, `${locale}/${page.slug}`);
+      assert.doesNotMatch(JSON.stringify(page), fixedList, `${locale}/${page.slug}`);
     }
     assert.doesNotMatch(await read(`src/content/blog/${locale}.json`), lost, `${locale} blog`);
   }

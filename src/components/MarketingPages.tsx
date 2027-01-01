@@ -4,6 +4,7 @@ import LeadCapture from '@/components/LeadCapture';
 import StoreLinks from '@/components/StoreLinks';
 import {Reveal, Stagger, StaggerItem} from '@/components/Reveal';
 import ProductScrollTour from '@/components/ProductScrollTour';
+import SubscriptionLabel from '@/components/SubscriptionLabel';
 import {Check, CheckCircle} from '@phosphor-icons/react/dist/ssr';
 import {
   ANDROID_STORE_URL,
@@ -67,13 +68,14 @@ function SectionHeader({
 
 function ScreenshotGallery({
   locale,
-  captions,
+  product,
   compact = false
 }: {
   locale: Locale;
-  captions: readonly string[];
+  product: MarketingCopy['product'];
   compact?: boolean;
 }) {
+  const {captions} = product;
   return (
     <div className="flex gap-4 overflow-x-auto pb-3">
       {screenshotNames.map((name, index) => (
@@ -93,6 +95,7 @@ function ScreenshotGallery({
           </div>
           <figcaption className="mt-3 text-center text-sm font-medium theme-muted-strong">
             {captions[index]}
+            <SubscriptionLabel name={name} labels={product.subscriptionLabels} />
           </figcaption>
         </figure>
       ))}
@@ -133,7 +136,7 @@ function FamilySupportSection({locale, copy}: PageProps) {
           <Reveal className="order-2 lg:order-1">
             <div className="mx-auto w-56 overflow-hidden rounded-2xl border border-white/15 shadow-2xl md:w-72">
               <Image
-                src={screenshotPath(locale, '06-family-dashboard.png')}
+                src={screenshotPath(locale, '09-practice-plan.png')}
                 alt={copy.familySupport.imageAlt}
                 width={604}
                 height={1272}
@@ -342,6 +345,7 @@ export function HomeMarketingPage({locale, copy}: PageProps) {
         <ProductScrollTour
           locale={locale}
           captions={copy.product.captions}
+          labels={copy.product.subscriptionLabels}
           heading={copy.product.heading}
           body={copy.product.body}
         />
@@ -565,7 +569,7 @@ export function DownloadMarketingPage({locale, copy}: PageProps) {
           <div className="mt-10">
             <ScreenshotGallery
               locale={locale}
-              captions={copy.product.captions}
+              product={copy.product}
               compact
             />
           </div>
@@ -594,6 +598,84 @@ export function DownloadMarketingPage({locale, copy}: PageProps) {
   );
 }
 
+function PlanCard({
+  plan,
+  cta
+}: {
+  plan: MarketingCopy['pricing']['plans'][number];
+  cta: string;
+}) {
+  return (
+    <article
+      className={`theme-card flex h-full flex-col rounded-2xl p-7 md:p-8 ${
+        plan.highlighted
+          ? 'outline outline-2 outline-primary-600 dark:outline-primary-300 lg:grid lg:grid-cols-[2fr_3fr] lg:gap-12'
+          : ''
+      }`}
+    >
+      <div>
+        {plan.badge && (
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] theme-eyebrow">
+            {plan.badge}
+          </p>
+        )}
+        <h2 className="font-display text-subsection theme-title">{plan.name}</h2>
+        <div className="mt-5">
+          <p className="nums text-4xl theme-title">{plan.price}</p>
+          <p className="mt-1 text-sm font-medium theme-copy">{plan.cadence}</p>
+        </div>
+        <p className="mt-5 leading-relaxed theme-copy">{plan.description}</p>
+        {plan.note && (
+          <p className="mt-3 font-medium leading-relaxed theme-muted-strong">
+            {plan.note}
+          </p>
+        )}
+        {plan.highlighted && (
+          <Link href="/download" className="btn btn-primary mt-8 hidden w-full lg:inline-flex">
+            {cta}
+          </Link>
+        )}
+      </div>
+      <div
+        className={`mt-6 ${plan.highlighted ? 'lg:mt-0' : ''} ${
+          plan.groups.length > 1 ? 'grid gap-7 md:grid-cols-2' : ''
+        }`}
+      >
+        {plan.groups.map((group, i) => (
+          <div key={group.title || i}>
+            {group.title && (
+              <h3 className="mb-4 font-semibold theme-title">{group.title}</h3>
+            )}
+            <ul className="space-y-3">
+              {group.features.map((feature) => (
+                <li key={feature} className="flex gap-3 theme-muted-strong">
+                  <Check
+                    size={18}
+                    weight="bold"
+                    className="mt-1 shrink-0 text-primary-600 dark:text-primary-300"
+                    aria-hidden
+                  />
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      {/* On a wide screen the Family button sits under the price, in the left
+          column. On a phone every card ends with its button. */}
+      <div className={`mt-auto pt-8 ${plan.highlighted ? 'lg:hidden' : ''}`}>
+        <Link
+          href="/download"
+          className={`btn w-full ${plan.highlighted ? 'btn-primary' : 'btn-secondary'}`}
+        >
+          {cta}
+        </Link>
+      </div>
+    </article>
+  );
+}
+
 export function PricingMarketingPage({copy}: PageProps) {
   return (
     <>
@@ -614,51 +696,25 @@ export function PricingMarketingPage({copy}: PageProps) {
 
         {/* Plans stay as bounded cards. This is the one place on the site where
             a box earns its keep: you are comparing discrete options, and the
-            border is what tells you where one option ends. */}
+            border is what tells you where one option ends. Family leads and
+            takes the full width. Premium and Free share the row below; Free is
+            wider, because its list has two parts side by side. */}
         <section className="section-standard">
           <div className="container-custom">
-            <div className="grid gap-6 lg:grid-cols-3">
+            <div className="grid gap-6 lg:grid-cols-5">
               {copy.pricing.plans.map((plan, i) => (
-                <Reveal key={plan.name} delay={i * 0.08}>
-                  <article
-                    className={`flex h-full flex-col rounded-2xl p-7 md:p-8 theme-card ${
-                      'highlighted' in plan && plan.highlighted
-                        ? 'ring-2 ring-phoenix-flame/40'
-                        : ''
-                    }`}
-                  >
-                    <h2 className="font-display text-subsection theme-title">
-                      {plan.name}
-                    </h2>
-                    <div className="mt-5">
-                      <p className="nums text-4xl theme-title">{plan.price}</p>
-                      <p className="mt-1 text-sm font-medium theme-copy">
-                        {plan.cadence}
-                      </p>
-                    </div>
-                    <p className="mt-5 leading-relaxed theme-copy">
-                      {plan.description}
-                    </p>
-                    <ul className="mt-6 space-y-3">
-                      {plan.features.map((feature) => (
-                        <li key={feature} className="flex gap-3 theme-muted-strong">
-                          <Check
-                            size={18}
-                            weight="bold"
-                            className="mt-1 shrink-0 text-primary-600 dark:text-primary-300"
-                            aria-hidden
-                          />
-                          <span>{feature}</span>
-                        </li>
-                      ))}
-                    </ul>
-                    <Link
-                      href="/download"
-                      className="btn btn-primary mt-8 w-full self-end"
-                    >
-                      {copy.nav.download}
-                    </Link>
-                  </article>
+                <Reveal
+                  key={plan.name}
+                  delay={i * 0.08}
+                  className={
+                    plan.highlighted
+                      ? 'lg:col-span-5'
+                      : plan.groups.length > 1
+                        ? 'lg:col-span-3'
+                        : 'lg:col-span-2'
+                  }
+                >
+                  <PlanCard plan={plan} cta={copy.nav.download} />
                 </Reveal>
               ))}
             </div>
@@ -773,7 +829,7 @@ export function FeaturesMarketingPage({locale, copy}: PageProps) {
             <SectionHeader title={copy.product.heading} body={copy.product.body} />
           </Reveal>
           <div className="mt-10">
-            <ScreenshotGallery locale={locale} captions={copy.product.captions} />
+            <ScreenshotGallery locale={locale} product={copy.product} />
           </div>
         </div>
       </section>

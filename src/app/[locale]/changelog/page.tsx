@@ -20,56 +20,56 @@ const copyByLocale: Record<Locale, ChangelogPageCopy> = {
   en: {
     metaTitle: "What's New | SkillQuest Changelog",
     metaDescription:
-      'See what recently changed on skill-quest.app: the Android alpha signup flow, multilingual account emails, spam protection, security, and new pages.',
+      'See what is new in the SkillQuest app and on skill-quest.app, with the newest changes first.',
     eyebrow: "What's new",
     heading: 'Recent changes to SkillQuest',
     subtitle:
-      "A running log of what changed on the website and in the signup flow, so you always know what's new."
+      "What changed in the app and on the website, newest first."
   },
   nl: {
     metaTitle: 'Wat is er nieuw | SkillQuest changelog',
     metaDescription:
-      'Bekijk wat er recent is veranderd op skill-quest.app: de Android alpha-aanmeldflow, meertalige accountmails, spambescherming, beveiliging en nieuwe pagina’s.',
+      'Bekijk wat er nieuw is in de SkillQuest-app en op skill-quest.app, met de nieuwste wijzigingen bovenaan.',
     eyebrow: 'Wat is er nieuw',
     heading: 'Recente wijzigingen aan SkillQuest',
     subtitle:
-      'Een overzicht van wat er is veranderd op de website en in de aanmeldflow, zodat je altijd weet wat er nieuw is.'
+      'Wat er is veranderd in de app en op de website, met het nieuwste bovenaan.'
   },
   de: {
     metaTitle: 'Neuigkeiten | SkillQuest Changelog',
     metaDescription:
-      'Sieh, was sich kürzlich auf skill-quest.app geändert hat: der Android-Alpha-Anmeldeprozess, mehrsprachige Kontomails, Spamschutz, Sicherheit und neue Seiten.',
+      'Sieh dir an, was in der SkillQuest-App und auf skill-quest.app neu ist. Die neuesten Änderungen stehen oben.',
     eyebrow: 'Neuigkeiten',
     heading: 'Aktuelle Änderungen an SkillQuest',
     subtitle:
-      'Ein laufendes Protokoll der Änderungen an der Website und im Anmeldeprozess, damit du immer weißt, was neu ist.'
+      'Was sich in der App und auf der Website geändert hat, das Neueste zuerst.'
   },
   fr: {
     metaTitle: 'Nouveautés | Changelog SkillQuest',
     metaDescription:
-      "Découvre ce qui a changé récemment sur skill-quest.app : le processus d'inscription à l'alpha Android, les e-mails de compte multilingues, la protection anti-spam, la sécurité et les nouvelles pages.",
+      "Découvre les nouveautés de l’app SkillQuest et du site skill-quest.app, avec les changements les plus récents en premier.",
     eyebrow: 'Nouveautés',
     heading: 'Changements récents sur SkillQuest',
     subtitle:
-      "Un journal des changements apportés au site et au processus d'inscription, pour toujours savoir ce qui est nouveau."
+      "Ce qui a changé dans l’app et sur le site, du plus récent au plus ancien."
   },
   es: {
     metaTitle: 'Novedades | Changelog de SkillQuest',
     metaDescription:
-      'Descubre qué ha cambiado recientemente en skill-quest.app: el registro para la alpha de Android, los correos de cuenta multilingües, la protección antispam, la seguridad y las nuevas páginas.',
+      'Descubre las novedades de la app SkillQuest y de skill-quest.app, con los cambios más recientes primero.',
     eyebrow: 'Novedades',
     heading: 'Cambios recientes en SkillQuest',
     subtitle:
-      'Un registro de lo que ha cambiado en el sitio web y en el proceso de registro, para que siempre sepas qué hay de nuevo.'
+      'Lo que ha cambiado en la app y en el sitio web, con lo más reciente primero.'
   },
   it: {
     metaTitle: 'Novità | Changelog di SkillQuest',
     metaDescription:
-      "Scopri cosa è cambiato di recente su skill-quest.app: l'iscrizione all'alpha Android, le email account multilingue, la protezione antispam, la sicurezza e le nuove pagine.",
+      "Scopri le novità dell’app SkillQuest e di skill-quest.app, a partire dalle più recenti.",
     eyebrow: 'Novità',
     heading: 'Modifiche recenti a SkillQuest',
     subtitle:
-      "Un registro di ciò che è cambiato sul sito e nel processo di iscrizione, così sai sempre cosa c'è di nuovo."
+      "Cosa è cambiato nell’app e sul sito, a partire dalle novità più recenti."
   }
 };
 

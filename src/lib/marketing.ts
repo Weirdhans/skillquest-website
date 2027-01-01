@@ -70,24 +70,33 @@ export const PRICES = Object.fromEntries(
   ])
 ) as Record<Locale, Record<keyof typeof PRICE_AMOUNTS, string>>;
 
-// The seven app screens of the Google Play listing (app repo,
-// fastlane/metadata/android/<locale>/images/phoneScreenshots), cut out of the
-// store images: only the app screen, 604x1272, without the brand header, the
-// headline, the phone frame and the status bar. The site draws its own frame
-// and shows the caption as text.
+// The eight app screens of the store listings of app 1.0.14, cut out of the raw
+// phone captures (app repo, store_screenshots/raw/android/phone): only the app
+// screen, 604x1272, without the status bar. The captions are the headlines of
+// the store images. The site draws its own frame and shows the caption as text.
 // The folder is named after the capture round. A new set gets a new folder, so
 // a browser or the image optimizer never serves an old image under a new page.
-export const SCREENSHOT_SET = '2026-10';
+export const SCREENSHOT_SET = '2027-01';
 
 export const screenshotNames = [
   '01-home-progress.png',
   '02-focus-timer.png',
   '03-session-reward.png',
+  '10-home-widget.png',
   '04-statistics.png',
-  '06-family-dashboard.png',
   '08-family-progress.png',
+  '09-practice-plan.png',
   '07-themes-profile.png'
 ] as const;
+
+// Screens that need a subscription carry its name next to the caption.
+export const screenshotSubscriptions: Partial<
+  Record<(typeof screenshotNames)[number], 'family' | 'premium'>
+> = {
+  '04-statistics.png': 'premium',
+  '08-family-progress.png': 'family',
+  '09-practice-plan.png': 'family'
+};
 
 export type ScreenshotName = (typeof screenshotNames)[number];
 
@@ -298,47 +307,52 @@ export const marketingCopy = {
       badge: 'Family subscription',
       heading: 'Give children structure without taking over their progress',
       body:
-        'With the Family plan, parents can see when a child starts focus timers and can start timers for children when it is time to practice. That gives families a shared rhythm: the child knows what to work on, and parents can support the routine without guessing.',
+        'With the Family plan, parents can make a practice schedule, start the timer on their own phone, and see what their child practiced. That gives families a shared rhythm: the child knows what to work on, and parents can support the routine without guessing.',
       items: [
         {
-          title: 'See timer activity',
+          title: 'See what your child practiced',
           body:
-            'Follow when practice sessions are started, so conversations about school, sports, music, or creative work are based on visible effort.'
+            'Look at full statistics and a weekly report, so conversations about school, sports, music, or creative work are based on visible effort.'
         },
         {
-          title: 'Start timers for children',
+          title: 'Start the timer on your own phone',
           body:
-            'Help a child begin a focused session from the family setup, turning practice time into a clear next step.'
+            'Begin a session when it is time to practice. The time counts for your child, not for you.'
         },
         {
           title: 'Work toward a goal',
           body:
-            'XP, levels, and skill progress turn repeated practice into something parents and children can review together.'
+            'Set a goal, agree on a reward, make a practice schedule, and send an encouragement when it goes well.'
         },
         {
-          title: 'Included in Family',
+          title: 'Premium for every member',
           body:
-            `These parent-child tools are part of the Family subscription at ${PRICES.en.familyMonthly}/month or ${PRICES.en.familyYearly}/year.`
+            `Family includes Premium for up to 6 members, you included, for ${PRICES.en.familyMonthly}/month or ${PRICES.en.familyYearly}/year.`
         }
       ],
       note:
-        'Family features require a Family subscription and are designed to create guidance, structure, and shared motivation.',
+        'A family group is free and shows parents how long each child practiced in the last 7 days. The tools above need a Family subscription.',
       cta: 'View Family plan',
-      imageAlt: 'SkillQuest family group screenshot'
+      imageAlt: 'Make a practice schedule together'
     },
     product: {
       heading: 'Real progress, not another vague habit list',
       body:
         'SkillQuest connects timers, skills, XP, active days, stats, friends, challenges, and family features in one focused mobile app.',
       captions: [
-        'Build every skill',
-        'Focus with timers',
-        'Earn XP rewards',
-        'See your progress',
-        'Grow together',
-        'Guide every child’s growth',
-        'Make it yours'
-      ]
+        'Watch your skills grow',
+        'Start with ten minutes',
+        'Every minute counts',
+        'Practice time on your home screen',
+        'Discover your practice rhythm',
+        'Track your child’s progress',
+        'Make a practice schedule together',
+        'Choose a style that suits you'
+      ],
+      subscriptionLabels: {
+        family: 'Family subscription',
+        premium: 'With Premium'
+      }
     },
     benefits: {
       heading: 'What users come back for',
@@ -351,17 +365,17 @@ export const marketingCopy = {
         {
           title: 'XP, levels, and active days',
           body:
-            'Make progress visible after every session with rewards that reinforce consistency.'
+            'XP and levels grow with every full minute of practice. Active days come with a free account.'
         },
         {
           title: 'Statistics by skill',
           body:
-            'Review time, sessions, and growth by day, week, month, and year.'
+            'See your time by day and week for free. Month and year come with Premium.'
         },
         {
           title: 'Social and family motivation',
           body:
-            'Use friends, challenges, and family tools when accountability helps.'
+            'Add friends or practice as a family. Adults can also challenge each other.'
         },
         {
           title: 'Themes and personalization',
@@ -378,7 +392,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Simple subscription choices',
       body:
-        `Premium is ${PRICES.en.premiumMonthly}/month or ${PRICES.en.premiumYearly}/year. Family is ${PRICES.en.familyMonthly}/month or ${PRICES.en.familyYearly}/year.`,
+        `Family adds tools for parents and Premium for up to 6 members, for ${PRICES.en.familyMonthly}/month or ${PRICES.en.familyYearly}/year. Premium adds full statistics, insights, more goals, and extra themes, for ${PRICES.en.premiumMonthly}/month or ${PRICES.en.premiumYearly}/year.`,
       cta: 'See plans'
     },
     trust: {
@@ -458,67 +472,112 @@ export const marketingCopy = {
         'iOS and Android users can install now.'
     },
     pricing: {
-      metaTitle: 'SkillQuest Pricing | Premium and Family Plans',
+      metaTitle: 'SkillQuest Pricing | Family and Premium',
       metaDescription:
-        `Compare Free, Premium, and Family pricing for SkillQuest. Premium is ${PRICES.en.premiumMonthly}/month or ${PRICES.en.premiumYearly}/year. Family is ${PRICES.en.familyMonthly}/month or ${PRICES.en.familyYearly}/year.`,
+        `Family: help your child practice, with Premium for up to 6 members, for ${PRICES.en.familyMonthly}/month. Premium for yourself: ${PRICES.en.premiumMonthly}/month. Start for free.`,
       title: 'SkillQuest pricing',
       subtitle:
-        'Start free. Premium adds extra themes; Family adds tools for parents.',
-      billingNote: 'Subscriptions are managed through the App Store or Google Play.',
+        'Start for free, without an account. Choose Family to help your child practice, or Premium for yourself.',
+      billingNote:
+        'Subscriptions are managed through the App Store or Google Play. The store shows the price for your country.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.en.free,
-          cadence: 'Start immediately',
+          name: 'Family',
+          badge: 'Best for families',
+          price: `${PRICES.en.familyMonthly}/month`,
+          cadence: `${PRICES.en.familyYearly}/year`,
           description:
-            'Everything you need to practice and see your progress. You can start without an account.',
-          features: [
-            'All focus timer techniques',
-            '185 skills',
-            'XP and levels',
-            'Statistics',
-            'Active days',
-            'Friends and challenges',
-            'Guest Mode'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.en.premiumMonthly}/month`,
-          cadence: `${PRICES.en.premiumYearly}/year`,
-          description:
-            'For users who want extra themes. Everything else in SkillQuest is free.',
-          features: [
-            'Extra themes',
-            'Everything in Free'
+            'For parents who want to help their child practice. For up to 6 members.',
+          note: 'For two people, Family already costs less than two Premium subscriptions.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium for every family member',
+                'Start the timer on your own phone, and the time counts for your child',
+                'See your child’s full statistics and a weekly report',
+                'Set goals for your child',
+                'Send an encouragement, agree on a reward and make a practice schedule',
+                'Get a message after your child has practiced for 5 minutes or more, if you switch it on'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.en.familyMonthly}/month`,
-          cadence: `${PRICES.en.familyYearly}/year`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.en.premiumMonthly}/month`,
+          cadence: `${PRICES.en.premiumYearly}/year`,
           description:
-            'For parents who want to guide practice at home: family management, timers for children, child statistics, goals, and compliments, plus the Premium themes.',
-          features: [
-            'Family management',
-            'Start timers for children',
-            'See child statistics, with permission',
-            'Goals and compliments',
-            'Premium themes for the household'
-          ]
+            'For yourself: look further back, set more goals and save your own series.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Everything in Free',
+                'Statistics by month and year, compared with the period before',
+                'Insights: your practice calendar, your records and when you practice most',
+                'A weekly goal for every skill you practice, and long-term goals such as 100 hours of piano',
+                'Custom series: save your own rounds and breaks, such as 4 × 25 minutes',
+                'More reminders, more skills of your own and extra themes'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Free',
+          badge: '',
+          price: PRICES.en.free,
+          cadence: 'Start immediately',
+          description:
+            'Everything you need to practice and see your progress. You can start without an account.',
+          note: '',
+          groups: [
+            {
+              title: 'Without an account',
+              features: [
+                'More than 180 skills and six timer techniques, including Pomodoro and Deep Work',
+                'XP and levels',
+                'Your statistics by day and week, up to 30 days back',
+                'A weekly goal for one skill',
+                'A practice reminder at the time you choose',
+                'A home screen widget with today’s minutes and a button that opens your timer'
+              ]
+            },
+            {
+              title: 'With a free account',
+              features: [
+                'Your progress on more than one device',
+                'A practice log: a list of your sessions from the last 30 days',
+                'Active days: a day with 10 minutes of practice counts, and your total never resets',
+                'One skill of your own, with its own name and icon',
+                'Themes and timer styles to unlock',
+                'Friends (for a child only with a parent’s permission), and challenges for adults',
+                'A family group where parents can see how long each child practiced in the last 7 days'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: 'Can I start without paying?',
           answer:
-            'Yes. Timers, skills, XP, levels, statistics, active days, friends, and challenges are free. With Guest Mode you can start without an account.'
+            'Yes. Timers, skills, XP, levels, and statistics by day and week (up to 30 days back) are free, even without an account. With a free account you also get active days, friends (for a child only with a parent’s permission), and challenges for adults.'
         },
         {
-          question: 'What are the final subscription prices?',
+          question: 'How much does a subscription cost?',
           answer:
-            `Premium is ${PRICES.en.premiumMonthly} per month or ${PRICES.en.premiumYearly} per year. Family is ${PRICES.en.familyMonthly} per month or ${PRICES.en.familyYearly} per year.`
+            `Family is ${PRICES.en.familyMonthly} per month or ${PRICES.en.familyYearly} per year. Premium is ${PRICES.en.premiumMonthly} per month or ${PRICES.en.premiumYearly} per year. The store shows the price for your country.`
+        },
+        {
+          question: 'What is the difference between Premium and Family?',
+          answer:
+            'Premium is for one person. Family is for up to 6 members: everyone gets Premium, and parents get extra tools to help their child practice.'
         },
         {
           question: 'How do I cancel?',
@@ -543,22 +602,22 @@ export const marketingCopy = {
         {
           title: 'Focus timers',
           body:
-            'Use timer techniques like Pomodoro, Deep Work, Flowtime, 52-17, custom sessions, and EMOM where supported by the app.'
+            'Use Pomodoro, 52-17, Deep Work, Flowtime, Until Time, or EMOM. All six are free. With Premium you can also save your own series of rounds and breaks.'
         },
         {
           title: 'Progress you can inspect',
           body:
-            'XP, levels, active days, session history, and charts show what you actually practiced.'
+            'XP, levels, and charts show what you actually practiced. A free account adds active days and your sessions of the last 30 days. Day and week charts are free. Month and year come with Premium.'
         },
         {
           title: 'Motivation with boundaries',
           body:
-            'Friends, challenges, and Family tools add accountability without replacing the real work.'
+            'Friends and Family tools help you keep going. Challenges are for adults, and a child has friends only when a parent allows it.'
         },
         {
           title: 'Parent-guided practice',
           body:
-            'With Family, parents can see when children start timers, start timers for them, and help turn practice into a clear goal.'
+            'With Family, parents can start a timer for a child, see full statistics, agree on goals and rewards, and make a practice schedule. Every member gets Premium.'
         }
       ]
     }
@@ -566,9 +625,9 @@ export const marketingCopy = {
   nl: {
     localeName: localeNames.nl,
     meta: {
-      title: 'SkillQuest | Bouw vaardigheden met focus timers, XP en familie-tools',
+      title: 'SkillQuest | Bouw vaardigheden op met focustimers, XP en familie-tools',
       description:
-        'SkillQuest helpt gebruikers en gezinnen vaardigheden op te bouwen met focus timers, XP, statistieken, vrienden, challenges en privacygerichte synchronisatie.'
+        'SkillQuest helpt gebruikers en families vaardigheden op te bouwen met focustimers, XP, statistieken, vrienden, uitdagingen en privacygerichte sync.'
     },
     nav: {
       features: 'Functies',
@@ -581,19 +640,19 @@ export const marketingCopy = {
       eyebrow: 'Live in de App Store en op Google Play.',
       title: 'Elke minuut focus telt mee voor een vaardigheid',
       subtitle:
-        'Een skill tracker met ingebouwde focus timers. Verdien XP, verzamel actieve dagen en zie precies waar je oefentijd heen gaat.',
+        'Een skill tracker met ingebouwde focustimers. Verdien XP, verzamel actieve dagen en zie precies waar je oefentijd heen gaat.',
       primaryCta: 'Download in de App Store',
       secondaryCta: 'Download voor Android',
       tertiaryCta: 'Vergelijk prijzen',
       trust: ['Gratis starten', 'Geen advertenties', 'Privacygerichte sync']
     },
     audiences: {
-      heading: 'Een skill tracker voor persoonlijke groei en begeleide gezinspraktijk',
+      heading: 'Eén skill tracker voor persoonlijke groei en begeleid oefenen in je familie',
       items: [
         {
           title: 'Voor persoonlijke groei',
           body:
-            'Track studie, training, creatief werk, lezen, programmeren, muziek oefenen en elke gewoonte die je wilt versterken.'
+            'Houd je tijd bij voor studie, training, creatief werk, lezen, programmeren, muziek en elke gewoonte die je wilt versterken.'
         },
         {
           title: 'Voor ouders',
@@ -603,81 +662,86 @@ export const marketingCopy = {
       ]
     },
     familySupport: {
-      badge: 'Family abonnement',
+      badge: 'Familieabonnement',
       heading: 'Geef kinderen structuur zonder hun voortgang over te nemen',
       body:
-        'Met het Family abonnement kunnen ouders zien wanneer een kind focus timers start en zelf timers starten voor kinderen wanneer het tijd is om te oefenen. Zo krijgt het gezin een gedeeld ritme: het kind weet waar het aan werkt en ouders kunnen de routine ondersteunen zonder te hoeven gokken.',
+        'Met het familieabonnement kunnen ouders een oefenschema maken, de timer op hun eigen telefoon starten en zien wat hun kind heeft geoefend. Zo krijgt de familie een gedeeld ritme: het kind weet waar het aan werkt en ouders kunnen de routine ondersteunen zonder te hoeven gokken.',
       items: [
         {
-          title: 'Bekijk timeractiviteit',
+          title: 'Zie wat je kind heeft geoefend',
           body:
-            'Zie wanneer oefensessies worden gestart, zodat gesprekken over school, sport, muziek of creatief werk gebaseerd zijn op zichtbare inzet.'
+            'Bekijk de volledige statistieken en een weekrapport, zodat gesprekken over school, sport, muziek of creatief werk gebaseerd zijn op zichtbare inzet.'
         },
         {
-          title: 'Start timers voor kinderen',
+          title: 'Start de timer op je eigen telefoon',
           body:
-            'Help een kind een gefocuste sessie beginnen vanuit de familieomgeving, zodat oefentijd een duidelijke volgende stap wordt.'
+            'Begin een sessie als het tijd is om te oefenen. De tijd telt voor je kind, niet voor jou.'
         },
         {
           title: 'Werk naar een doel',
           body:
-            'XP, levels en skillvoortgang maken herhaald oefenen zichtbaar voor ouder en kind.'
+            'Stel een doel in, spreek een beloning af, maak een oefenschema en stuur een aanmoediging als het goed gaat.'
         },
         {
-          title: 'Onderdeel van Family',
+          title: 'Premium voor elk familielid',
           body:
-            `Deze ouder-kind functies horen bij het Family abonnement van ${PRICES.nl.familyMonthly}/maand of ${PRICES.nl.familyYearly}/jaar.`
+            `Met Familie krijgen maximaal 6 leden Premium, jijzelf meegerekend, voor ${PRICES.nl.familyMonthly}/maand of ${PRICES.nl.familyYearly}/jaar.`
         }
       ],
       note:
-        'Familiefuncties vereisen een Family abonnement en zijn bedoeld voor houvast, structuur en gedeelde motivatie.',
-      cta: 'Bekijk Family',
-      imageAlt: 'Screenshot van de familiegroep in SkillQuest'
+        'Een familiegroep is gratis en laat ouders zien hoe lang elk kind de afgelopen 7 dagen heeft geoefend. Voor de functies hierboven heb je een familieabonnement nodig.',
+      cta: 'Bekijk Familie',
+      imageAlt: 'Maak samen een oefenschema'
     },
     product: {
       heading: 'Echte voortgang, geen vage gewoontelijst',
       body:
-        'SkillQuest combineert timers, skills, XP, actieve dagen, statistieken, vrienden, challenges en familie-tools in één gerichte mobiele app.',
+        'SkillQuest combineert timers, vaardigheden, XP, actieve dagen, statistieken, vrienden, uitdagingen en familie-tools in één overzichtelijke mobiele app.',
       captions: [
-        'Bouw elke skill',
-        'Focus met timers',
-        'Verdien XP-beloningen',
-        'Bekijk je voortgang',
-        'Groei samen',
-        'Begeleid de groei van elk kind',
-        'Maak het persoonlijk'
-      ]
+        'Zie je vaardigheden groeien',
+        'Begin met tien minuten',
+        'Elke minuut telt mee',
+        'Je oefentijd op je beginscherm',
+        'Ontdek je oefenritme',
+        'Volg de groei van je kind',
+        'Maak samen een oefenschema',
+        'Kies een stijl die bij je past'
+      ],
+      subscriptionLabels: {
+        family: 'Familieabonnement',
+        premium: 'Met Premium'
+      }
     },
     benefits: {
       heading: 'Waarom gebruikers terugkomen',
       items: [
         {
-          title: 'Focus timers per skill',
+          title: 'Focustimers per vaardigheid',
           body:
             'Start een sessie voor de vaardigheid waaraan je werkt en koppel inzet aan echte voortgang.'
         },
         {
           title: 'XP, levels en actieve dagen',
           body:
-            'Maak voortgang zichtbaar na elke sessie met beloningen die consistentie versterken.'
+            'Je XP en levels groeien met elke volle minuut die je oefent. Met een gratis account verzamel je ook actieve dagen.'
         },
         {
-          title: 'Statistieken per skill',
+          title: 'Statistieken per vaardigheid',
           body:
-            'Bekijk tijd, sessies en groei per dag, week, maand en jaar.'
+            'Bekijk gratis je tijd per dag en week. Per maand en jaar kan dat met Premium.'
         },
         {
-          title: 'Sociale en familie-motivatie',
+          title: 'Motivatie van vrienden en familie',
           body:
-            'Gebruik vrienden, challenges en familie-tools wanneer accountability helpt.'
+            'Voeg vrienden toe of oefen samen met je familie. Volwassenen kunnen elkaar ook uitdagen.'
         },
         {
           title: 'Thema’s en personalisatie',
           body:
-            'Pas de ervaring aan terwijl de kernflow simpel en herhaalbaar blijft.'
+            'Pas de app aan je smaak aan, terwijl oefenen net zo eenvoudig blijft.'
         },
         {
-          title: 'Guest Mode',
+          title: 'Gastmodus',
           body:
             'Probeer de app direct voordat je een account maakt of voortgang synchroniseert.'
         }
@@ -686,7 +750,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Eenvoudige abonnementen',
       body:
-        `Premium is ${PRICES.nl.premiumMonthly}/maand of ${PRICES.nl.premiumYearly}/jaar. Family is ${PRICES.nl.familyMonthly}/maand of ${PRICES.nl.familyYearly}/jaar.`,
+        `Familie geeft ouders extra hulpmiddelen en maximaal 6 leden Premium, voor ${PRICES.nl.familyMonthly}/maand of ${PRICES.nl.familyYearly}/jaar. Premium geeft je volledige statistieken, inzichten, meer doelen en extra thema’s, voor ${PRICES.nl.premiumMonthly}/maand of ${PRICES.nl.premiumYearly}/jaar.`,
       cta: 'Bekijk plannen'
     },
     trust: {
@@ -716,7 +780,7 @@ export const marketingCopy = {
       privacyLink: 'Zo gaan we om met je gegevens'
     },
     finalCta: {
-      heading: 'Begin met de skills die je steeds wilt oefenen',
+      heading: 'Begin met de vaardigheden die je al zo lang wilt oefenen',
       body:
         'Download SkillQuest in de App Store of op Google Play.',
       primary: 'Download in de App Store',
@@ -724,7 +788,7 @@ export const marketingCopy = {
     },
     footer: {
       description:
-        'SkillQuest helpt mensen en gezinnen om gefocuste oefentijd om te zetten in zichtbare skillgroei.',
+        'SkillQuest helpt mensen en families om gefocuste oefentijd om te zetten in zichtbare groei van hun vaardigheden.',
       product: 'Product',
       resources: 'Bronnen',
       legal: 'Juridisch',
@@ -749,7 +813,7 @@ export const marketingCopy = {
       iosTitle: 'iPhone en iPad',
       iosStatus: 'Nu beschikbaar in de App Store',
       iosBody:
-        'Download de live iOS-release en start met skills, timers, XP, statistieken, vrienden en familie-tools.',
+        'Download de app voor iPhone en iPad en begin met vaardigheden, timers, XP, statistieken, vrienden en familie-tools.',
       iosCta: 'Open App Store',
       androidTitle: 'Android',
       androidStatus: 'Nu beschikbaar op Google Play',
@@ -760,73 +824,118 @@ export const marketingCopy = {
       qrAndroid: 'Zit je achter de computer? Scan dan met je Android-telefoon om deze pagina daar te openen.',
       screenshotsHeading: 'Bekijk de app voordat je installeert',
       screenshotsBody:
-        'Deze screenshots komen uit de echte SkillQuest app met schone demodata.',
+        'Deze screenshots komen uit de echte SkillQuest-app met schone demodata.',
       finalHeading: 'Kies je platform',
       finalBody:
         'iOS- en Android-gebruikers kunnen nu installeren.'
     },
     pricing: {
-      metaTitle: 'SkillQuest Prijzen | Premium en Family',
+      metaTitle: 'Prijzen van SkillQuest | Familie en Premium',
       metaDescription:
-        `Vergelijk Free, Premium en Family voor SkillQuest. Premium is ${PRICES.nl.premiumMonthly}/maand of ${PRICES.nl.premiumYearly}/jaar. Family is ${PRICES.nl.familyMonthly}/maand of ${PRICES.nl.familyYearly}/jaar.`,
-      title: 'SkillQuest prijzen',
+        `Familie: help je kind met oefenen, met Premium voor maximaal 6 leden, voor ${PRICES.nl.familyMonthly} per maand. Premium voor jezelf: ${PRICES.nl.premiumMonthly} per maand. Begin gratis.`,
+      title: 'Prijzen van SkillQuest',
       subtitle:
-        'Start gratis. Premium voegt extra thema’s toe; Family voegt hulpmiddelen voor ouders toe.',
-      billingNote: 'Abonnementen worden beheerd via de App Store of Google Play.',
+        'Begin gratis, zonder account. Kies Familie om je kind te helpen oefenen, of Premium voor jezelf.',
+      billingNote:
+        'Abonnementen worden beheerd via de App Store of Google Play. De winkel toont de prijs voor jouw land.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.nl.free,
-          cadence: 'Direct starten',
+          name: 'Familie',
+          badge: 'Beste keuze voor families',
+          price: `${PRICES.nl.familyMonthly}/maand`,
+          cadence: `${PRICES.nl.familyYearly}/jaar`,
           description:
-            'Alles wat je nodig hebt om te oefenen en je voortgang te zien. Je kunt beginnen zonder account.',
-          features: [
-            'Alle focustimertechnieken',
-            '185 vaardigheden',
-            'XP en levels',
-            'Statistieken',
-            'Actieve dagen',
-            'Vrienden en uitdagingen',
-            'Guest Mode'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.nl.premiumMonthly}/maand`,
-          cadence: `${PRICES.nl.premiumYearly}/jaar`,
-          description:
-            'Voor gebruikers die extra thema’s willen. Al het andere in SkillQuest is gratis.',
-          features: [
-            'Extra thema’s',
-            'Alles uit Free'
+            'Voor ouders die hun kind willen helpen oefenen. Voor maximaal 6 leden.',
+          note: 'Voor twee personen is Familie al goedkoper dan twee keer Premium.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium voor elk familielid',
+                'Start de timer op je eigen telefoon en de tijd telt voor je kind',
+                'Bekijk de volledige statistieken van je kind en een weekrapport',
+                'Stel doelen in voor je kind',
+                'Stuur een aanmoediging, spreek een beloning af en maak een oefenschema',
+                'Ontvang een bericht nadat je kind 5 minuten of langer heeft geoefend, als je dat aanzet'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.nl.familyMonthly}/maand`,
-          cadence: `${PRICES.nl.familyYearly}/jaar`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.nl.premiumMonthly}/maand`,
+          cadence: `${PRICES.nl.premiumYearly}/jaar`,
           description:
-            'Voor ouders die het oefenen thuis willen begeleiden: gezinsbeheer, timers voor kinderen, kindstatistieken, doelen en complimenten, plus de Premium-thema’s.',
-          features: [
-            'Familiebeheer',
-            'Start timers voor kinderen',
-            'Bekijk statistieken van kinderen, met toestemming',
-            'Doelen en complimenten',
-            'Premium-thema’s voor het huishouden'
-          ]
+            'Voor jezelf: kijk verder terug, stel meer doelen en bewaar je eigen reeksen.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Alles wat gratis is',
+                'Statistieken per maand en jaar, vergeleken met de periode ervoor',
+                'Inzichten: je oefenkalender, je records en wanneer je het meest oefent',
+                'Een weekdoel voor elke vaardigheid die je oefent, en langetermijndoelen zoals 100 uur piano',
+                'Eigen reeks: bewaar je eigen rondes en pauzes, zoals 4 × 25 minuten',
+                'Meer herinneringen, meer eigen vaardigheden en extra thema’s'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Gratis',
+          badge: '',
+          price: PRICES.nl.free,
+          cadence: 'Direct starten',
+          description:
+            'Alles wat je nodig hebt om te oefenen en je voortgang te zien. Je kunt beginnen zonder account.',
+          note: '',
+          groups: [
+            {
+              title: 'Zonder account',
+              features: [
+                'Meer dan 180 vaardigheden en zes timertechnieken, waaronder Pomodoro en Deep Work',
+                'XP en levels',
+                'Je statistieken per dag en per week, tot 30 dagen terug',
+                'Een weekdoel voor één vaardigheid',
+                'Een oefenherinnering op de tijd die jij kiest',
+                'Een widget op je beginscherm met de minuten van vandaag en een knop die je timer opent'
+              ]
+            },
+            {
+              title: 'Met een gratis account',
+              features: [
+                'Je voortgang op meer dan één apparaat',
+                'Een oefenlogboek: een lijst met je sessies van de laatste 30 dagen',
+                'Actieve dagen: een dag met 10 minuten oefenen telt mee en je totaal wordt nooit gereset',
+                'Eén eigen vaardigheid, met een eigen naam en icoon',
+                'Thema’s en timerstijlen om te ontgrendelen',
+                'Vrienden (voor een kind alleen met toestemming van een ouder) en uitdagingen voor volwassenen',
+                'Een familiegroep waarin ouders zien hoe lang elk kind de afgelopen 7 dagen heeft geoefend'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: 'Kan ik gratis starten?',
           answer:
-            'Ja. Timers, vaardigheden, XP, levels, statistieken, actieve dagen, vrienden en uitdagingen zijn gratis. Met Guest Mode begin je zonder account.'
+            'Ja. Timers, vaardigheden, XP, levels en statistieken per dag en week (tot 30 dagen terug) zijn gratis, ook zonder account. Met een gratis account krijg je ook actieve dagen, vrienden (voor een kind alleen met toestemming van een ouder) en uitdagingen voor volwassenen.'
         },
         {
-          question: 'Wat zijn de definitieve abonnementstarieven?',
+          question: 'Hoeveel kost een abonnement?',
           answer:
-            `Premium is ${PRICES.nl.premiumMonthly} per maand of ${PRICES.nl.premiumYearly} per jaar. Family is ${PRICES.nl.familyMonthly} per maand of ${PRICES.nl.familyYearly} per jaar.`
+            `Familie kost ${PRICES.nl.familyMonthly} per maand of ${PRICES.nl.familyYearly} per jaar. Premium kost ${PRICES.nl.premiumMonthly} per maand of ${PRICES.nl.premiumYearly} per jaar. De winkel toont de prijs voor jouw land.`
+        },
+        {
+          question: 'Wat is het verschil tussen Premium en Familie?',
+          answer:
+            'Premium is voor één persoon. Familie is voor maximaal 6 leden: iedereen krijgt Premium, en ouders krijgen extra functies om hun kind te helpen oefenen.'
         },
         {
           question: 'Hoe annuleer ik?',
@@ -836,37 +945,37 @@ export const marketingCopy = {
       ]
     },
     featuresPage: {
-      metaTitle: 'SkillQuest Functies | Focus timers, XP, statistieken, vrienden, familie',
+      metaTitle: 'SkillQuest-functies | Focustimers, XP, statistieken, vrienden, familie',
       metaDescription:
-        'Ontdek SkillQuest functies voor skill tracking, focus timers, XP, levels, statistieken, vrienden, challenges, familie-tools, Guest Mode en privacygerichte sync.',
+        'Ontdek de functies van SkillQuest: vaardigheden bijhouden, focustimers, XP, levels, statistieken, vrienden, uitdagingen, familie-tools en een gastmodus.',
       title: 'Functies die oefenen omzetten in voortgang',
       subtitle:
-        'SkillQuest draait om de loop die telt: kies een skill, focus, verdien XP, bekijk voortgang en kom morgen terug.',
+        'SkillQuest draait om een vast ritme: kies een vaardigheid, focus, verdien XP, bekijk je voortgang en kom morgen terug.',
       sections: [
         {
-          title: 'Track elke skill',
+          title: 'Volg elke vaardigheid',
           body:
             'Gebruik SkillQuest voor studie, sport, muziek, lezen, programmeren, creatief werk of gewoontes die je wilt versterken.'
         },
         {
-          title: 'Focus timers',
+          title: 'Focustimers',
           body:
-            'Gebruik timertechnieken zoals Pomodoro, Deep Work, Flowtime, 52-17, custom sessies en EMOM waar de app dat ondersteunt.'
+            'Gebruik Pomodoro, 52-17, Deep Work, Flowtime, Tot tijdstip of EMOM. Alle zes zijn gratis. Met Premium kun je ook een eigen reeks van rondes en pauzes bewaren.'
         },
         {
           title: 'Voortgang die je kunt inspecteren',
           body:
-            'XP, levels, actieve dagen, sessiegeschiedenis en grafieken laten zien wat je echt hebt geoefend.'
+            'XP, levels en grafieken laten zien wat je echt hebt geoefend. Met een gratis account zie je ook je actieve dagen en je sessies van de laatste 30 dagen. Grafieken per dag en week zijn gratis. Per maand en jaar horen ze bij Premium.'
         },
         {
           title: 'Motivatie met grenzen',
           body:
-            'Vrienden, challenges en Family tools voegen accountability toe zonder het echte werk te vervangen.'
+            'Vrienden en de hulpmiddelen van Familie helpen je om het vol te houden. Uitdagingen zijn voor volwassenen, en een kind kan alleen vrienden toevoegen als een ouder dat goedvindt.'
         },
         {
           title: 'Ouderbegeleide oefentijd',
           body:
-            'Met Family kunnen ouders zien wanneer kinderen timers starten, timers voor hen starten en oefentijd koppelen aan een duidelijk doel.'
+            'Met Familie kunnen ouders een timer voor een kind starten, de volledige statistieken bekijken, doelen en beloningen afspreken en een oefenschema maken. Elk familielid krijgt Premium.'
         }
       ]
     }
@@ -874,9 +983,9 @@ export const marketingCopy = {
   de: {
     localeName: localeNames.de,
     meta: {
-      title: 'SkillQuest | Skills mit Fokus-Timern, XP und Familienfunktionen aufbauen',
+      title: 'SkillQuest | Fähigkeiten aufbauen mit Fokus-Timern, XP und Familie',
       description:
-        'SkillQuest hilft Nutzern und Familien, Skills mit Fokus-Timern, XP, Statistiken, Freunden, Challenges und datenschutzorientierter Synchronisierung aufzubauen.'
+        'SkillQuest hilft dir und deiner Familie, Fähigkeiten aufzubauen: mit Fokus-Timern, XP, Statistiken, Freunden und Herausforderungen.'
     },
     nav: {
       features: 'Funktionen',
@@ -887,21 +996,21 @@ export const marketingCopy = {
     },
     hero: {
       eyebrow: 'Live im App Store und bei Google Play.',
-      title: 'Jede fokussierte Minute zählt für einen Skill',
+      title: 'Jede fokussierte Minute zählt für eine Fähigkeit',
       subtitle:
-        'Ein Skill-Tracker mit integrierten Focus-Timern. Sammle XP und aktive Tage und sieh genau, wohin deine Übungszeit fließt.',
+        'Ein Skill-Tracker mit integrierten Fokus-Timern. Sammle XP und aktive Tage und sieh genau, wohin deine Übungszeit fließt.',
       primaryCta: 'Im App Store laden',
       secondaryCta: 'Für Android herunterladen',
       tertiaryCta: 'Preise vergleichen',
       trust: ['Kostenlos starten', 'Keine Werbung', 'Datenschutzorientierte Sync']
     },
     audiences: {
-      heading: 'Ein Skill Tracker für persönliche Entwicklung und begleitete Familienpraxis',
+      heading: 'Ein Skill-Tracker für deine persönliche Entwicklung und fürs Üben in der Familie',
       items: [
         {
           title: 'Für persönliche Entwicklung',
           body:
-            'Tracke Lernen, Training, kreative Arbeit, Lesen, Programmieren, Musikübung und jede Gewohnheit, die du stärken willst.'
+            'Verfolge Lernen, Training, kreative Arbeit, Lesen, Programmieren, Musik und jede Gewohnheit, die du stärken willst.'
         },
         {
           title: 'Für Eltern',
@@ -911,81 +1020,86 @@ export const marketingCopy = {
       ]
     },
     familySupport: {
-      badge: 'Family Abo',
+      badge: 'Familienabo',
       heading: 'Gib Kindern Struktur, ohne ihren Fortschritt zu übernehmen',
       body:
-        'Mit dem Family Abo können Eltern sehen, wann ein Kind Fokus-Timer startet, und Timer für Kinder starten, wenn Übungszeit ist. So bekommt die Familie einen gemeinsamen Rhythmus: Das Kind weiß, woran es arbeitet, und Eltern können die Routine unterstützen, ohne zu raten.',
+        'Mit dem Familienabo können Eltern einen Übungsplan erstellen, den Timer auf ihrem eigenen Handy starten und sehen, was ihr Kind geübt hat. So bekommt die Familie einen gemeinsamen Rhythmus: Das Kind weiß, woran es arbeitet, und Eltern können die Routine unterstützen, ohne zu raten.',
       items: [
         {
-          title: 'Timeraktivität sehen',
+          title: 'Sehen, was dein Kind geübt hat',
           body:
-            'Sieh, wann Übungssessions gestartet werden, damit Gespräche über Schule, Sport, Musik oder kreative Arbeit auf sichtbarem Einsatz basieren.'
+            'Sieh dir die vollständigen Statistiken und einen Wochenbericht an, damit Gespräche über Schule, Sport, Musik oder kreative Arbeit auf sichtbarem Einsatz basieren.'
         },
         {
-          title: 'Timer für Kinder starten',
+          title: 'Den Timer auf dem eigenen Handy starten',
           body:
-            'Hilf einem Kind, aus der Familienumgebung heraus eine fokussierte Session zu beginnen und Übungszeit in einen klaren nächsten Schritt zu verwandeln.'
+            'Starte eine Sitzung, wenn das Üben ansteht. Die Zeit zählt für dein Kind, nicht für dich.'
         },
         {
           title: 'Auf ein Ziel hinarbeiten',
           body:
-            'XP, Levels und Skillfortschritt machen regelmäßiges Üben für Eltern und Kinder gemeinsam sichtbar.'
+            'Lege ein Ziel fest, vereinbare eine Belohnung, erstelle einen Übungsplan und sende eine Ermutigung, wenn es gut läuft.'
         },
         {
-          title: 'In Family enthalten',
+          title: 'Premium für jedes Mitglied',
           body:
-            `Diese Eltern-Kind-Funktionen gehören zum Family Abo für ${PRICES.de.familyMonthly}/Monat oder ${PRICES.de.familyYearly}/Jahr.`
+            `Das Familienabo enthält Premium für bis zu 6 Mitglieder, dich eingeschlossen. Es kostet ${PRICES.de.familyMonthly}/Monat oder ${PRICES.de.familyYearly}/Jahr.`
         }
       ],
       note:
-        'Familienfunktionen erfordern ein Family Abo und sind für Orientierung, Struktur und gemeinsame Motivation gedacht.',
-      cta: 'Family ansehen',
-      imageAlt: 'SkillQuest Screenshot der Familiengruppe'
+        'Eine Familiengruppe ist kostenlos und zeigt Eltern, wie lange jedes Kind in den letzten 7 Tagen geübt hat. Für die Funktionen oben brauchst du ein Familienabo.',
+      cta: 'Familienabo ansehen',
+      imageAlt: 'Macht zusammen einen Übungsplan'
     },
     product: {
       heading: 'Echter Fortschritt statt vager Gewohnheitsliste',
       body:
-        'SkillQuest verbindet Timer, Skills, XP, aktive Tage, Statistiken, Freunde, Herausforderungen und Familienfunktionen in einer fokussierten mobilen App.',
+        'SkillQuest verbindet Timer, Fähigkeiten, XP, aktive Tage, Statistiken, Freunde, Herausforderungen und Familienfunktionen in einer übersichtlichen mobilen App.',
       captions: [
-        'Jeden Skill aufbauen',
-        'Mit Timern fokussieren',
-        'XP-Belohnungen sammeln',
-        'Fortschritt sehen',
-        'Gemeinsam wachsen',
-        'Das Wachstum jedes Kindes begleiten',
-        'Persönlich anpassen'
-      ]
+        'Sieh deine Fähigkeiten wachsen',
+        'Fang mit zehn Minuten an',
+        'Jede Minute zählt',
+        'Deine Übungszeit auf dem Startbildschirm',
+        'Entdecke deinen Übungsrhythmus',
+        'Sieh, wie dein Kind vorankommt',
+        'Macht zusammen einen Übungsplan',
+        'Wähle einen Stil, der zu dir passt'
+      ],
+      subscriptionLabels: {
+        family: 'Familienabo',
+        premium: 'Mit Premium'
+      }
     },
     benefits: {
       heading: 'Warum Nutzer zurückkommen',
       items: [
         {
-          title: 'Fokus-Timer für Skills',
+          title: 'Fokus-Timer für Fähigkeiten',
           body:
-            'Starte eine Session für den Skill, an dem du arbeitest, und verbinde Aufwand mit echtem Fortschritt.'
+            'Starte eine Sitzung für die Fähigkeit, an der du arbeitest, und verbinde deinen Einsatz mit echtem Fortschritt.'
         },
         {
           title: 'XP, Levels und aktive Tage',
           body:
-            'Mache Fortschritt nach jeder Session sichtbar und stärke Konsistenz mit Belohnungen.'
+            'XP und Levels wachsen mit jeder vollen Minute, die du übst. Aktive Tage gibt es mit einem kostenlosen Konto.'
         },
         {
-          title: 'Statistiken pro Skill',
+          title: 'Statistiken pro Fähigkeit',
           body:
-            'Prüfe Zeit, Sessions und Wachstum nach Tag, Woche, Monat und Jahr.'
+            'Sieh dir deine Zeit nach Tag und Woche kostenlos an. Monat und Jahr gibt es mit Premium.'
         },
         {
           title: 'Soziale und Familienmotivation',
           body:
-            'Nutze Freunde, Herausforderungen und Familienfunktionen, wenn Verantwortung hilft.'
+            'Füge Freunde hinzu oder übe zusammen mit deiner Familie. Erwachsene können sich auch gegenseitig herausfordern.'
         },
         {
-          title: 'Themes und Personalisierung',
+          title: 'Designs und Personalisierung',
           body:
-            'Passe die Erfahrung an, während der Kernablauf einfach und wiederholbar bleibt.'
+            'Gestalte die App nach deinem Geschmack, während der Ablauf einfach und immer gleich bleibt.'
         },
         {
-          title: 'Guest Mode',
+          title: 'Gastmodus',
           body:
             'Teste die App sofort, bevor du ein Konto erstellst oder Fortschritt synchronisierst.'
         }
@@ -994,7 +1108,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Einfache Abos',
       body:
-        `Premium kostet ${PRICES.de.premiumMonthly}/Monat oder ${PRICES.de.premiumYearly}/Jahr. Family kostet ${PRICES.de.familyMonthly}/Monat oder ${PRICES.de.familyYearly}/Jahr.`,
+        `Familie: Funktionen für Eltern und Premium für bis zu 6 Mitglieder, für ${PRICES.de.familyMonthly}/Monat oder ${PRICES.de.familyYearly}/Jahr. Premium: vollständige Statistiken, Einblicke, mehr Ziele und zusätzliche Designs, für ${PRICES.de.premiumMonthly}/Monat oder ${PRICES.de.premiumYearly}/Jahr.`,
       cta: 'Pläne ansehen'
     },
     trust: {
@@ -1024,7 +1138,7 @@ export const marketingCopy = {
       privacyLink: 'Wie wir mit deinen Daten umgehen'
     },
     finalCta: {
-      heading: 'Starte mit den Skills, die du schon lange üben willst',
+      heading: 'Starte mit den Fähigkeiten, die du schon lange üben willst',
       body:
         'Lade SkillQuest im App Store oder bei Google Play herunter.',
       primary: 'Im App Store laden',
@@ -1032,7 +1146,7 @@ export const marketingCopy = {
     },
     footer: {
       description:
-        'SkillQuest hilft Menschen und Familien, fokussierte Übungszeit in sichtbares Skillwachstum zu verwandeln.',
+        'SkillQuest hilft Menschen und Familien, aus fokussierter Übungszeit sichtbaren Fortschritt zu machen.',
       product: 'Produkt',
       resources: 'Ressourcen',
       legal: 'Rechtliches',
@@ -1057,7 +1171,7 @@ export const marketingCopy = {
       iosTitle: 'iPhone und iPad',
       iosStatus: 'Jetzt im App Store verfügbar',
       iosBody:
-        'Lade die Live-Version für iOS und starte mit Skills, Timern, XP, Statistiken, Freunden und Familienfunktionen.',
+        'Lade SkillQuest für iOS herunter und starte mit Fähigkeiten, Timern, XP, Statistiken, Freunden und Familienfunktionen.',
       iosCta: 'App Store öffnen',
       androidTitle: 'Android',
       androidStatus: 'Jetzt bei Google Play verfügbar',
@@ -1068,73 +1182,118 @@ export const marketingCopy = {
       qrAndroid: 'Bist du am Computer? Scanne den Code mit deinem Android-Handy, um diese Seite dort zu öffnen.',
       screenshotsHeading: 'Sieh dir die App vor der Installation an',
       screenshotsBody:
-        'Diese Screenshots stammen aus der echten SkillQuest App mit sauberen Demodaten.',
+        'Diese Screenshots stammen aus der echten SkillQuest-App mit Beispieldaten.',
       finalHeading: 'Wähle deine Plattform',
       finalBody:
         'iOS- und Android-Nutzer können jetzt installieren.'
     },
     pricing: {
-      metaTitle: 'SkillQuest Preise | Premium und Family',
+      metaTitle: 'SkillQuest Preise | Familie und Premium',
       metaDescription:
-        `Vergleiche Free, Premium und Family für SkillQuest. Premium kostet ${PRICES.de.premiumMonthly}/Monat oder ${PRICES.de.premiumYearly}/Jahr. Family kostet ${PRICES.de.familyMonthly}/Monat oder ${PRICES.de.familyYearly}/Jahr.`,
+        `Familie: Hilf deinem Kind beim Üben, mit Premium für bis zu 6 Mitglieder, für ${PRICES.de.familyMonthly} im Monat. Premium für dich: ${PRICES.de.premiumMonthly} im Monat.`,
       title: 'SkillQuest Preise',
       subtitle:
-        'Starte kostenlos. Premium bringt zusätzliche Designs, Family Werkzeuge für Eltern.',
-      billingNote: 'Abos werden über den App Store oder Google Play verwaltet.',
+        'Starte kostenlos und ohne Konto. Wähle Familie, um deinem Kind beim Üben zu helfen, oder Premium für dich selbst.',
+      billingNote:
+        'Abos werden über den App Store oder Google Play verwaltet. Der Store zeigt den Preis für dein Land.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.de.free,
-          cadence: 'Sofort starten',
+          name: 'Familie',
+          badge: 'Beste Wahl für Familien',
+          price: `${PRICES.de.familyMonthly}/Monat`,
+          cadence: `${PRICES.de.familyYearly}/Jahr`,
           description:
-            'Alles, was du zum Üben und für deinen sichtbaren Fortschritt brauchst. Du kannst ohne Konto starten.',
-          features: [
-            'Alle Fokus-Timer-Techniken',
-            '185 Fähigkeiten',
-            'XP und Levels',
-            'Statistiken',
-            'Aktive Tage',
-            'Freunde und Herausforderungen',
-            'Guest Mode'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.de.premiumMonthly}/Monat`,
-          cadence: `${PRICES.de.premiumYearly}/Jahr`,
-          description:
-            'Für Nutzer, die zusätzliche Designs möchten. Alles andere in SkillQuest ist kostenlos.',
-          features: [
-            'Zusätzliche Designs',
-            'Alles aus Free'
+            'Für Eltern, die ihrem Kind beim Üben helfen möchten. Für bis zu 6 Mitglieder.',
+          note: 'Für zwei Personen ist Familie schon günstiger als zweimal Premium.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium für jedes Familienmitglied',
+                'Starte den Timer auf deinem eigenen Handy, und die Zeit zählt für dein Kind',
+                'Sieh dir die vollständigen Statistiken deines Kindes und einen Wochenbericht an',
+                'Lege Ziele für dein Kind fest',
+                'Sende eine Ermutigung, vereinbare eine Belohnung und erstelle einen Übungsplan',
+                'Erhalte eine Nachricht, wenn dein Kind 5 Minuten oder länger geübt hat (nur wenn du sie einschaltest)'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.de.familyMonthly}/Monat`,
-          cadence: `${PRICES.de.familyYearly}/Jahr`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.de.premiumMonthly}/Monat`,
+          cadence: `${PRICES.de.premiumYearly}/Jahr`,
           description:
-            'Für Eltern, die das Üben zu Hause begleiten möchten: Familienverwaltung, Timer für Kinder, Kinderstatistiken, Ziele und Komplimente, dazu die Premium-Designs.',
-          features: [
-            'Familienverwaltung',
-            'Timer für Kinder starten',
-            'Statistiken von Kindern sehen, mit Einwilligung',
-            'Ziele und Komplimente',
-            'Premium-Designs für den Haushalt'
-          ]
+            'Für dich: Schau weiter zurück, setze dir mehr Ziele und speichere deine eigenen Serien.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Alles, was kostenlos ist',
+                'Statistiken nach Monat und Jahr, im Vergleich zum Zeitraum davor',
+                'Einblicke: dein Übungskalender, deine Rekorde und wann du am meisten übst',
+                'Ein Wochenziel für jede Fähigkeit, die du übst, und langfristige Ziele, zum Beispiel 100 Stunden Klavier',
+                'Eigene Serie: Speichere deine eigenen Runden und Pausen, zum Beispiel 4 × 25 Minuten',
+                'Mehr Erinnerungen, mehr eigene Fähigkeiten und zusätzliche Designs'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Kostenlos',
+          badge: '',
+          price: PRICES.de.free,
+          cadence: 'Sofort starten',
+          description:
+            'Alles, was du zum Üben und für deinen sichtbaren Fortschritt brauchst. Du kannst ohne Konto starten.',
+          note: '',
+          groups: [
+            {
+              title: 'Ohne Konto',
+              features: [
+                'Mehr als 180 Fähigkeiten und sechs Timer-Techniken, darunter Pomodoro und Deep Work',
+                'XP und Levels',
+                'Deine Statistiken nach Tag und Woche, bis zu 30 Tage zurück',
+                'Ein Wochenziel für eine Fähigkeit',
+                'Eine Übungserinnerung zu der Zeit, die du wählst',
+                'Ein Widget für den Startbildschirm mit deinen Minuten von heute und einer Taste, die deinen Timer öffnet'
+              ]
+            },
+            {
+              title: 'Mit einem kostenlosen Konto',
+              features: [
+                'Dein Fortschritt auf mehreren Geräten',
+                'Ein Übungstagebuch: eine Liste deiner Sitzungen der letzten 30 Tage',
+                'Aktive Tage: Ein Tag mit 10 Minuten Übungszeit zählt, und deine Gesamtzahl wird nie zurückgesetzt',
+                'Eine eigene Fähigkeit mit eigenem Namen und Symbol',
+                'Designs und Timer-Stile zum Freischalten',
+                'Freunde (bei einem Kind nur mit Erlaubnis eines Elternteils) und Herausforderungen für Erwachsene',
+                'Eine Familiengruppe, in der Eltern sehen, wie lange jedes Kind in den letzten 7 Tagen geübt hat'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: 'Kann ich kostenlos starten?',
           answer:
-            'Ja. Timer, Fähigkeiten, XP, Levels, Statistiken, aktive Tage, Freunde und Herausforderungen sind kostenlos. Mit dem Guest Mode startest du ohne Konto.'
+            'Ja. Timer, Fähigkeiten, XP, Levels und Statistiken nach Tag und Woche (bis zu 30 Tage zurück) sind kostenlos, auch ohne Konto. Mit einem kostenlosen Konto kommen aktive Tage, Freunde (bei einem Kind nur mit Erlaubnis eines Elternteils) und Herausforderungen für Erwachsene dazu.'
         },
         {
-          question: 'Was sind die endgültigen Abo-Preise?',
+          question: 'Wie viel kostet ein Abo?',
           answer:
-            `Premium kostet ${PRICES.de.premiumMonthly} pro Monat oder ${PRICES.de.premiumYearly} pro Jahr. Family kostet ${PRICES.de.familyMonthly} pro Monat oder ${PRICES.de.familyYearly} pro Jahr.`
+            `Familie kostet ${PRICES.de.familyMonthly} pro Monat oder ${PRICES.de.familyYearly} pro Jahr. Premium kostet ${PRICES.de.premiumMonthly} pro Monat oder ${PRICES.de.premiumYearly} pro Jahr. Der Store zeigt den Preis für dein Land.`
+        },
+        {
+          question: 'Was ist der Unterschied zwischen Premium und Familie?',
+          answer:
+            'Premium ist für eine Person. Familie ist für bis zu 6 Mitglieder: Alle bekommen Premium, und Eltern bekommen zusätzliche Funktionen, um ihrem Kind beim Üben zu helfen.'
         },
         {
           question: 'Wie kündige ich?',
@@ -1144,37 +1303,37 @@ export const marketingCopy = {
       ]
     },
     featuresPage: {
-      metaTitle: 'SkillQuest Funktionen | Fokus-Timer, XP, Statistiken, Freunde, Familie',
+      metaTitle: 'SkillQuest-Funktionen | Fokus-Timer, XP, Statistiken, Freunde, Familie',
       metaDescription:
-        'Entdecke SkillQuest Funktionen für Skill Tracking, Fokus-Timer, XP, Levels, Statistiken, Freunde, Herausforderungen, Familienfunktionen, Guest Mode und datenschutzorientierte Sync.',
+        'Entdecke die Funktionen von SkillQuest: Fähigkeiten, Fokus-Timer, XP, Levels, Statistiken, Freunde, Herausforderungen, Familienfunktionen und Gastmodus.',
       title: 'Funktionen, die Übung in Fortschritt verwandeln',
       subtitle:
-        'SkillQuest basiert auf dem Ablauf, der zählt: Skill wählen, fokussieren, XP verdienen, Fortschritt prüfen und morgen zurückkommen.',
+        'SkillQuest folgt einem einfachen Ablauf: Fähigkeit wählen, fokussieren, XP sammeln, Fortschritt prüfen und morgen wiederkommen.',
       sections: [
         {
-          title: 'Jeden Skill tracken',
+          title: 'Jede Fähigkeit verfolgen',
           body:
-            'Nutze SkillQuest für Lernen, Sport, Musikübung, Lesen, Programmieren, kreative Arbeit oder Gewohnheiten, die du stärken willst.'
+            'Nutze SkillQuest für Lernen, Sport, Musik, Lesen, Programmieren, kreative Arbeit oder Gewohnheiten, die du stärken willst.'
         },
         {
           title: 'Fokus-Timer',
           body:
-            'Nutze Timertechniken wie Pomodoro, Deep Work, Flowtime, 52-17, eigene Sessions und EMOM, soweit sie in der App unterstützt werden.'
+            'Nutze Pomodoro, 52-17, Deep Work, Flowtime, Bis Uhrzeit oder EMOM. Alle sechs sind kostenlos. Mit Premium kannst du außerdem eigene Serien aus Runden und Pausen speichern.'
         },
         {
           title: 'Fortschritt zum Prüfen',
           body:
-            'XP, Levels, aktive Tage, Session-Verlauf und Diagramme zeigen, was du wirklich geübt hast.'
+            'XP, Levels und Diagramme zeigen, was du wirklich geübt hast. Mit einem kostenlosen Konto kommen aktive Tage und deine Sitzungen der letzten 30 Tage dazu. Diagramme nach Tag und Woche sind kostenlos. Monat und Jahr gibt es mit Premium.'
         },
         {
           title: 'Motivation mit Grenzen',
           body:
-            'Freunde, Herausforderungen und Family Funktionen schaffen Verantwortung, ohne die echte Arbeit zu ersetzen.'
+            'Freunde und Familienfunktionen helfen dir dranzubleiben. Herausforderungen sind für Erwachsene, und ein Kind kann Freunde nur mit Erlaubnis eines Elternteils hinzufügen.'
         },
         {
           title: 'Von Eltern begleitete Übungszeit',
           body:
-            'Mit Family können Eltern sehen, wann Kinder Timer starten, Timer für sie starten und Übungszeit mit einem klaren Ziel verbinden.'
+            'Mit dem Familienabo können Eltern einen Timer für ein Kind starten, vollständige Statistiken sehen, Ziele und Belohnungen vereinbaren und einen Übungsplan erstellen. Jedes Mitglied bekommt Premium.'
         }
       ]
     }
@@ -1184,7 +1343,7 @@ export const marketingCopy = {
     meta: {
       title: 'SkillQuest | Développe tes compétences : minuteurs, XP et famille',
       description:
-        'SkillQuest aide les personnes et les familles à développer leurs compétences : minuteurs de concentration, XP, statistiques, amis, défis et synchronisation privée.'
+        'SkillQuest t’aide à développer tes compétences, en solo ou en famille : minuteurs de concentration, XP, statistiques, amis, défis et synchronisation.'
     },
     nav: {
       features: 'Fonctions',
@@ -1204,7 +1363,7 @@ export const marketingCopy = {
       trust: ['Démarrage gratuit', 'Sans publicité', 'Synchronisation privée']
     },
     audiences: {
-      heading: 'Un suivi de compétences pour progresser seul ou en famille',
+      heading: 'Un suivi de compétences pour progresser en solo ou en famille',
       items: [
         {
           title: 'Pour ton développement personnel',
@@ -1219,50 +1378,55 @@ export const marketingCopy = {
       ]
     },
     familySupport: {
-      badge: 'Abonnement Family',
+      badge: 'Abonnement familial',
       heading: 'Offre un cadre à tes enfants sans prendre le contrôle de leur progression',
       body:
-        'Avec l’abonnement Family, les parents voient quand un enfant lance un minuteur de concentration et peuvent en lancer un pour lui quand il est temps de pratiquer. La famille trouve ainsi un rythme commun : l’enfant sait sur quoi travailler, et les parents soutiennent la routine sans avoir à deviner.',
+        'Avec l’abonnement familial, les parents peuvent créer un programme d’entraînement, lancer le minuteur sur leur propre téléphone et voir ce que leur enfant a pratiqué. La famille trouve ainsi un rythme commun : l’enfant sait sur quoi travailler, et les parents soutiennent la routine sans avoir à deviner.',
       items: [
         {
-          title: 'Voir l’activité des minuteurs',
+          title: 'Voir ce que ton enfant a pratiqué',
           body:
-            'Vois quand les sessions démarrent, pour parler d’école, de sport, de musique ou de création à partir d’un effort visible.'
+            'Consulte les statistiques complètes et un rapport hebdomadaire, pour parler d’école, de sport, de musique ou de création à partir d’un effort visible.'
         },
         {
-          title: 'Lancer des minuteurs pour les enfants',
+          title: 'Lancer le minuteur sur ton propre téléphone',
           body:
-            'Aide ton enfant à démarrer une session de concentration depuis l’espace famille, avec une prochaine étape claire.'
+            'Lance une session quand c’est le moment de pratiquer. Le temps compte pour ton enfant, pas pour toi.'
         },
         {
           title: 'Avancer vers un objectif',
           body:
-            'XP, niveaux et progression des compétences rendent la pratique régulière visible pour les parents comme pour les enfants.'
+            'Fixe un objectif, conviens d’une récompense, crée un programme d’entraînement et envoie un encouragement quand ça se passe bien.'
         },
         {
-          title: 'Inclus dans Family',
+          title: 'Premium pour chaque membre',
           body:
-            `Ces fonctions parent-enfant font partie de l’abonnement Family à ${PRICES.fr.familyMonthly}/mois ou ${PRICES.fr.familyYearly}/an.`
+            `L’abonnement familial inclut Premium pour 6 membres maximum, y compris toi, à ${PRICES.fr.familyMonthly}/mois ou ${PRICES.fr.familyYearly}/an.`
         }
       ],
       note:
-        'Les fonctions famille nécessitent un abonnement Family. Elles sont conçues pour apporter un cadre et une motivation partagée.',
-      cta: 'Voir Family',
-      imageAlt: 'Capture d’écran du groupe familial dans SkillQuest'
+        'Un groupe familial est gratuit et montre aux parents combien de temps chaque enfant a pratiqué au cours des 7 derniers jours. Pour les outils ci-dessus, il faut l’abonnement familial.',
+      cta: 'Voir l’abonnement familial',
+      imageAlt: 'Crée un programme avec ton enfant'
     },
     product: {
       heading: 'Des progrès réels, pas une simple liste d’habitudes',
       body:
         'SkillQuest relie minuteurs, compétences, XP, jours actifs, statistiques, amis, défis et fonctions famille dans une app mobile qui va à l’essentiel.',
       captions: [
-        'Développe chaque compétence',
-        'Concentre-toi avec les minuteurs',
-        'Gagne des récompenses XP',
-        'Vois tes progrès',
-        'Progresse avec les autres',
-        'Accompagne chaque enfant',
-        'Personnalise l’expérience'
-      ]
+        'Fais progresser tes compétences',
+        'Commence par dix minutes',
+        'Chaque minute compte',
+        'Ton entraînement sur l’écran d’accueil',
+        'Découvre ton rythme de pratique',
+        'Suis les progrès de ton enfant',
+        'Crée un programme avec ton enfant',
+        'Choisis un style qui te ressemble'
+      ],
+      subscriptionLabels: {
+        family: 'Abonnement familial',
+        premium: 'Avec Premium'
+      }
     },
     benefits: {
       heading: 'Ce qui fait revenir les utilisateurs',
@@ -1275,17 +1439,17 @@ export const marketingCopy = {
         {
           title: 'XP, niveaux et jours actifs',
           body:
-            'Rends tes progrès visibles après chaque session, avec des récompenses qui encouragent la régularité.'
+            'Chaque minute complète de pratique te rapporte 1 XP et te rapproche du niveau suivant. Avec un compte gratuit, tu accumules aussi des jours actifs.'
         },
         {
           title: 'Statistiques par compétence',
           body:
-            'Analyse le temps, les sessions et ton évolution par jour, semaine, mois et année.'
+            'Vois gratuitement ton temps par jour et par semaine. Les statistiques par mois et par année sont incluses dans Premium.'
         },
         {
           title: 'Motivation sociale et familiale',
           body:
-            'Appuie-toi sur les amis, les défis et les fonctions famille quand s’engager devant les autres t’aide à tenir.'
+            'Ajoute des amis ou pratique en famille. Les adultes peuvent aussi se lancer des défis entre eux.'
         },
         {
           title: 'Thèmes et personnalisation',
@@ -1302,7 +1466,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Des abonnements simples',
       body:
-        `Premium coûte ${PRICES.fr.premiumMonthly}/mois ou ${PRICES.fr.premiumYearly}/an. Family coûte ${PRICES.fr.familyMonthly}/mois ou ${PRICES.fr.familyYearly}/an.`,
+        `L’abonnement familial inclut des outils pour les parents et Premium pour 6 membres maximum, à ${PRICES.fr.familyMonthly}/mois ou ${PRICES.fr.familyYearly}/an. Premium ajoute des statistiques complètes, des analyses, plus d’objectifs et des thèmes supplémentaires, à ${PRICES.fr.premiumMonthly}/mois ou ${PRICES.fr.premiumYearly}/an.`,
       cta: 'Voir les formules'
     },
     trust: {
@@ -1382,67 +1546,112 @@ export const marketingCopy = {
         'Les utilisateurs iOS et Android peuvent l’installer dès maintenant.'
     },
     pricing: {
-      metaTitle: 'Prix SkillQuest | Premium et Family',
+      metaTitle: 'Prix SkillQuest | Famille et Premium',
       metaDescription:
-        `Compare Free, Premium et Family pour SkillQuest. Premium coûte ${PRICES.fr.premiumMonthly}/mois ou ${PRICES.fr.premiumYearly}/an. Family coûte ${PRICES.fr.familyMonthly}/mois ou ${PRICES.fr.familyYearly}/an.`,
+        `Famille : aide ton enfant à pratiquer, avec Premium pour 6 membres au maximum, à ${PRICES.fr.familyMonthly} par mois. Premium pour toi : ${PRICES.fr.premiumMonthly} par mois.`,
       title: 'Prix SkillQuest',
       subtitle:
-        'Commence gratuitement. Premium ajoute des thèmes supplémentaires, Family des outils pour les parents.',
-      billingNote: 'Les abonnements sont gérés via l’App Store ou Google Play.',
+        'Commence gratuitement, sans compte. Choisis Famille pour aider ton enfant à pratiquer, ou Premium pour toi.',
+      billingNote:
+        'Les abonnements sont gérés via l’App Store ou Google Play. La boutique affiche le prix pour ton pays.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.fr.free,
-          cadence: 'Commencer maintenant',
+          name: 'Famille',
+          badge: 'Meilleur choix pour les familles',
+          price: `${PRICES.fr.familyMonthly}/mois`,
+          cadence: `${PRICES.fr.familyYearly}/an`,
           description:
-            'Tout ce qu’il te faut pour pratiquer et voir tes progrès. Tu peux commencer sans compte.',
-          features: [
-            'Toutes les techniques de minuteur',
-            '185 compétences',
-            'XP et niveaux',
-            'Statistiques',
-            'Jours actifs',
-            'Amis et défis',
-            'Mode invité'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.fr.premiumMonthly}/mois`,
-          cadence: `${PRICES.fr.premiumYearly}/an`,
-          description:
-            'Pour celles et ceux qui veulent des thèmes supplémentaires. Tout le reste dans SkillQuest est gratuit.',
-          features: [
-            'Thèmes supplémentaires',
-            'Tout ce qui est dans Free'
+            'Pour les parents qui veulent aider leur enfant à pratiquer. Jusqu’à 6 membres.',
+          note: 'Pour deux personnes, Famille coûte déjà moins cher que deux abonnements Premium.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium pour chaque membre de la famille',
+                'Lance le minuteur sur ton propre téléphone, et le temps compte pour ton enfant',
+                'Consulte les statistiques complètes de ton enfant et un rapport hebdomadaire',
+                'Fixe des objectifs pour ton enfant',
+                'Envoie un encouragement, conviens d’une récompense et crée un programme d’entraînement',
+                'Reçois un message quand ton enfant a pratiqué 5 minutes ou plus, si tu actives cette option'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.fr.familyMonthly}/mois`,
-          cadence: `${PRICES.fr.familyYearly}/an`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.fr.premiumMonthly}/mois`,
+          cadence: `${PRICES.fr.premiumYearly}/an`,
           description:
-            'Pour les parents qui veulent accompagner la pratique à la maison : gestion de la famille, minuteurs pour les enfants, statistiques des enfants, objectifs et compliments, plus les thèmes Premium.',
-          features: [
-            'Gestion familiale',
-            'Lancer des minuteurs pour les enfants',
-            'Voir les statistiques des enfants, avec autorisation',
-            'Objectifs et compliments',
-            'Thèmes Premium pour le foyer'
-          ]
+            'Pour toi : remonte plus loin, fixe-toi plus d’objectifs et enregistre tes propres séries.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Tout ce qui est gratuit',
+                'Des statistiques par mois et par année, comparées à la période précédente',
+                'Des analyses : ton calendrier de pratique, tes records et les moments où tu pratiques le plus',
+                'Un objectif hebdomadaire pour chaque compétence que tu pratiques, et des objectifs à long terme, comme 100 heures de piano',
+                'Série personnalisée : enregistre tes propres tours et pauses, comme 4 × 25 minutes',
+                'Plus de rappels, plus de compétences personnelles et des thèmes supplémentaires'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Gratuit',
+          badge: '',
+          price: PRICES.fr.free,
+          cadence: 'Commencer maintenant',
+          description:
+            'Tout ce qu’il te faut pour pratiquer et voir tes progrès. Tu peux commencer sans compte.',
+          note: '',
+          groups: [
+            {
+              title: 'Sans compte',
+              features: [
+                'Plus de 180 compétences et six techniques de minuteur, dont Pomodoro et Deep Work',
+                'XP et niveaux',
+                'Tes statistiques par jour et par semaine, jusqu’à 30 jours en arrière',
+                'Un objectif hebdomadaire pour une compétence',
+                'Un rappel pour pratiquer, à l’heure que tu choisis',
+                'Un widget pour ton écran d’accueil, avec tes minutes du jour et un bouton qui ouvre ton minuteur'
+              ]
+            },
+            {
+              title: 'Avec un compte gratuit',
+              features: [
+                'Ta progression sur plusieurs appareils',
+                'Un journal de pratique : la liste de tes sessions des 30 derniers jours',
+                'Jours actifs : un jour compte dès 10 minutes de pratique, et ton total n’est jamais remis à zéro',
+                'Une compétence personnelle, avec son propre nom et sa propre icône',
+                'Des thèmes et des styles de minuteur à débloquer',
+                'Des amis (pour un enfant, seulement avec l’autorisation d’un parent) et des défis pour les adultes',
+                'Un groupe familial où les parents peuvent voir combien de temps chaque enfant a pratiqué au cours des 7 derniers jours'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: 'Puis-je commencer gratuitement ?',
           answer:
-            'Oui. Les minuteurs, les compétences, les XP, les niveaux, les statistiques, les jours actifs, les amis et les défis sont gratuits. Avec le mode invité, tu peux commencer sans compte.'
+            'Oui. Les minuteurs, les compétences, les XP, les niveaux et les statistiques par jour et par semaine (jusqu’à 30 jours en arrière) sont gratuits, même sans compte. Avec un compte gratuit, tu as aussi les jours actifs, les amis (pour un enfant, seulement avec l’autorisation d’un parent) et les défis pour les adultes.'
         },
         {
-          question: 'Quels sont les prix finaux des abonnements ?',
+          question: 'Combien coûte un abonnement ?',
           answer:
-            `Premium coûte ${PRICES.fr.premiumMonthly} par mois ou ${PRICES.fr.premiumYearly} par an. Family coûte ${PRICES.fr.familyMonthly} par mois ou ${PRICES.fr.familyYearly} par an.`
+            `Famille coûte ${PRICES.fr.familyMonthly} par mois ou ${PRICES.fr.familyYearly} par an. Premium coûte ${PRICES.fr.premiumMonthly} par mois ou ${PRICES.fr.premiumYearly} par an. La boutique affiche le prix pour ton pays.`
+        },
+        {
+          question: 'Quelle est la différence entre Premium et Famille ?',
+          answer:
+            'Premium est pour une personne. Famille est pour 6 membres au maximum : tout le monde a Premium, et les parents ont des outils en plus pour aider leur enfant à pratiquer.'
         },
         {
           question: 'Comment annuler ?',
@@ -1454,7 +1663,7 @@ export const marketingCopy = {
     featuresPage: {
       metaTitle: 'Fonctions SkillQuest | Minuteurs, XP, stats, amis, famille',
       metaDescription:
-        'Découvre les fonctions de SkillQuest : suivi des compétences, minuteurs, XP, niveaux, statistiques, amis, défis, famille, mode invité et synchronisation privée.',
+        'Les fonctions de SkillQuest : suivi des compétences, minuteurs, XP, niveaux, statistiques, amis, défis, famille, mode invité et synchronisation privée.',
       title: 'Des fonctions qui transforment la pratique en progrès',
       subtitle:
         'SkillQuest repose sur la boucle essentielle : choisir une compétence, se concentrer, gagner de l’XP, revoir ses progrès et revenir demain.',
@@ -1467,22 +1676,22 @@ export const marketingCopy = {
         {
           title: 'Minuteurs de concentration',
           body:
-            'Utilise des techniques comme Pomodoro, Deep Work, Flowtime, 52-17, des sessions personnalisées et EMOM quand l’app les prend en charge.'
+            'Utilise Pomodoro, 52-17, Deep Work, Flowtime, Jusqu’à l’heure ou EMOM. Ces six techniques sont gratuites. Avec Premium, tu peux aussi enregistrer des séries personnalisées, avec tes propres tours et pauses.'
         },
         {
           title: 'Des progrès vérifiables',
           body:
-            'XP, niveaux, jours actifs, historique des sessions et graphiques montrent ce que tu as réellement pratiqué.'
+            'Les XP, les niveaux et les graphiques montrent ce que tu as réellement pratiqué. Un compte gratuit y ajoute les jours actifs et tes sessions des 30 derniers jours. Les graphiques par jour et par semaine sont gratuits. Ceux par mois et par année sont inclus dans Premium.'
         },
         {
           title: 'Motivation avec limites',
           body:
-            'Amis, défis et fonctions Family ajoutent de l’engagement sans remplacer le vrai travail.'
+            'Tes amis et les outils de l’abonnement familial t’aident à persévérer. Les défis sont réservés aux adultes, et un enfant ne peut avoir des amis dans l’app qu’avec l’autorisation d’un parent.'
         },
         {
           title: 'Pratique guidée par les parents',
           body:
-            'Avec Family, les parents peuvent voir quand les enfants lancent des minuteurs, en lancer pour eux et relier la pratique à un objectif clair.'
+            'Avec l’abonnement familial, les parents peuvent lancer un minuteur pour un enfant, voir ses statistiques complètes, convenir d’objectifs et de récompenses, et créer un programme d’entraînement. Chaque membre profite de Premium.'
         }
       ]
     }
@@ -1492,7 +1701,7 @@ export const marketingCopy = {
     meta: {
       title: 'SkillQuest | Desarrolla habilidades con temporizadores, XP y familia',
       description:
-        'SkillQuest ayuda a usuarios y familias a desarrollar habilidades con temporizadores de enfoque, XP, estadísticas, amigos, desafíos y sincronización pensada para la privacidad.'
+        'SkillQuest ayuda a personas y familias a desarrollar habilidades con temporizadores de concentración, XP, estadísticas, amigos, retos y sincronización privada.'
     },
     nav: {
       features: 'Funciones',
@@ -1505,7 +1714,7 @@ export const marketingCopy = {
       eyebrow: 'Disponible en App Store y en Google Play.',
       title: 'Cada minuto de concentración cuenta para una habilidad',
       subtitle:
-        'Un skill tracker con focus timers integrados. Gana XP, suma días activos y ve exactamente adónde va tu tiempo de práctica.',
+        'Un skill tracker con temporizadores de concentración integrados. Gana XP, suma días activos y ve exactamente adónde va tu tiempo de práctica.',
       primaryCta: 'Descargar en App Store',
       secondaryCta: 'Descárgala para Android',
       tertiaryCta: 'Comparar precios',
@@ -1527,50 +1736,55 @@ export const marketingCopy = {
       ]
     },
     familySupport: {
-      badge: 'Suscripción Family',
+      badge: 'Suscripción familiar',
       heading: 'Da estructura a los niños sin controlar su progreso',
       body:
-        'Con la suscripción Family, los padres pueden ver cuándo un niño inicia temporizadores de enfoque y también iniciar temporizadores para los niños cuando llega el momento de practicar. Así la familia tiene un ritmo compartido: el niño sabe en qué trabajar y los padres pueden apoyar la rutina sin adivinar.',
+        'Con la suscripción familiar, los padres pueden crear un plan de práctica, iniciar el temporizador desde su propio móvil y ver qué ha practicado su hijo o hija. Así la familia tiene un ritmo compartido: el niño sabe en qué trabajar y los padres pueden apoyar la rutina sin adivinar.',
       items: [
         {
-          title: 'Ver actividad de temporizadores',
+          title: 'Ver qué ha practicado tu hijo o hija',
           body:
-            'Sigue cuándo se inician las sesiones para hablar sobre escuela, deporte, música o trabajo creativo desde el esfuerzo visible.'
+            'Consulta todas las estadísticas y un informe semanal para hablar sobre escuela, deporte, música o trabajo creativo desde el esfuerzo visible.'
         },
         {
-          title: 'Iniciar temporizadores para niños',
+          title: 'Iniciar el temporizador desde tu propio móvil',
           body:
-            'Ayuda a un niño a empezar una sesión enfocada desde el entorno familiar y convierte la práctica en un siguiente paso claro.'
+            'Empieza una sesión cuando sea hora de practicar. El tiempo cuenta para tu hijo o hija, no para ti.'
         },
         {
-          title: 'Trabajar hacia una meta',
+          title: 'Trabajar hacia un objetivo',
           body:
-            'XP, niveles y progreso de habilidades hacen visible la práctica repetida para padres e hijos.'
+            'Fija un objetivo, acuerda una recompensa, crea un plan de práctica y envía un mensaje de ánimo cuando vaya bien.'
         },
         {
-          title: 'Incluido en Family',
+          title: 'Premium para cada miembro',
           body:
-            `Estas funciones padre-hijo forman parte de la suscripción Family por ${PRICES.es.familyMonthly}/mes o ${PRICES.es.familyYearly}/año.`
+            `Familia incluye Premium para un máximo de 6 miembros, contándote a ti, por ${PRICES.es.familyMonthly}/mes o ${PRICES.es.familyYearly}/año.`
         }
       ],
       note:
-        'Las funciones familiares requieren una suscripción Family y están pensadas para crear guía, estructura y motivación compartida.',
-      cta: 'Ver Family',
-      imageAlt: 'Captura del grupo familiar en SkillQuest'
+        'El grupo familiar es gratis y muestra a los padres cuánto tiempo ha practicado cada hijo o hija en los últimos 7 días. Las funciones de arriba requieren la suscripción familiar.',
+      cta: 'Ver Familia',
+      imageAlt: 'Crea un plan de práctica en familia'
     },
     product: {
       heading: 'Progreso real, no otra lista vaga de hábitos',
       body:
         'SkillQuest conecta temporizadores, habilidades, XP, días activos, estadísticas, amigos, retos y funciones familiares en una app móvil enfocada.',
       captions: [
-        'Desarrolla cada habilidad',
-        'Concéntrate con temporizadores',
-        'Gana recompensas de XP',
-        'Ve tu progreso',
-        'Crezcan juntos',
-        'Guía el crecimiento de cada hijo',
-        'Hazlo tuyo'
-      ]
+        'Mira cómo crecen tus habilidades',
+        'Empieza con diez minutos',
+        'Cada minuto cuenta',
+        'Tu práctica en la pantalla de inicio',
+        'Descubre tu ritmo de práctica',
+        'Sigue el progreso de tu hijo o hija',
+        'Crea un plan de práctica en familia',
+        'Elige un estilo que vaya contigo'
+      ],
+      subscriptionLabels: {
+        family: 'Suscripción familiar',
+        premium: 'Con Premium'
+      }
     },
     benefits: {
       heading: 'Por qué los usuarios vuelven',
@@ -1583,17 +1797,17 @@ export const marketingCopy = {
         {
           title: 'XP, niveles y días activos',
           body:
-            'Haz visible el progreso después de cada sesión con recompensas que refuerzan la constancia.'
+            'Ganas 1 XP por cada minuto completo de práctica y subes de nivel. Con una cuenta gratuita, también sumas días activos.'
         },
         {
           title: 'Estadísticas por habilidad',
           body:
-            'Revisa tiempo, sesiones y crecimiento por día, semana, mes y año.'
+            'Consulta gratis tu tiempo por día y semana. Con Premium, también por mes y año.'
         },
         {
           title: 'Motivación social y familiar',
           body:
-            'Usa amigos, retos y funciones familiares cuando la responsabilidad compartida ayuda.'
+            'Añade amigos o practica en familia. Los adultos también pueden retarse entre sí.'
         },
         {
           title: 'Temas y personalización',
@@ -1601,7 +1815,7 @@ export const marketingCopy = {
             'Personaliza la experiencia manteniendo un flujo simple y repetible.'
         },
         {
-          title: 'Guest Mode',
+          title: 'Modo invitado',
           body:
             'Prueba la app al instante antes de crear una cuenta o sincronizar tu progreso.'
         }
@@ -1610,7 +1824,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Suscripciones simples',
       body:
-        `Premium cuesta ${PRICES.es.premiumMonthly}/mes o ${PRICES.es.premiumYearly}/año. Family cuesta ${PRICES.es.familyMonthly}/mes o ${PRICES.es.familyYearly}/año.`,
+        `Familia añade herramientas para padres y Premium para un máximo de 6 miembros, por ${PRICES.es.familyMonthly}/mes o ${PRICES.es.familyYearly}/año. Premium añade estadísticas completas, análisis, más objetivos y temas adicionales, por ${PRICES.es.premiumMonthly}/mes o ${PRICES.es.premiumYearly}/año.`,
       cta: 'Ver planes'
     },
     trust: {
@@ -1673,7 +1887,7 @@ export const marketingCopy = {
       iosTitle: 'iPhone y iPad',
       iosStatus: 'Disponible ahora en App Store',
       iosBody:
-        'Descarga la versión iOS en vivo y empieza con habilidades, temporizadores, XP, estadísticas, amigos y funciones familiares.',
+        'Descarga la versión para iOS y empieza con habilidades, temporizadores, XP, estadísticas, amigos y funciones familiares.',
       iosCta: 'Abrir App Store',
       androidTitle: 'Android',
       androidStatus: 'Disponible ahora en Google Play',
@@ -1684,73 +1898,118 @@ export const marketingCopy = {
       qrAndroid: '¿Estás en el ordenador? Escanea el código con tu móvil Android para abrir esta página allí.',
       screenshotsHeading: 'Mira la app antes de instalar',
       screenshotsBody:
-        'Estas capturas provienen de la app real SkillQuest con datos demo limpios.',
+        'Estas capturas son de la app SkillQuest real, con datos de ejemplo.',
       finalHeading: 'Elige tu plataforma',
       finalBody:
         'Los usuarios de iOS y Android pueden instalar ahora.'
     },
     pricing: {
-      metaTitle: 'Precios de SkillQuest | Premium y Family',
+      metaTitle: 'Precios de SkillQuest | Familia y Premium',
       metaDescription:
-        `Compara Free, Premium y Family para SkillQuest. Premium cuesta ${PRICES.es.premiumMonthly}/mes o ${PRICES.es.premiumYearly}/año. Family cuesta ${PRICES.es.familyMonthly}/mes o ${PRICES.es.familyYearly}/año.`,
+        `Familia: ayuda a tu hijo o hija a practicar, con Premium para hasta 6 miembros, por ${PRICES.es.familyMonthly} al mes. Premium para ti: ${PRICES.es.premiumMonthly} al mes.`,
       title: 'Precios de SkillQuest',
       subtitle:
-        'Empieza gratis. Premium añade temas extra y Family, herramientas para padres.',
-      billingNote: 'Las suscripciones se gestionan mediante App Store o Google Play.',
+        'Empieza gratis y sin cuenta. Elige Familia para ayudar a tu hijo o hija a practicar, o Premium para ti.',
+      billingNote:
+        'Las suscripciones se gestionan mediante App Store o Google Play. La tienda muestra el precio para tu país.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.es.free,
-          cadence: 'Empieza al instante',
+          name: 'Familia',
+          badge: 'La mejor opción para familias',
+          price: `${PRICES.es.familyMonthly}/mes`,
+          cadence: `${PRICES.es.familyYearly}/año`,
           description:
-            'Todo lo que necesitas para practicar y ver tu progreso. Puedes empezar sin cuenta.',
-          features: [
-            'Todas las técnicas de temporizador',
-            '185 habilidades',
-            'XP y niveles',
-            'Estadísticas',
-            'Días activos',
-            'Amigos y retos',
-            'Guest Mode'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.es.premiumMonthly}/mes`,
-          cadence: `${PRICES.es.premiumYearly}/año`,
-          description:
-            'Para quien quiere temas extra. Todo lo demás en SkillQuest es gratis.',
-          features: [
-            'Temas extra',
-            'Todo lo de Free'
+            'Para madres y padres que quieren ayudar a sus hijos a practicar. Para un máximo de 6 miembros.',
+          note: 'Para dos personas, Familia ya cuesta menos que dos suscripciones Premium.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium para cada miembro de la familia',
+                'Inicia el temporizador desde tu propio móvil y el tiempo cuenta para tu hijo o hija',
+                'Consulta todas las estadísticas de tu hijo o hija y un informe semanal',
+                'Fija objetivos para tu hijo o hija',
+                'Envía un mensaje de ánimo, acuerda una recompensa y crea un plan de práctica',
+                'Recibe un mensaje cuando tu hijo o hija haya practicado 5 minutos o más, si activas esta opción'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.es.familyMonthly}/mes`,
-          cadence: `${PRICES.es.familyYearly}/año`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.es.premiumMonthly}/mes`,
+          cadence: `${PRICES.es.premiumYearly}/año`,
           description:
-            'Para padres que quieren acompañar la práctica en casa: gestión familiar, temporizadores para niños, estadísticas infantiles, metas y cumplidos, además de los temas Premium.',
-          features: [
-            'Gestión familiar',
-            'Iniciar temporizadores para niños',
-            'Ver estadísticas infantiles, con permiso',
-            'Metas y cumplidos',
-            'Temas Premium para el hogar'
-          ]
+            'Para ti: mira más atrás, ponte más objetivos y guarda tus propias series.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Todo lo incluido en Gratis',
+                'Estadísticas por mes y año, comparadas con el periodo anterior',
+                'Análisis: tu calendario de práctica, tus récords y cuándo practicas más',
+                'Un objetivo semanal para cada habilidad que practicas y objetivos a largo plazo, como 100 horas de piano',
+                'Serie personalizada: guarda tus propias rondas y descansos, como 4 × 25 minutos',
+                'Más recordatorios, más habilidades propias y temas adicionales'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Gratis',
+          badge: '',
+          price: PRICES.es.free,
+          cadence: 'Empieza al instante',
+          description:
+            'Todo lo que necesitas para practicar y ver tu progreso. Puedes empezar sin cuenta.',
+          note: '',
+          groups: [
+            {
+              title: 'Sin cuenta',
+              features: [
+                'Más de 180 habilidades y seis técnicas de temporizador, entre ellas Pomodoro y Deep Work',
+                'XP y niveles',
+                'Tus estadísticas por día y semana, hasta 30 días atrás',
+                'Un objetivo semanal para una habilidad',
+                'Un recordatorio de práctica a la hora que elijas',
+                'Un widget en la pantalla de inicio con tus minutos de hoy y un botón que abre el temporizador'
+              ]
+            },
+            {
+              title: 'Con una cuenta gratuita',
+              features: [
+                'Tu progreso en más de un dispositivo',
+                'Un registro de práctica: la lista de tus sesiones de los últimos 30 días',
+                'Días activos: un día cuenta si practicas 10 minutos, y tu total nunca se reinicia',
+                'Una habilidad propia, con su nombre y su icono',
+                'Temas y estilos de temporizador para desbloquear',
+                'Amigos (los niños, solo con permiso de su madre o padre) y retos para adultos',
+                'Un grupo familiar donde madres y padres pueden ver cuánto tiempo ha practicado cada hijo o hija en los últimos 7 días'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: '¿Puedo empezar sin pagar?',
           answer:
-            'Sí. Los temporizadores, las habilidades, los XP, los niveles, las estadísticas, los días activos, los amigos y los retos son gratis. Con Guest Mode puedes empezar sin cuenta.'
+            'Sí. Los temporizadores, las habilidades, los XP, los niveles y las estadísticas por día y semana (hasta 30 días atrás) son gratis, incluso sin cuenta. Con una cuenta gratuita también tienes días activos, amigos (los niños, solo con permiso de su madre o padre) y retos para adultos.'
         },
         {
-          question: '¿Cuáles son los precios finales?',
+          question: '¿Cuánto cuesta una suscripción?',
           answer:
-            `Premium cuesta ${PRICES.es.premiumMonthly} al mes o ${PRICES.es.premiumYearly} al año. Family cuesta ${PRICES.es.familyMonthly} al mes o ${PRICES.es.familyYearly} al año.`
+            `Familia cuesta ${PRICES.es.familyMonthly} al mes o ${PRICES.es.familyYearly} al año. Premium cuesta ${PRICES.es.premiumMonthly} al mes o ${PRICES.es.premiumYearly} al año. La tienda muestra el precio para tu país.`
+        },
+        {
+          question: '¿Cuál es la diferencia entre Premium y Familia?',
+          answer:
+            'Premium es para una persona. Familia es para un máximo de 6 miembros: todos tienen Premium, y las madres y los padres tienen herramientas adicionales para ayudar a sus hijos a practicar.'
         },
         {
           question: '¿Cómo cancelo?',
@@ -1762,10 +2021,10 @@ export const marketingCopy = {
     featuresPage: {
       metaTitle: 'Funciones de SkillQuest | Temporizadores, XP, stats, amigos, familia',
       metaDescription:
-        'Explora funciones de SkillQuest para seguimiento de habilidades, temporizadores, XP, niveles, estadísticas, amigos, retos, familia, Guest Mode y sincronización privada.',
+        'Descubre las funciones de SkillQuest: seguimiento de habilidades, temporizadores, XP, niveles, estadísticas, amigos, retos, familia y modo invitado.',
       title: 'Funciones que convierten práctica en progreso',
       subtitle:
-        'SkillQuest se basa en el ciclo importante: elige una habilidad, concéntrate, gana XP, revisa progreso y vuelve mañana.',
+        'SkillQuest sigue un ciclo sencillo: elige una habilidad, concéntrate, gana XP, revisa tu progreso y vuelve mañana.',
       sections: [
         {
           title: 'Registra cualquier habilidad',
@@ -1773,24 +2032,24 @@ export const marketingCopy = {
             'Usa SkillQuest para estudiar, hacer deporte, practicar música, leer, programar, crear o fortalecer hábitos.'
         },
         {
-          title: 'Temporizadores de enfoque',
+          title: 'Temporizadores de concentración',
           body:
-            'Usa técnicas como Pomodoro, Deep Work, Flowtime, 52-17, sesiones personalizadas y EMOM cuando la app lo permita.'
+            'Usa Pomodoro, 52-17, Deep Work, Flowtime, Hasta la hora o EMOM. Las seis técnicas son gratis. Con Premium también puedes guardar una serie personalizada, con tus propias rondas y descansos.'
         },
         {
           title: 'Progreso que puedes revisar',
           body:
-            'XP, niveles, días activos, historial de sesiones y gráficos muestran lo que realmente practicaste.'
+            'Los XP, los niveles y los gráficos muestran lo que has practicado de verdad. Con una cuenta gratuita, también ves tus días activos y tus sesiones de los últimos 30 días. Los gráficos por día y semana son gratis. Los gráficos por mes y año vienen con Premium.'
         },
         {
           title: 'Motivación con límites',
           body:
-            'Amigos, retos y funciones Family añaden responsabilidad sin sustituir el trabajo real.'
+            'Los amigos y las herramientas de Familia te ayudan a seguir practicando. Los retos son para adultos, y los niños solo pueden añadir amigos con permiso de su madre o padre.'
         },
         {
           title: 'Práctica guiada por padres',
           body:
-            'Con Family, los padres pueden ver cuándo los niños inician temporizadores, iniciar temporizadores para ellos y conectar la práctica con una meta clara.'
+            'Con Familia, los padres pueden iniciar un temporizador para un hijo o hija, ver todas sus estadísticas, acordar objetivos y recompensas, y crear un plan de práctica. Cada miembro tiene Premium.'
         }
       ]
     }
@@ -1800,7 +2059,7 @@ export const marketingCopy = {
     meta: {
       title: 'SkillQuest | Sviluppa le tue abilità con timer, XP e funzioni famiglia',
       description:
-        'SkillQuest aiuta persone e famiglie a sviluppare le proprie abilità con timer di concentrazione, XP, statistiche, amici, sfide e sincronizzazione rispettosa della privacy.'
+        'SkillQuest aiuta persone e famiglie a sviluppare le proprie abilità con timer di concentrazione, XP, statistiche, amici e sfide, e rispetta la privacy.'
     },
     nav: {
       features: 'Funzioni',
@@ -1835,50 +2094,55 @@ export const marketingCopy = {
       ]
     },
     familySupport: {
-      badge: 'Abbonamento Family',
+      badge: 'Abbonamento Famiglia',
       heading: 'Dai struttura alla routine dei tuoi figli senza prendere il controllo dei loro progressi',
       body:
-        'Con l’abbonamento Family, i genitori possono vedere quando un figlio avvia un timer di concentrazione e possono avviare i timer per i figli quando è il momento di fare pratica. Così la famiglia ha un ritmo condiviso: il figlio sa su cosa lavorare e i genitori possono sostenere la routine senza dover tirare a indovinare.',
+        'Con l’abbonamento Famiglia, i genitori possono creare un programma di pratica, avviare il timer sul proprio telefono e vedere su cosa si è esercitato il figlio. Così la famiglia ha un ritmo condiviso: il figlio sa su cosa lavorare e i genitori possono sostenere la routine senza dover tirare a indovinare.',
       items: [
         {
-          title: 'Vedi l’attività dei timer',
+          title: 'Vedi su cosa si è esercitato tuo figlio',
           body:
-            'Segui quando iniziano le sessioni, così le conversazioni su scuola, sport, musica o creatività partono da uno sforzo visibile.'
+            'Guarda le statistiche complete e un rapporto settimanale, così le conversazioni su scuola, sport, musica o creatività partono da uno sforzo visibile.'
         },
         {
-          title: 'Avvia timer per i figli',
+          title: 'Avvia il timer sul tuo telefono',
           body:
-            'Aiuta tuo figlio a iniziare una sessione di concentrazione dalla sezione famiglia, con un passo successivo chiaro.'
+            'Inizia una sessione quando è il momento di esercitarsi. Il tempo conta per tuo figlio, non per te.'
         },
         {
           title: 'Lavora verso un obiettivo',
           body:
-            'XP, livelli e progressi delle abilità rendono visibile la pratica costante a genitori e figli.'
+            'Fissa un obiettivo, concorda una ricompensa, crea un programma di pratica e invia un incoraggiamento quando le cose vanno bene.'
         },
         {
-          title: 'Incluso in Family',
+          title: 'Premium per ogni membro',
           body:
-            `Queste funzioni genitore-figlio fanno parte dell’abbonamento Family a ${PRICES.it.familyMonthly}/mese o ${PRICES.it.familyYearly}/anno.`
+            `Il piano Famiglia include Premium per te e per gli altri membri, fino a 6 in tutto, e costa ${PRICES.it.familyMonthly}/mese o ${PRICES.it.familyYearly}/anno.`
         }
       ],
       note:
-        'Le funzioni famiglia richiedono un abbonamento Family e sono pensate per offrire orientamento, struttura e motivazione condivisa.',
-      cta: 'Vedi Family',
-      imageAlt: 'Screenshot del gruppo famiglia in SkillQuest'
+        'Il gruppo famiglia è gratis e mostra ai genitori per quanto tempo ogni figlio si è esercitato negli ultimi 7 giorni. Per le funzioni qui sopra serve l’abbonamento Famiglia.',
+      cta: 'Vedi il piano Famiglia',
+      imageAlt: 'Crea un programma con tuo figlio'
     },
     product: {
       heading: 'Progressi reali, non un’altra lista vaga di abitudini',
       body:
         'SkillQuest collega timer, abilità, XP, giorni attivi, statistiche, amici, sfide e funzioni famiglia in un’unica app mobile, semplice e mirata.',
       captions: [
-        'Sviluppa ogni abilità',
-        'Concentrati con i timer',
-        'Ottieni ricompense XP',
-        'Vedi i progressi',
-        'Cresci insieme agli altri',
-        'Guida la crescita di ogni figlio',
-        'Personalizza a modo tuo'
-      ]
+        'Guarda crescere le tue abilità',
+        'Inizia con dieci minuti',
+        'Ogni minuto conta',
+        'Il tuo tempo di pratica sulla Home',
+        'Scopri il tuo ritmo di pratica',
+        'Segui i progressi di tuo figlio',
+        'Crea un programma con tuo figlio',
+        'Scegli uno stile adatto a te'
+      ],
+      subscriptionLabels: {
+        family: 'Abbonamento Famiglia',
+        premium: 'Con Premium'
+      }
     },
     benefits: {
       heading: 'Perché gli utenti continuano a usare SkillQuest',
@@ -1891,17 +2155,17 @@ export const marketingCopy = {
         {
           title: 'XP, livelli e giorni attivi',
           body:
-            'Rendi visibili i progressi dopo ogni sessione con ricompense che rafforzano la costanza.'
+            'XP e livelli crescono con ogni minuto intero di pratica. Per i giorni attivi serve un account gratuito.'
         },
         {
           title: 'Statistiche per abilità',
           body:
-            'Controlla tempo, sessioni e crescita per giorno, settimana, mese e anno.'
+            'Vedi gratis il tuo tempo per giorno e settimana. Mese e anno sono inclusi in Premium.'
         },
         {
           title: 'Motivazione sociale e familiare',
           body:
-            'Usa amici, sfide e funzioni famiglia quando condividere i tuoi impegni con qualcuno ti dà la spinta giusta.'
+            'Aggiungi amici o esercitati in famiglia. Gli adulti possono anche sfidarsi tra loro.'
         },
         {
           title: 'Temi e personalizzazione',
@@ -1918,7 +2182,7 @@ export const marketingCopy = {
     pricingPreview: {
       heading: 'Abbonamenti semplici',
       body:
-        `Premium costa ${PRICES.it.premiumMonthly}/mese o ${PRICES.it.premiumYearly}/anno. Family costa ${PRICES.it.familyMonthly}/mese o ${PRICES.it.familyYearly}/anno.`,
+        `Il piano Famiglia aggiunge strumenti per i genitori e Premium per un massimo di 6 membri, a ${PRICES.it.familyMonthly}/mese o ${PRICES.it.familyYearly}/anno. Premium aggiunge statistiche complete, analisi, più obiettivi e temi extra, a ${PRICES.it.premiumMonthly}/mese o ${PRICES.it.premiumYearly}/anno.`,
       cta: 'Vedi i piani'
     },
     trust: {
@@ -1933,7 +2197,7 @@ export const marketingCopy = {
     lead: {
       badge: 'Newsletter',
       heading: 'Iscriviti alla newsletter',
-      subheading: "Di tanto in tanto un'email con le novità di SkillQuest e consigli per sviluppare le tue abilità, da solo o insieme ai tuoi figli.",
+      subheading: "Di tanto in tanto un'email con le novità di SkillQuest e consigli per sviluppare le tue abilità, per conto tuo o insieme ai tuoi figli.",
       placeholder: 'tu@example.com',
       emailLabel: 'Indirizzo email',
       submit: 'Iscriviti',
@@ -1942,7 +2206,7 @@ export const marketingCopy = {
       success: "Controlla la tua casella di posta e conferma con il link nell'email.",
       rateLimited: "Ci hai già provato un paio di volte. Riprova tra un'ora.",
       busy: 'Oggi non possiamo più inviare email di conferma. Riprova domani.',
-      invalidEmail: 'Inserisci un indirizzo e-mail valido.',
+      invalidEmail: 'Inserisci un indirizzo email valido.',
       error: 'Si è verificato un errore. Riprova.',
       privacy: 'Niente spam. Ogni newsletter ha un link per annullare l’iscrizione.',
       privacyLink: 'Come trattiamo i tuoi dati'
@@ -1998,67 +2262,112 @@ export const marketingCopy = {
         'Puoi installare subito l’app su iOS e Android.'
     },
     pricing: {
-      metaTitle: 'Prezzi SkillQuest | Premium e Family',
+      metaTitle: 'Prezzi SkillQuest | Famiglia e Premium',
       metaDescription:
-        `Confronta Free, Premium e Family per SkillQuest. Premium costa ${PRICES.it.premiumMonthly}/mese o ${PRICES.it.premiumYearly}/anno. Family costa ${PRICES.it.familyMonthly}/mese o ${PRICES.it.familyYearly}/anno.`,
+        `Famiglia: aiuta i tuoi figli a esercitarsi, con Premium per un massimo di 6 membri, a ${PRICES.it.familyMonthly} al mese. Premium per te: ${PRICES.it.premiumMonthly} al mese.`,
       title: 'Prezzi SkillQuest',
       subtitle:
-        'Inizia gratis. Premium aggiunge temi extra, Family strumenti per i genitori.',
-      billingNote: 'Gli abbonamenti sono gestiti tramite App Store o Google Play.',
+        'Inizia gratis e senza account. Scegli Famiglia per aiutare i tuoi figli a esercitarsi, oppure Premium per te.',
+      billingNote:
+        'Gli abbonamenti sono gestiti tramite App Store o Google Play. Lo store mostra il prezzo per il tuo Paese.',
       plans: [
         {
-          name: 'Free',
-          price: PRICES.it.free,
-          cadence: 'Inizia subito',
+          name: 'Famiglia',
+          badge: 'La scelta migliore per le famiglie',
+          price: `${PRICES.it.familyMonthly}/mese`,
+          cadence: `${PRICES.it.familyYearly}/anno`,
           description:
-            'Tutto ciò che ti serve per esercitarti e vedere i tuoi progressi. Puoi iniziare senza account.',
-          features: [
-            'Tutte le tecniche di timer',
-            '185 abilità',
-            'XP e livelli',
-            'Statistiche',
-            'Giorni attivi',
-            'Amici e sfide',
-            'Modalità ospite'
-          ]
-        },
-        {
-          name: 'Premium',
-          price: `${PRICES.it.premiumMonthly}/mese`,
-          cadence: `${PRICES.it.premiumYearly}/anno`,
-          description:
-            'Per chi vuole temi extra. Tutto il resto in SkillQuest è gratuito.',
-          features: [
-            'Temi extra',
-            'Tutto ciò che c’è in Free'
+            'Per i genitori che vogliono aiutare i figli a esercitarsi. Fino a 6 membri.',
+          note: 'Per due persone, Famiglia costa già meno di due abbonamenti Premium.',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Premium per ogni membro della famiglia',
+                'Avvia il timer sul tuo telefono e il tempo viene registrato per tuo figlio o tua figlia',
+                'Guarda le sue statistiche complete e un rapporto settimanale',
+                'Imposta obiettivi per tuo figlio o tua figlia',
+                'Invia un incoraggiamento, concorda una ricompensa e crea un programma di pratica',
+                'Ricevi un messaggio quando tuo figlio o tua figlia ha fatto pratica per almeno 5 minuti, se attivi questa opzione'
+              ]
+            }
           ],
           highlighted: true
         },
         {
-          name: 'Family',
-          price: `${PRICES.it.familyMonthly}/mese`,
-          cadence: `${PRICES.it.familyYearly}/anno`,
+          name: 'Premium',
+          badge: '',
+          price: `${PRICES.it.premiumMonthly}/mese`,
+          cadence: `${PRICES.it.premiumYearly}/anno`,
           description:
-            'Per i genitori che vogliono accompagnare la pratica a casa: gestione della famiglia, timer per i figli, statistiche dei figli, obiettivi e complimenti, più i temi Premium.',
-          features: [
-            'Gestione famiglia',
-            'Avvia i timer per i figli',
-            'Vedi le statistiche dei figli, con autorizzazione',
-            'Obiettivi e complimenti',
-            'Temi Premium per la famiglia'
-          ]
+            'Per te: guarda più indietro, fissa più obiettivi e salva le tue serie.',
+          note: '',
+          groups: [
+            {
+              title: '',
+              features: [
+                'Tutto ciò che è gratis',
+                'Statistiche per mese e anno, a confronto con il periodo precedente',
+                'Analisi: il calendario dei tuoi giorni di pratica, i tuoi record e quando ti eserciti di più',
+                'Un obiettivo settimanale per ogni abilità che pratichi e obiettivi a lungo termine, come 100 ore di pianoforte',
+                'Serie personalizzata: salva i tuoi giri e le tue pause, come 4 × 25 minuti',
+                'Più promemoria, più abilità personali e temi extra'
+              ]
+            }
+          ],
+          highlighted: false
+        },
+        {
+          name: 'Gratis',
+          badge: '',
+          price: PRICES.it.free,
+          cadence: 'Inizia subito',
+          description:
+            'Tutto ciò che ti serve per esercitarti e vedere i tuoi progressi. Puoi iniziare senza account.',
+          note: '',
+          groups: [
+            {
+              title: 'Senza account',
+              features: [
+                'Più di 180 abilità e sei tecniche del timer, tra cui Pomodoro e Deep Work',
+                'XP e livelli',
+                'Le tue statistiche degli ultimi 30 giorni, per giorno e per settimana',
+                'Un obiettivo settimanale per una delle tue abilità',
+                'Un promemoria per esercitarti, all’ora che scegli tu',
+                'Un widget nella schermata Home con i minuti di oggi e un pulsante che apre il timer'
+              ]
+            },
+            {
+              title: 'Con un account gratuito',
+              features: [
+                'I tuoi progressi su più dispositivi',
+                'Un diario di pratica: l’elenco delle tue sessioni degli ultimi 30 giorni',
+                'Giorni attivi: conta ogni giorno con almeno 10 minuti di pratica e il tuo totale non si azzera mai',
+                'Un’abilità personale, con un nome e un’icona tutti suoi',
+                'Temi e stili del timer da sbloccare',
+                'Amici (a un bambino serve il permesso di un genitore) e sfide tra adulti',
+                'Un gruppo famiglia in cui i genitori possono vedere per quanto tempo ogni figlio si è esercitato negli ultimi 7 giorni'
+              ]
+            }
+          ],
+          highlighted: false
         }
       ],
       faq: [
         {
           question: 'Posso iniziare senza pagare?',
           answer:
-            'Sì. Timer, abilità, XP, livelli, statistiche, giorni attivi, amici e sfide sono gratuiti. Con la Modalità ospite puoi iniziare senza account.'
+            'Sì. Timer, abilità, XP, livelli e statistiche per giorno e settimana (fino a 30 giorni indietro) sono gratis, anche senza account. Con un account gratuito hai anche i giorni attivi, gli amici (a un bambino serve il permesso di un genitore) e le sfide tra adulti.'
         },
         {
-          question: 'Quali sono i prezzi finali?',
+          question: 'Quanto costa un abbonamento?',
           answer:
-            `Premium costa ${PRICES.it.premiumMonthly} al mese o ${PRICES.it.premiumYearly} all’anno. Family costa ${PRICES.it.familyMonthly} al mese o ${PRICES.it.familyYearly} all’anno.`
+            `Famiglia costa ${PRICES.it.familyMonthly} al mese o ${PRICES.it.familyYearly} all’anno. Premium costa ${PRICES.it.premiumMonthly} al mese o ${PRICES.it.premiumYearly} all’anno. Lo store mostra il prezzo per il tuo Paese.`
+        },
+        {
+          question: 'Qual è la differenza tra Premium e Famiglia?',
+          answer:
+            'Premium è per una persona. Famiglia è per un massimo di 6 membri: tutti hanno Premium e i genitori hanno strumenti in più per aiutare i figli a esercitarsi.'
         },
         {
           question: 'Come posso annullare l’abbonamento?',
@@ -2070,7 +2379,7 @@ export const marketingCopy = {
     featuresPage: {
       metaTitle: 'Funzioni SkillQuest | Timer, XP, statistiche, amici, famiglia',
       metaDescription:
-        'Scopri le funzioni di SkillQuest: tracciamento delle abilità, timer, XP, livelli, statistiche, amici, sfide, famiglia, Modalità ospite e sincronizzazione attenta alla privacy.',
+        'Scopri le funzioni di SkillQuest: timer di concentrazione, abilità, XP, livelli, statistiche, amici, sfide, strumenti per la famiglia e Modalità ospite.',
       title: 'Funzioni che trasformano la pratica in progresso',
       subtitle:
         'SkillQuest si basa sul ciclo che conta: scegli un’abilità, concentrati, guadagna XP, rivedi i progressi e torna domani.',
@@ -2083,22 +2392,22 @@ export const marketingCopy = {
         {
           title: 'Timer di concentrazione',
           body:
-            'Usa tecniche come Pomodoro, Deep Work, Flowtime, 52-17, sessioni personalizzate ed EMOM quando supportate dall’app.'
+            'Usa Pomodoro, 52-17, Deep Work, Flowtime, Fino all’ora o EMOM. Sono tutte e sei gratis. Con Premium puoi anche salvare una serie personalizzata, con i tuoi giri e le tue pause.'
         },
         {
           title: 'Progressi verificabili',
           body:
-            'XP, livelli, giorni attivi, cronologia sessioni e grafici mostrano cosa hai davvero praticato.'
+            'XP, livelli e grafici mostrano cosa hai davvero praticato. Con un account gratuito vedi anche i giorni attivi e le tue sessioni degli ultimi 30 giorni. I grafici per giorno e settimana sono gratis. Mese e anno sono inclusi in Premium.'
         },
         {
           title: 'Motivazione senza pressioni',
           body:
-            'Amici, sfide e funzioni Family ti danno un motivo in più per impegnarti, senza sostituire il lavoro vero.'
+            'Gli amici e gli strumenti del piano Famiglia ti aiutano a continuare. Le sfide sono per adulti, e un bambino ha amici solo se un genitore lo permette.'
         },
         {
           title: 'Pratica guidata dai genitori',
           body:
-            'Con Family, i genitori possono vedere quando i figli avviano timer, avviare timer per loro e collegare la pratica a un obiettivo chiaro.'
+            'Con il piano Famiglia, i genitori possono avviare un timer per un figlio, vedere le statistiche complete, concordare obiettivi e ricompense e creare un programma di pratica. Ogni membro ha Premium.'
         }
       ]
     }
