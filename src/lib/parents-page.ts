@@ -64,21 +64,21 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "De familiefunctie",
     "family": [
-      "Met de familiefunctie zie je als ouder de voortgang van je kind.",
+      "Met het familieabonnement zie je de volledige statistieken van je kind en een weekrapport. Je kunt een aanmoediging sturen, een beloning afspreken en een oefenschema maken. Alle leden (maximaal 6) krijgen Premium.",
       "Is je kind nog jong, dan start je de timer op je eigen telefoon en telt de oefentijd mee bij je kind.",
-      "De familiefunctie hoort bij het Family-abonnement van {familyMonthly} per maand of {familyYearly} per jaar. De rest van de app is gratis."
+      "Een familiegroep is gratis en laat zien hoe lang je kind de afgelopen 7 dagen heeft geoefend. Voor de volledige statistieken en de timer op je eigen telefoon heb je het familieabonnement nodig: {familyMonthly} per maand of {familyYearly} per jaar."
     ],
     "safeHeading": "Gemaakt met kinderen in gedachten",
     "safe": [
       "Geen reclame in de app.",
-      "Voor kinderaccounts staan vrienden en aankopen uit.",
+      "Vrienden staan uit tot een ouder ze aanzet, en een kind kan nooit iets kopen.",
       "Je kind kiest zelf wat het oefent; de app beloont oefenen, niet presteren."
     ],
     "faqHeading": "Veelgestelde vragen",
     "faq": [
       {
         "q": "Vanaf welke leeftijd kan mijn kind SkillQuest gebruiken?",
-        "a": "SkillQuest is gemaakt voor kinderen en volwassenen. Is je kind nog jong, dan kun je met de familiefunctie de timer op je eigen telefoon starten."
+        "a": "SkillQuest is gemaakt voor kinderen en volwassenen. Met het familieabonnement kun je de timer voor een jong kind ook op je eigen telefoon starten."
       },
       {
         "q": "Is een app niet gewoon extra schermtijd?",
@@ -86,7 +86,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
       },
       {
         "q": "Wat kost SkillQuest?",
-        "a": "Installeren is gratis en er is geen reclame. De familiefunctie hoort bij het Family-abonnement van {familyMonthly} per maand of {familyYearly} per jaar."
+        "a": "SkillQuest installeren is gratis en er is geen reclame. Een familiegroep is ook gratis. Er zijn twee abonnementen: Premium voor één persoon, en Familie voor maximaal 6 leden, voor {familyMonthly} per maand of {familyYearly} per jaar."
       },
       {
         "q": "Werkt het op Android?",
@@ -101,7 +101,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     "metaDescription": "A timer that tracks progress for reading, playing an instrument, or doing homework. Created by a dad. Free to install, with no ads.",
     "eyebrow": "For parents",
     "title": "Practice a little every day, and see how it all adds up",
-    "subtitle": "SkillQuest is a timer that tracks progress in reading, a musical instrument, or anything else your child is practicing. After each session, you can see how that skill is improving.",
+    "subtitle": "SkillQuest is a timer that tracks progress in reading, a musical instrument, or anything else your child is practicing. After each session, you can see the practice time grow.",
     "iosCta": "Download for iPhone and iPad",
     "androidCta": "Download for Android",
     "freeNote": "Free to install, with no ads.",
@@ -129,21 +129,21 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "The family feature",
     "family": [
-      "With the family feature, you as a parent can track your child’s progress.",
+      "With the Family subscription, you see your child’s full statistics and a weekly report. You can send an encouragement, agree on a reward, and make a practice schedule. Every member, up to 6, gets Premium.",
       "If your child is still young, you can start the timer on your own phone, and the practice time will count toward your child’s total.",
-      "The family feature is included with the Family subscription at {familyMonthly} per month or {familyYearly} per year. The rest of the app is free."
+      "A family group is free and shows how long your child practiced in the last 7 days. For the full statistics and the timer on your own phone, you need the Family subscription: {familyMonthly} per month or {familyYearly} per year."
     ],
     "safeHeading": "Created with children in mind",
     "safe": [
       "No ads in the app.",
-      "Friends and in-app purchases are disabled for children’s accounts.",
+      "Friends stay off until a parent switches them on, and a child can never buy anything.",
       "Your child chooses what to practice; the app rewards practice, not performance."
     ],
     "faqHeading": "Frequently asked questions",
     "faq": [
       {
         "q": "At what age can my child start using SkillQuest?",
-        "a": "SkillQuest is designed for both children and adults. If your child is still young, you can use the family feature to start the timer on your own phone."
+        "a": "SkillQuest is designed for both children and adults. With the Family subscription, you can also start the timer for a young child on your own phone."
       },
       {
         "q": "Isn’t an app just more screen time?",
@@ -151,7 +151,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
       },
       {
         "q": "How much does SkillQuest cost?",
-        "a": "Installation is free, and there are no ads. The family feature is included with the Family subscription at {familyMonthly} per month or {familyYearly} per year."
+        "a": "SkillQuest is free to install and has no ads. A family group is free too. There are two subscriptions: Premium for one person, and Family for up to 6 members at {familyMonthly} per month or {familyYearly} per year."
       },
       {
         "q": "Does it work on Android?",
@@ -165,8 +165,8 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     "metaTitle": "SkillQuest für Eltern: Jeden Tag üben, Fortschritte sichtbar machen",
     "metaDescription": "Ein Timer mit Fortschrittsanzeige fürs Lesen, für ein Instrument oder für Hausaufgaben. Von einem Vater entwickelt. Kostenlos zu installieren, ohne Werbung.",
     "eyebrow": "Für Eltern",
-    "title": "Jeden Tag ein bisschen üben und sehen, wie sich das auszahlt",
-    "subtitle": "SkillQuest ist ein Timer mit Fortschrittsanzeige fürs Lesen, ein Instrument oder was auch immer dein Kind gerade übt. Nach jeder Sitzung siehst du, wie sich diese Fähigkeit verbessert.",
+    "title": "Jeden Tag ein bisschen üben und sehen, wie es sich summiert",
+    "subtitle": "SkillQuest ist ein Timer mit Fortschrittsanzeige fürs Lesen, ein Instrument oder was auch immer dein Kind gerade übt. Nach jeder Sitzung siehst du, wie die Übungszeit wächst.",
     "iosCta": "Download für iPhone und iPad",
     "androidCta": "Für Android herunterladen",
     "freeNote": "Kostenlos zum Installieren, ohne Werbung.",
@@ -194,21 +194,21 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "Die Familienfunktion",
     "family": [
-      "Mit der Familienfunktion kannst du als Elternteil den Fortschritt deines Kindes verfolgen.",
+      "Mit dem Familienabo siehst du die vollständigen Statistiken deines Kindes und einen Wochenbericht. Du kannst eine Ermutigung senden, eine Belohnung vereinbaren und einen Übungsplan erstellen. Jedes der bis zu 6 Mitglieder bekommt Premium.",
       "Wenn dein Kind noch klein ist, startest du den Timer auf deinem eigenen Handy und die Übungszeit wird bei deinem Kind mitgezählt.",
-      "Die Familienfunktion ist im Family-Abo von {familyMonthly} pro Monat oder {familyYearly} pro Jahr enthalten. Der Rest der App ist kostenlos."
+      "Eine Familiengruppe ist kostenlos und zeigt, wie lange dein Kind in den letzten 7 Tagen geübt hat. Für die vollständigen Statistiken und den Timer auf deinem eigenen Handy brauchst du das Familienabo: {familyMonthly} pro Monat oder {familyYearly} pro Jahr."
     ],
     "safeHeading": "Entwickelt mit Blick auf Kinder",
     "safe": [
       "Keine Werbung in der App.",
-      "Für Kinderkonten sind Freunde und Käufe deaktiviert.",
+      "Die Freundesfunktion bleibt ausgeschaltet, bis ein Elternteil sie einschaltet, und ein Kind kann nie etwas kaufen.",
       "Dein Kind entscheidet selbst, was es übt; die App belohnt das Üben, nicht die Leistung."
     ],
     "faqHeading": "Häufig gestellte Fragen",
     "faq": [
       {
         "q": "Ab welchem Alter kann mein Kind SkillQuest nutzen?",
-        "a": "SkillQuest wurde für Kinder und Erwachsene entwickelt. Wenn dein Kind noch klein ist, kannst du mit der Familienfunktion den Timer auf deinem eigenen Handy starten."
+        "a": "SkillQuest wurde für Kinder und Erwachsene entwickelt. Mit dem Familienabo kannst du den Timer für ein kleines Kind auch auf deinem eigenen Handy starten."
       },
       {
         "q": "Ist eine App nicht einfach nur zusätzliche Bildschirmzeit?",
@@ -216,7 +216,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
       },
       {
         "q": "Was kostet SkillQuest?",
-        "a": "Die Installation ist kostenlos und es gibt keine Werbung. Die Familienfunktion ist im Family-Abonnement enthalten: {familyMonthly} pro Monat oder {familyYearly} pro Jahr."
+        "a": "Die Installation ist kostenlos, und die App hat keine Werbung. Auch eine Familiengruppe ist kostenlos. Es gibt zwei Abos: Premium für eine Person und Familie für bis zu 6 Mitglieder. Familie kostet {familyMonthly} pro Monat oder {familyYearly} pro Jahr."
       },
       {
         "q": "Funktioniert das auf Android?",
@@ -231,8 +231,8 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     "metaDescription": "Un minuteur avec suivi des progrès pour la lecture, la pratique d'un instrument ou les devoirs. Créé par un papa. À installer gratuitement, sans pub.",
     "eyebrow": "Pour les parents",
     "title": "Un peu d'entraînement chaque jour, et voir que ça s'additionne",
-    "subtitle": "SkillQuest, c'est un minuteur qui suit les progrès en lecture, en musique ou dans toute autre activité que ton enfant pratique. Après chaque séance, tu peux voir comment cette compétence s'améliore.",
-    "iosCta": "Télécharge-la sur iPhone et iPad",
+    "subtitle": "SkillQuest, c'est un minuteur qui suit les progrès en lecture, en musique ou dans toute autre activité que ton enfant pratique. Après chaque session, tu vois le temps de pratique s’accumuler.",
+    "iosCta": "Télécharger pour iPhone et iPad",
     "androidCta": "Télécharger pour Android",
     "freeNote": "À installer gratuitement, sans pub.",
     "storyHeading": "Pourquoi j'ai créé SkillQuest",
@@ -259,21 +259,21 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "La fonctionnalité familiale",
     "family": [
-      "Grâce à la fonctionnalité familiale, en tant que parent, tu peux suivre les progrès de ton enfant.",
-      "Si ton enfant est encore petit, tu lances le minuteur sur ton propre téléphone et le temps d'entraînement est comptabilisé pour ton enfant.",
-      "La fonctionnalité familiale est incluse dans l'abonnement « Family » à {familyMonthly} par mois ou {familyYearly} par an. Le reste de l'appli est gratuit."
+      "Avec l’abonnement familial, tu vois les statistiques complètes de ton enfant et un rapport hebdomadaire. Tu peux envoyer un encouragement, convenir d’une récompense et créer un programme d’entraînement. Chaque membre (6 au maximum) profite de Premium.",
+      "Si ton enfant est encore petit, tu peux aussi lancer le minuteur sur ton propre téléphone et le temps d'entraînement est comptabilisé pour ton enfant.",
+      "Un groupe familial est gratuit et montre combien de temps ton enfant a pratiqué au cours des 7 derniers jours. Pour les statistiques complètes et le minuteur sur ton propre téléphone, il te faut l’abonnement familial : {familyMonthly} par mois ou {familyYearly} par an."
     ],
     "safeHeading": "Conçue en pensant aux enfants",
     "safe": [
       "Pas de pub dans l'appli.",
-      "Pour les comptes enfants, les amis et les achats sont désactivés.",
+      "La fonction Amis reste désactivée jusqu’à ce qu’un parent l’active, et un enfant ne peut jamais rien acheter.",
       "C'est ton enfant qui choisit lui-même à quoi il s'entraîne ; l'appli récompense l'entraînement, pas la performance."
     ],
     "faqHeading": "Foire aux questions",
     "faq": [
       {
         "q": "À partir de quel âge mon enfant peut-il utiliser SkillQuest ?",
-        "a": "SkillQuest est conçu pour les enfants et les adultes. Si ton enfant est encore petit, la fonctionnalité familiale te permet de lancer le minuteur depuis ton propre téléphone."
+        "a": "SkillQuest est conçu pour les enfants et les adultes. Avec l’abonnement familial, tu peux aussi lancer le minuteur pour un jeune enfant sur ton propre téléphone."
       },
       {
         "q": "Une appli, ce n'est pas juste du temps d'écran en plus ?",
@@ -281,7 +281,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
       },
       {
         "q": "Combien coûte SkillQuest ?",
-        "a": "L'installation est gratuite et il n'y a pas de pub. La fonctionnalité familiale est incluse dans l'abonnement « Family » à {familyMonthly} par mois ou {familyYearly} par an."
+        "a": "SkillQuest s’installe gratuitement et ne contient pas de pub. Un groupe familial est gratuit aussi. Il y a deux abonnements : Premium pour une personne, et Famille pour 6 membres maximum, à {familyMonthly} par mois ou {familyYearly} par an."
       },
       {
         "q": "Ça marche sur Android ?",
@@ -296,7 +296,7 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     "metaDescription": "Un temporizador con indicador de progreso para la lectura, un instrumento o los deberes. Creado por un padre. Se puede instalar gratis, sin anuncios.",
     "eyebrow": "Para padres",
     "title": "Un rato de práctica cada día, y ver cómo se va sumando",
-    "subtitle": "SkillQuest es un temporizador con seguimiento del progreso para la lectura, un instrumento o cualquier otra cosa que practique tu hijo. Después de cada sesión, verás cómo mejora esa habilidad.",
+    "subtitle": "SkillQuest es un temporizador con seguimiento del progreso para la lectura, un instrumento o cualquier otra cosa que practique tu hijo. Después de cada sesión, verás cómo crece el tiempo de práctica.",
     "iosCta": "Descárgala para iPhone y iPad",
     "androidCta": "Descárgala para Android",
     "freeNote": "Se puede instalar gratis y no tiene anuncios.",
@@ -324,29 +324,29 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "La función familiar",
     "family": [
-      "Con la función familiar, como padre o madre, puedes ver el progreso de tu hijo.",
+      "Con la suscripción familiar, ves todas las estadísticas de tu hijo y un informe semanal. Puedes enviar un mensaje de ánimo, acordar una recompensa y crear un plan de práctica. Cada miembro, hasta un máximo de 6, tiene Premium.",
       "Si tu hijo aún es pequeño, pones en marcha el temporizador en tu propio móvil y el tiempo de práctica se suma al de tu hijo.",
-      "La función familiar está incluida en la suscripción «Family» de {familyMonthly} al mes o {familyYearly} al año. El resto de la app es gratis."
+      "El grupo familiar es gratis y muestra cuánto tiempo ha practicado tu hijo en los últimos 7 días. Para ver todas las estadísticas y usar el temporizador en tu propio móvil, necesitas la suscripción familiar: {familyMonthly} al mes o {familyYearly} al año."
     ],
     "safeHeading": "Creada pensando en los niños",
     "safe": [
       "No hay publicidad en la app.",
-      "En las cuentas infantiles, las funciones de amigos y compras están desactivadas.",
+      "La función de amigos está desactivada hasta que un padre o una madre la activa, y un niño nunca puede comprar nada.",
       "Tu hijo elige por sí mismo qué practicar; la app premia el hecho de practicar, no el resultado."
     ],
     "faqHeading": "Preguntas frecuentes",
     "faq": [
       {
         "q": "¿A partir de qué edad puede usar mi hijo SkillQuest?",
-        "a": "SkillQuest está pensada para niños y adultos. Si tu hijo aún es pequeño, puedes usar la función familiar para poner en marcha el temporizador desde tu propio móvil."
+        "a": "SkillQuest está pensada para niños y adultos. Con la suscripción familiar, también puedes poner en marcha el temporizador para un niño pequeño desde tu propio móvil."
       },
       {
         "q": "¿No es una app simplemente más tiempo delante de la pantalla?",
-        "a": "El temporizador sigue funcionando mientras tu hijo lee o juega; nadie tiene que mirar la pantalla. La pantalla solo sirve para ponerlo en marcha y ver el resumen después."
+        "a": "El temporizador sigue funcionando mientras tu hijo lee o toca un instrumento; nadie tiene que mirar la pantalla. La pantalla solo sirve para ponerlo en marcha y ver el resumen después."
       },
       {
         "q": "¿Cuánto cuesta SkillQuest?",
-        "a": "La instalación es gratis y no hay anuncios. La función familiar está incluida en la suscripción «Family» de {familyMonthly} al mes o {familyYearly} al año."
+        "a": "SkillQuest se instala gratis y no tiene anuncios. El grupo familiar también es gratis. Hay dos suscripciones: Premium, para una persona, y Familia, para un máximo de 6 miembros, por {familyMonthly} al mes o {familyYearly} al año."
       },
       {
         "q": "¿Funciona en Android?",
@@ -360,8 +360,8 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     "metaTitle": "SkillQuest per i genitori: esercitarsi ogni giorno, rendere visibili i progressi",
     "metaDescription": "Un timer con indicatore di progressi per la lettura, uno strumento musicale o i compiti. Creato da un papà. Da installare gratis, senza pubblicità.",
     "eyebrow": "Per i genitori",
-    "title": "Un po' di pratica ogni giorno, e vedere che si somma",
-    "subtitle": "SkillQuest è un timer che tiene traccia dei progressi nella lettura, in uno strumento musicale o in qualsiasi altra cosa che tuo figlio sta esercitando. Dopo ogni sessione, puoi vedere come quella abilità migliora.",
+    "title": "Un po’ di pratica ogni giorno, e vedi come si somma",
+    "subtitle": "SkillQuest è un timer che tiene traccia dei progressi nella lettura, in uno strumento musicale o in qualsiasi altra cosa che tuo figlio sta esercitando. Dopo ogni sessione vedi crescere il tempo di pratica.",
     "iosCta": "Scarica per iPhone e iPad",
     "androidCta": "Scarica per Android",
     "freeNote": "Da installare gratis, senza pubblicità.",
@@ -389,29 +389,29 @@ export const parentsPage: Record<Locale, ParentsPageCopy> = {
     ],
     "familyHeading": "La funzione famiglia",
     "family": [
-      "Con la funzione famiglia, come genitore puoi seguire i progressi di tuo figlio.",
-      "Se tuo figlio è ancora piccolo, puoi avviare il timer sul tuo telefono e il tempo di esercitazione verrà conteggiato per lui.",
-      "La funzione famiglia è inclusa nell’abbonamento Family a {familyMonthly} al mese o {familyYearly} all’anno. Il resto dell’app è gratis."
+      "Con l’abbonamento Famiglia vedi le statistiche complete di tuo figlio e un rapporto settimanale. Puoi inviare un incoraggiamento, concordare una ricompensa e creare un programma di pratica. Ogni membro, fino a 6, ha Premium.",
+      "Se tuo figlio è ancora piccolo, con questo abbonamento puoi anche avviare il timer sul tuo telefono, e il tempo di pratica conta per lui.",
+      "Il gruppo famiglia è gratis e mostra per quanto tempo tuo figlio si è esercitato negli ultimi 7 giorni. Per le statistiche complete e il timer sul tuo telefono serve l’abbonamento Famiglia: {familyMonthly} al mese o {familyYearly} all’anno."
     ],
     "safeHeading": "Realizzata pensando ai bambini",
     "safe": [
       "Nessuna pubblicità nell'app.",
-      "Per gli account dei bambini, le funzioni \"amici\" e \"acquisti\" sono disattivate.",
+      "La funzione Amici resta disattivata finché un genitore non la attiva, e un bambino non può mai comprare nulla.",
       "È tuo figlio a scegliere su cosa esercitarsi; l’app premia l’impegno, non il risultato."
     ],
     "faqHeading": "Domande frequenti",
     "faq": [
       {
         "q": "A partire da che età mio figlio può usare SkillQuest?",
-        "a": "SkillQuest è pensata sia per i bambini che per gli adulti. Se tuo figlio è ancora piccolo, con la funzione famiglia puoi avviare il timer direttamente dal tuo telefono."
+        "a": "SkillQuest è pensata sia per i bambini che per gli adulti. Con l’abbonamento Famiglia puoi anche avviare il timer per un bambino piccolo sul tuo telefono."
       },
       {
         "q": "Ma un’app non è solo un modo per passare più tempo davanti allo schermo?",
-        "a": "Il timer continua a funzionare mentre tuo figlio legge o gioca; nessuno deve guardare lo schermo. Lo schermo serve solo per avviare il timer e per vedere il riepilogo dopo."
+        "a": "Il timer continua a funzionare mentre tuo figlio legge o suona; nessuno deve guardare lo schermo. Lo schermo serve solo per avviare il timer e per vedere il riepilogo dopo."
       },
       {
         "q": "Quanto costa SkillQuest?",
-        "a": "L'installazione è gratuita e non ci sono pubblicità. La funzione famiglia è inclusa nell'abbonamento Family a {familyMonthly} al mese o {familyYearly} all'anno."
+        "a": "SkillQuest si installa gratis e non ha pubblicità. Anche il gruppo famiglia è gratis. Ci sono due abbonamenti: Premium, per una persona, e Famiglia, per un massimo di 6 membri, a {familyMonthly} al mese o {familyYearly} all’anno."
       },
       {
         "q": "Funziona su Android?",

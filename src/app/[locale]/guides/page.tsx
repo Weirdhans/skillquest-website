@@ -66,22 +66,22 @@ const copyByLocale: Record<Locale, GuidesPageCopy> = {
   nl: {
     metaTitle: 'Guides | SkillQuest',
     metaDescription:
-      'Bekijk alle SkillQuest guides: focustechnieken, voortgang en motivatie, skills en Family, en personalisatie, allemaal op één plek.',
+      'Bekijk alle SkillQuest-guides: focustechnieken, voortgang en motivatie, vaardigheden en Familie, en personalisatie, allemaal op één plek.',
     eyebrow: 'Guides',
     heading: 'Alles wat je met SkillQuest kunt doen',
     subtitle:
-      'Een volledig overzicht van SkillQuest guides, gegroepeerd per onderwerp. Kies degene die past bij wat je zoekt.',
+      'Een volledig overzicht van SkillQuest-guides, gegroepeerd per onderwerp. Kies degene die past bij wat je zoekt.',
     categories: {
       focus: 'Focustechnieken',
       progress: 'Voortgang & motivatie',
-      skillsFamily: 'Skills & Family',
+      skillsFamily: 'Vaardigheden & Familie',
       personalization: 'Personalisatie & toegang'
     }
   },
   de: {
     metaTitle: 'Guides | SkillQuest',
     metaDescription:
-      'Alle SkillQuest-Guides an einem Ort: Fokustechniken, Fortschritt und Motivation, Skills und Family sowie Personalisierung.',
+      'Alle SkillQuest-Guides an einem Ort: Fokustechniken, Fortschritt und Motivation, Fähigkeiten und Familie sowie Personalisierung.',
     eyebrow: 'Guides',
     heading: 'Alles, was du mit SkillQuest tun kannst',
     subtitle:
@@ -89,14 +89,14 @@ const copyByLocale: Record<Locale, GuidesPageCopy> = {
     categories: {
       focus: 'Fokustechniken',
       progress: 'Fortschritt & Motivation',
-      skillsFamily: 'Skills & Family',
+      skillsFamily: 'Fähigkeiten & Familie',
       personalization: 'Personalisierung & Zugang'
     }
   },
   fr: {
     metaTitle: 'Guides | SkillQuest',
     metaDescription:
-      'Parcours tous les guides SkillQuest : techniques de concentration, progrès et motivation, compétences et Family, personnalisation.',
+      'Parcours tous les guides SkillQuest : techniques de concentration, progrès et motivation, compétences et famille, personnalisation.',
     eyebrow: 'Guides',
     heading: 'Toutes les façons d’utiliser SkillQuest',
     subtitle:
@@ -104,14 +104,14 @@ const copyByLocale: Record<Locale, GuidesPageCopy> = {
     categories: {
       focus: 'Techniques de concentration',
       progress: 'Progrès & motivation',
-      skillsFamily: 'Compétences & Family',
+      skillsFamily: 'Compétences & famille',
       personalization: 'Personnalisation & accès'
     }
   },
   es: {
     metaTitle: 'Guías | SkillQuest',
     metaDescription:
-      'Consulta todas las guías de SkillQuest: técnicas de concentración, progreso y motivación, habilidades y Family, y personalización.',
+      'Consulta todas las guías de SkillQuest: técnicas de concentración, progreso y motivación, habilidades y familia, y personalización.',
     eyebrow: 'Guías',
     heading: 'Todo lo que puedes hacer con SkillQuest',
     subtitle:
@@ -119,14 +119,14 @@ const copyByLocale: Record<Locale, GuidesPageCopy> = {
     categories: {
       focus: 'Técnicas de concentración',
       progress: 'Progreso y motivación',
-      skillsFamily: 'Habilidades y Family',
+      skillsFamily: 'Habilidades y familia',
       personalization: 'Personalización y acceso'
     }
   },
   it: {
     metaTitle: 'Guide | SkillQuest',
     metaDescription:
-      'Sfoglia tutte le guide di SkillQuest: tecniche di concentrazione, progresso e motivazione, abilità e Family, personalizzazione.',
+      'Sfoglia tutte le guide di SkillQuest: tecniche di concentrazione, progresso e motivazione, abilità e famiglia, personalizzazione.',
     eyebrow: 'Guide',
     heading: 'Tutto quello che puoi fare con SkillQuest',
     subtitle:
@@ -134,7 +134,7 @@ const copyByLocale: Record<Locale, GuidesPageCopy> = {
     categories: {
       focus: 'Tecniche di concentrazione',
       progress: 'Progresso e motivazione',
-      skillsFamily: 'Abilità e Family',
+      skillsFamily: 'Abilità e famiglia',
       personalization: 'Personalizzazione e accesso'
     }
   }

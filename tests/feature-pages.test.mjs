@@ -198,6 +198,8 @@ test('the template, sitemap and guides use the per-guide locales', async () => {
 
 test('the copy of the new guides follows the rules for app-search pages', async () => {
   const marketingSource = await read('src/lib/marketing.ts');
+  const premiumMonthly = marketingSource.match(/premiumMonthly: ([\d.]+)/)[1];
+  const premiumYearly = marketingSource.match(/premiumYearly: ([\d.]+)/)[1];
   const familyMonthly = marketingSource.match(/familyMonthly: ([\d.]+)/)[1];
   const familyYearly = marketingSource.match(/familyYearly: ([\d.]+)/)[1];
 
@@ -222,9 +224,10 @@ test('the copy of the new guides follows the rules for app-search pages', async 
     assert.doesNotMatch(text, /for (?:kids|children)\b/i, `${slug}: written for parents`);
     assert.match(text, /10 minutes/, `${slug} names the 10-minute default`);
 
-    // Family prices follow PRICE_AMOUNTS.
-    for (const price of text.match(/EUR [\d.]+/g) ?? []) {
-      assert.ok([`EUR ${familyMonthly}`, `EUR ${familyYearly}`].includes(price), `${slug}: ${price}`);
+    // Prices follow PRICE_AMOUNTS.
+    for (const price of text.match(/€[\d.]+\d/g) ?? []) {
+      const known = [premiumMonthly, premiumYearly, familyMonthly, familyYearly].map((amount) => `€${amount}`);
+      assert.ok(known.includes(price), `${slug}: ${price}`);
     }
   }
 });

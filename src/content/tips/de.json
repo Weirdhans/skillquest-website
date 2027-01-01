@@ -26,7 +26,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Aus dieser Nachverfolgung ist SkillQuest entstanden. Du wählst eine Fähigkeit aus, zum Beispiel Lesen oder ein Instrument, startest einen Timer und siehst nach jeder Sitzung, wie sich die Fähigkeit verbessert. Du bekommst Punkte für jede Minute Übung, nicht für das Ergebnis. Mit dem Familienmodus kannst du als Elternteil den Fortschritt deines Kindes verfolgen."
+        "body": "Aus dieser Nachverfolgung ist SkillQuest entstanden. Du wählst eine Fähigkeit aus, zum Beispiel Lesen oder ein Instrument, startest einen Timer und siehst nach jeder Sitzung, wie die Übungszeit wächst. Du bekommst Punkte für jede Minute Übung, nicht für das Ergebnis. In einer kostenlosen Familiengruppe siehst du als Elternteil, wie lange dein Kind in den letzten 7 Tagen geübt hat."
       },
       "sections": [
         {
@@ -95,7 +95,7 @@
         },
         {
           "question": "Ab welchem Alter kann ein Kind SkillQuest nutzen?",
-          "answer": "SkillQuest wurde für Kinder und Erwachsene entwickelt. Kinder nutzen den Timer, ihre Fähigkeiten und ihren eigenen Fortschritt; Freunde, Ranglisten und In-App-Käufe sind für sie ausgeschaltet. Ist dein Kind noch klein, kannst du im Familienmodus den Timer auch auf deinem eigenen Handy starten, und die Übungszeit wird deinem Kind angerechnet."
+          "answer": "SkillQuest wurde für Kinder und Erwachsene entwickelt. Kinder nutzen den Timer, ihre Fähigkeiten und ihren eigenen Fortschritt. Die Freundesfunktion gibt es nur mit Erlaubnis eines Elternteils, und Kinder können nichts kaufen. Mit dem kostenpflichtigen Familienabo kannst du den Timer auf deinem eigenen Handy starten, und die Zeit zählt für dein Kind."
         }
       ]
     },
@@ -112,7 +112,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Bei SkillQuest wählst du eine Fähigkeit aus, zum Beispiel Gitarre oder Klavier, startest einen Timer und siehst nach jeder Übungseinheit, wie sich deine Fortschritte entwickeln. Du bekommst 1 XP pro geübter Minute – die App belohnt also den Einsatz und nicht das Ergebnis. Du siehst die Stufen und den Fortschritt pro Woche. Mit der Familienfunktion kann ein Elternteil den Fortschritt eines Kindes verfolgen und den Timer auch auf dem eigenen Handy für das Kind starten. Du brauchst keine App zum Üben, aber das Nachverfolgen geht damit einfacher."
+        "body": "Bei SkillQuest wählst du eine Fähigkeit aus, zum Beispiel Gitarre oder Klavier, startest einen Timer und siehst nach jeder Übungseinheit, wie sich deine Fortschritte entwickeln. Du bekommst 1 XP pro geübter Minute – die App belohnt also den Einsatz und nicht das Ergebnis. Du siehst die Levels und den Fortschritt pro Woche. Mit dem kostenpflichtigen Familienabo siehst du die vollständigen Statistiken deines Kindes und kannst den Timer für dein Kind auf deinem eigenen Handy starten. Du brauchst keine App zum Üben, aber das Nachverfolgen geht damit einfacher."
       },
       "sections": [
         {
@@ -179,7 +179,7 @@
         },
         {
           "question": "Was kostet SkillQuest?",
-          "answer": "Die Installation ist kostenlos und es gibt keine Werbung. Es gibt auch eine kostenpflichtige Version mit Extras; was darin enthalten ist, siehst du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -196,7 +196,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "In SkillQuest wählst du eine Fähigkeit aus, startest einen Timer und siehst nach jeder Sitzung, wie sich diese verbessert. Du bekommst 1 XP pro geübter Minute – die App belohnt also den Einsatz und nicht das Ergebnis. Du siehst die Stufen und den Fortschritt pro Woche. Mit der Familienfunktion kann ein Elternteil den Fortschritt seines Kindes verfolgen und den Timer auch auf dem eigenen Handy für das Kind starten. Der Timer läuft weiter, während dein Kind arbeitet; niemand muss auf den Bildschirm schauen. SkillQuest wurde zum Üben entwickelt, zum Beispiel zum Lesen oder zum Spielen eines Instruments. Für Schulaufgaben nutzt du es vor allem als Timer. Du brauchst keine App, um eine Routine aufzubauen: Ein gewöhnlicher Küchentimer reicht auch."
+        "body": "In SkillQuest wählst du eine Fähigkeit aus, startest einen Timer und siehst nach jeder Sitzung, wie deine Übungszeit wächst. Du bekommst 1 XP pro geübter Minute – die App belohnt also den Einsatz und nicht das Ergebnis. Du siehst die Levels und den Fortschritt pro Woche. Mit dem kostenpflichtigen Familienabo siehst du die vollständigen Statistiken deines Kindes und kannst den Timer für dein Kind auf deinem eigenen Handy starten. Der Timer läuft weiter, während dein Kind arbeitet; niemand muss auf den Bildschirm schauen. SkillQuest wurde zum Üben entwickelt, zum Beispiel zum Lesen oder zum Spielen eines Instruments. Für Schulaufgaben nutzt du es vor allem als Timer. Du brauchst keine App, um eine Routine aufzubauen: Ein gewöhnlicher Küchentimer reicht auch."
       },
       "sections": [
         {
@@ -263,7 +263,7 @@
         },
         {
           "question": "Was kostet SkillQuest?",
-          "answer": "Die Installation ist kostenlos und es gibt keine Werbung. Es gibt auch eine kostenpflichtige Version mit Extras; was darin enthalten ist, siehst du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -280,7 +280,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Wenn du dich mit deinem Kind auf ein bisschen Üben in den Ferien einigst, kannst du bei SkillQuest eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach jeder Sitzung den Fortschritt sehen. Der Timer läuft weiter, während dein Kind übt, sodass du das Handy beiseitelegen kannst. Aktive Tage summieren sich, auch wenn sie nicht aufeinanderfolgen; ein versäumter Tag setzt die Gesamtzahl nicht zurück. SkillQuest dient zum Üben von Fähigkeiten, nicht zum Verwalten von Schulaufgaben. Du brauchst keine App für deinen Ferienalltag; ein Küchentimer und eine Vereinbarung mit deinem Kind reichen völlig aus."
+        "body": "Wenn du dich mit deinem Kind auf ein bisschen Üben in den Ferien einigst, kannst du bei SkillQuest eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach jeder Sitzung den Fortschritt sehen. Der Timer läuft weiter, während dein Kind übt, sodass du das Handy beiseitelegen kannst. Mit einem kostenlosen Konto summieren sich aktive Tage, auch wenn sie nicht aufeinanderfolgen; ein versäumter Tag setzt die Gesamtzahl nicht zurück. SkillQuest dient zum Üben von Fähigkeiten, nicht zum Verwalten von Schulaufgaben. Du brauchst keine App für deinen Ferienalltag; ein Küchentimer und eine Vereinbarung mit deinem Kind reichen völlig aus."
       },
       "sections": [
         {
@@ -343,7 +343,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; Details dazu findest du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -360,7 +360,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Für ein neues Hobby wie das Spielen eines Instruments kannst du bei SkillQuest die Fähigkeit auswählen und einen Timer mit einer festgelegten Dauer starten. Für jede geübte Minute gibt es 1 XP – so zählt die Zeit, die dein Kind mit dem Üben verbringt, schon, während das erste Lied noch Gestalt annimmt. Dein Kind kann nach jeder Sitzung seine Fortschritte sehen, und der Timer läuft, während es übt, ohne dass jemand auf den Bildschirm schauen muss. Mit einem Familienplan kannst du die Fortschritte deines Kindes verfolgen und seinen Timer von deinem eigenen Handy aus starten. So lässt sich das Üben festhalten; ein Papierkalender und ein Küchentimer reichen aber auch aus, um eine Routine aufzubauen."
+        "body": "Für ein neues Hobby wie das Spielen eines Instruments kannst du bei SkillQuest die Fähigkeit auswählen und einen Timer mit einer festgelegten Dauer starten. Für jede geübte Minute gibt es 1 XP – so zählt die Zeit, die dein Kind mit dem Üben verbringt, schon, während das erste Lied noch Gestalt annimmt. Dein Kind kann nach jeder Sitzung seine Fortschritte sehen, und der Timer läuft, während es übt, ohne dass jemand auf den Bildschirm schauen muss. Mit dem kostenpflichtigen Familienabo kannst du die Fortschritte deines Kindes verfolgen und seinen Timer von deinem eigenen Handy aus starten. So lässt sich das Üben festhalten; ein Papierkalender und ein Küchentimer reichen aber auch aus, um eine Routine aufzubauen."
       },
       "sections": [
         {
@@ -421,7 +421,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; die App zeigt an, was darin enthalten ist."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -438,7 +438,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Für Familien, denen das Üben an sich wichtig ist, vergibt SkillQuest 1 XP pro Übungsminute – unabhängig vom Ergebnis. Nachdem du eine Fähigkeit ausgewählt und einen Timer mit fester Dauer eingestellt hast, kann dein Kind nach jeder Sitzung den Fortschritt sehen, zusammen mit den Levels und dem wöchentlichen Fortschritt. Der Timer läuft, während es übt, sodass niemand auf den Bildschirm schauen muss. So wird die investierte Zeit sichtbar; du entscheidest weiterhin gemeinsam mit deinem Kind, ob du etwas Zusätzliches anbietest. Ein Papierkalender kann diesen Zweck ebenfalls erfüllen, und du brauchst keine App, um eine Routine aufzubauen."
+        "body": "Für Familien, denen das Üben an sich wichtig ist, vergibt SkillQuest 1 XP pro Übungsminute – unabhängig vom Ergebnis. Nachdem du eine Fähigkeit ausgewählt und einen Timer mit fester Dauer eingestellt hast, kann dein Kind nach jeder Sitzung den Fortschritt sehen, zusammen mit den Levels und dem wöchentlichen Fortschritt. Der Timer läuft, während es übt, sodass niemand auf den Bildschirm schauen muss. So wird die investierte Zeit sichtbar, und das geht auch mit einem Papierkalender. Ob du etwas Zusätzliches anbietest, entscheidest du weiterhin gemeinsam mit deinem Kind. Mit dem kostenpflichtigen Familienabo könnt ihr auch in der App eine Belohnung vereinbaren, zum Beispiel einen Filmabend oder dass dein Kind das Abendessen aussucht. Für eine Routine brauchst du aber keine App."
       },
       "sections": [
         {
@@ -504,7 +504,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; die App zeigt an, was darin enthalten ist."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -584,7 +584,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras, Details dazu findest du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -663,7 +663,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; die Details findest du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -680,7 +680,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "Für eine kürzere erste Woche kannst du in SkillQuest eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach jeder Sitzung den Fortschritt sehen. Der wöchentliche Fortschritt gibt dir am Ende der Woche etwas, worauf du mit deinem Kind zurückblicken kannst. Aktive Tage summieren sich, auch wenn sie nicht aufeinanderfolgen; ein versäumter Tag setzt die Gesamtzahl nicht zurück. SkillQuest ist eher zum Üben gedacht, zum Beispiel Lesen oder ein Instrument, und nicht zum Verwalten von Schulaufgaben. Du brauchst keine App, um die Routine wieder aufzubauen; ein Plan auf Papier und ein Küchentimer reichen aus, um loszulegen."
+        "body": "Für eine kürzere erste Woche kannst du in SkillQuest eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach jeder Sitzung den Fortschritt sehen. Der wöchentliche Fortschritt gibt dir am Ende der Woche etwas, worauf du mit deinem Kind zurückblicken kannst. Mit einem kostenlosen Konto summieren sich aktive Tage, auch wenn sie nicht aufeinanderfolgen; ein versäumter Tag setzt die Gesamtzahl nicht zurück. SkillQuest ist eher zum Üben gedacht, zum Beispiel Lesen oder ein Instrument, und nicht zum Verwalten von Schulaufgaben. Du brauchst keine App, um die Routine wieder aufzubauen; ein Plan auf Papier und ein Küchentimer reichen aus, um loszulegen."
       },
       "sections": [
         {
@@ -743,7 +743,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; Details dazu findest du in der App."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -825,7 +825,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung installieren. Eine kostenpflichtige Version bietet Extras, und die App zeigt an, was darin enthalten ist."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     },
@@ -842,7 +842,7 @@
       "readingMinutes": 4,
       "app": {
         "title": "Wie SkillQuest dabei hilft",
-        "body": "SkillQuest bietet deinem Kind die Möglichkeit, selbstständig mit dem Üben zu beginnen: Eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach der Sitzung den Fortschritt sehen. Mit einem Familienplan hat jedes Kind seinen eigenen Fortschritt, den du verfolgen kannst. Bei jüngeren Kindern kannst du den Timer auf deinem eigenen Handy starten, während sie sich zum Üben fertig machen. Es ist ein Tool zum Üben, kein Hausaufgabenmanager, und eine Routine lässt sich auch mit einer Checkliste auf Papier und einem Küchentimer etablieren."
+        "body": "SkillQuest bietet deinem Kind die Möglichkeit, selbstständig mit dem Üben zu beginnen: Eine Fähigkeit auswählen, einen Timer mit einer festen Dauer einstellen und nach der Sitzung den Fortschritt sehen. Mit dem kostenpflichtigen Familienabo kannst du einen Übungsplan erstellen, den dein Kind in der App sieht, und seinen Fortschritt verfolgen. Mit diesem Abo kannst du bei jüngeren Kindern auch den Timer auf deinem eigenen Handy starten, während sie sich zum Üben fertig machen. Es ist ein Tool zum Üben, kein Hausaufgabenmanager, und eine Routine lässt sich auch mit einer Checkliste auf Papier und einem Küchentimer etablieren."
       },
       "sections": [
         {
@@ -904,7 +904,7 @@
         },
         {
           "question": "Wie viel kostet SkillQuest?",
-          "answer": "Du kannst SkillQuest kostenlos installieren, und es gibt keine Werbung. Eine kostenpflichtige Version bietet Extras; die App zeigt an, was darin enthalten ist."
+          "answer": "Du kannst SkillQuest kostenlos und ohne Werbung nutzen. Mit dem Premium-Abo bekommst du Statistiken nach Monat und Jahr, Einblicke und ein Wochenziel für jede Fähigkeit. Mit dem Familienabo bekommen bis zu 6 Mitglieder Premium, dazu kommen Funktionen für Eltern. Die aktuellen Preise siehst du in der App."
         }
       ]
     }
